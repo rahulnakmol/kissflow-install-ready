@@ -14,6 +14,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Dataform | Spike calc | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/form/Spike_calc_A00 | F1.4 |
 | Field | Source qty | Source_qty | F1.4 |
 | Field | Doubled | Doubled, formula Source_qty * 2 | F1.4 |
+| Field | Or check | Or_check. IF with a double-pipe or: yes when Source qty is 90 or 10 | F1.6b |
 | Page | Home Page | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/page/Home_Page_A00 | F1.4 |
 | Integration | Spike update | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/integration/Spike_update_A00 | F1.4 |
 | App runtime | ZZ Spike production | https://kfdw-045.kissflow.com/view/application/ZZ_Spike_A00 | F1.4 |

@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F1.6. Start hid Crew note and Close showed it at 13:57 IST.
-- Next task: F1.6b. A formula field accepts `||` inside `IF()`.
+- Last verified task: F1.6b. `||` inside `IF()` evaluated to yes at 14:03 IST. F3.4 can use the spec Readiness formula.
+- Next task: F1.7. Write the spike results and ask Rahul to review.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
@@ -15,7 +15,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list.
 - Process `Spike lookup` in ZZ Spike. Field `Stock check` (`Stock_check`) is a Remote lookup GET to `/v1/availability`. Field `Suggested option` (`Untitled_Field`) formula is `Stock_check.extractText("$.recommendedOption", 1)`.
 - Integration `Spike post` in ZZ Spike. Make an HTTP call (Custom), POST `/v1/postings`, headers `X-API-Key`, `Idempotency-Key`, `Content-Type`. Output includes `sapDocument`. Trigger is a webhook because the process trigger asked for another access key. Connection `Spike HTTP none` has no authentication.
-- Dataform `Spike calc`. Field `Source qty` (`Source_qty`), number. Field `Doubled` (`Doubled`), formula `Source_qty * 2`. Production All items, `https://kfdw-045.kissflow.com/view/application/ZZ_Spike_A00`, shows one row: Source qty 90, Doubled 180. The development row 10 and 20 was not changed. Rahul is a member of the production Admin role. The default Untitled field is still on the form.
+- Dataform `Spike calc`. Field `Source qty` (`Source_qty`), number. Field `Doubled` (`Doubled`), formula `Source_qty * 2`. Field `Or check` (`Or_check`), text formula `IF(Source_qty = 90 || Source_qty = 10, "yes", "no")`. Production All items, `https://kfdw-045.kissflow.com/view/application/ZZ_Spike_A00`, shows one row: Source qty 90, Doubled 180. The development row 10 and 20 was not changed. Rahul is a member of the production Admin role. The default Untitled field is still on the form.
 - Integration `Spike update` is off. After deploy it can select Spike calc. An Update an item test set Source qty to 90. Those integration edits are in the development builder and were not deployed again.
 - Role `Spike crew` in ZZ Spike. Rahul is a member, and he remains in Admin. Both roles can initiate `Spike steps`.
 - Process `Spike steps`. Text field `Note`. Text field `Crew note` (`Crew_note`), Hidden on Start and Editable on Close. Second step `Close` is assigned to the role Spike crew. Two development items are completed. The one with Note `fields` was submitted from Close; Crew note on that item is empty. My items is https://development-kfdw-045.kissflow.com/view/myitems/assignedtome. The Main Navigation tab may still have an unsaved Spike steps entry. Do not save it. IDs are in kissflow/ledger.md.
