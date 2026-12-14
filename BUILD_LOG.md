@@ -101,3 +101,5 @@
 | Tue 15 Dec 02:19 | F7.2 | pass: Shortage 180 on IJ-1042 suggested Transfer from Omaha depot at $540. Chosen Transfer from OMA1. Cost approval did not appear. Document 4900018002, Gate 2 Closed. verify:sap T3 passed. Run history will not rerun a successful post, and the completed item has no retry. verify:sap T10 passed with one transfer and no duplicate. Main blocker still says Parts short. | evidence/F7.2-T3-T10.png |
 
 | Tue 15 Dec 02:26 | F7.7 | pass: review is in evidence/F7.7-verifier.md. IJ-1042 gates are Open, Main blocker is empty, and the journal is empty. No exception is in progress. Control room reads Ready 2, Blocked 5, In progress 3, Blocked value 198,000. Four findings are recorded as F7.8 through F7.11. | evidence/F7.7-verifier.md |
+
+| Tue 15 Dec 02:32 | F8.3 | not passed. IJ-1042 Job status is Released and Readiness is Released. The gates stayed Open. The table no longer lists it, and In progress is 2. The fallback narration was not rendered because XAI_API_KEY is not in .env. | evidence/F8.3-released.png |

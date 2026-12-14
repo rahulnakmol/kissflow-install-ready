@@ -3,8 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F7.7. Review and reset at 02:26 IST on Tue 15 Dec. IJ-1042 gates are Open, Main blocker is empty, and the SAP journal is empty. Control room reads Ready 2, Blocked 5, In progress 3, Blocked value 198,000.
-- Next task: F8.3. F8.1 is skipped, so Admin sets Job status to Released by hand, and the narration uses the fallback release.
+- Last verified task: F7.7. Review and reset at 02:26 IST on Tue 15 Dec. The journal is empty.
+- F8.3 is not finished. At 02:32 IST, IJ-1042 Job status is Released and Readiness is Released. The gates are still Open. The control room reads Ready 2, Blocked 5, In progress 2, Blocked value 198,000. The fallback narration is waiting on XAI_API_KEY in .env. See BLOCKED.md.
+- Next task: finish F8.3 narration after the key is in .env. Do not set Job status again.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
