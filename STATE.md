@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F4.7. Control room page at 23:15 IST. Cards read Ready 2, Blocked 5, In progress 3, Blocked value 198,000.
-- Next task: F4.8. Reset IJ-1042 and the SAP journal.
+- Last verified task: F4.8. Reset at 23:22 IST. IJ-1042 gates are Open, Main blocker is empty, and the SAP journal is empty. Control room still reads Ready 2, Blocked 5, In progress 3, Blocked value 198,000.
+- Next task: F5.1. Receiving section on the exception form.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
@@ -12,7 +12,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
-- Kissflow app: Install Ready, Draft. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home. ZZ Spike stays deployed.
+- Kissflow app: Install Ready, deployed to production. Development builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home. The slice and the reset were done in the development runtime. ZZ Spike stays deployed.
 
 ## What exists in Kissflow
 - App `Install Ready`, Draft, description `Checks that parts, paperwork and sites are ready before a crew leaves the depot`. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps. Created from scratch. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home

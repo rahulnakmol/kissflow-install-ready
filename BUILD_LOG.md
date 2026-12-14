@@ -77,3 +77,5 @@
 | Mon 14 Dec 22:56 | F4.6 | pass: IJ-1042 went Blocked with Parts short, the suggestion was Transfer from Omaha depot, the document 4900018001 was on the close step, then Gate 2 closed. verify:sap T3 passed. | evidence/F4.6-slice1.png |
 
 | Mon 14 Dec 23:15 | F4.7 | pass: Which crews can roll? shows Ready 2, Blocked 5, In progress 3, and Blocked value 198,000. The table has 10 rows, hides the two Released jobs, and sorts by Install date. The menu is Deployment Planner and Operations Manager only. Read back after reload. | evidence/F4.7-control-room.png |
+
+| Mon 14 Dec 23:22 | F4.8 | pass: IJ-1042 gates are Open, Main blocker is empty, Job status is Planned, install date is 2026-12-17. No open exception. The journal show is empty. Control room reads Ready 2, Blocked 5, In progress 3, Blocked value 198,000. | evidence/F4.8-reset.png |

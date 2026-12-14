@@ -73,6 +73,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Connection | Kissflow Dataform #388 | Created with Use my Kissflow account. The gate updates use this account and can see the development Install Job row. | F4.5 |
 | App | Install Ready deployed | Deployed to kfdw-045. Integrations 1, 2 and 3 were on in the builder before the last deploy. | F4.6 |
 | Page | Which crews can roll? | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Which_crews_can_roll_A00 | F4.7 |
+| Reset | IJ-1042 | Gates Open, Main blocker empty, Job status Planned, install date 2026-12-17. Journal empty. | F4.8 |
 | Menu | Which crews can roll? | Main Navigation. Roles: Deployment Planner and Operations Manager only. | F4.7 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
