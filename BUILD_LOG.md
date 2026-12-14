@@ -69,3 +69,5 @@
 | Mon 14 Dec 17:30 | F4.4 | not passed. Install Ready has no connections. ZZ Spike's Install Ready connection cannot be selected in this app. Waiting for Rahul to create the connection and enter the access key. | evidence/F4.4-zz-spike-connections.png |
 | Mon 14 Dec 20:37 | F4.4 | pass: Rahul created the Kissflow Dataform connection. Name Kissflow Dataform - install-ready-key. ID install-ready-key. No key is visible. | evidence/F4.4-connection.png |
 | Mon 14 Dec 20:37 | clock | Mon 19:00 checkpoint missed. Slice 1 is not green. Rahul asked to keep building the demo and just finished the connection, so Kissflow work continues. | |
+
+| Mon 14 Dec 20:39 | F4.5 | not passed. Integration 1 Open the gate exists with no action. The process trigger has no Kissflow Process account. I did not create an access key. | |
