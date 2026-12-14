@@ -19,3 +19,5 @@
 
 | Mon 14 Dec 11:27 | F1.2 | not passed. Test API was 200 and the response included optionsSummary before the formula existed. The formula text is Stock_check.extractText("$.recommendedOption", 1) and Evaluate showed Transfer from a short sample. A second Test API is blocked while that formula depends on Stock check. The Kissflow evaluate dialog calls its sample inputs AI-generated; that wording is the product's, and the suggestion is not labeled that way. | evidence/F1.2-test-api-200.png |
 | Mon 14 Dec 11:34 | F1.2 | pass: Test API 200, live response includes optionsSummary, formula Stock_check.extractText("$.recommendedOption", 1) outputs Transfer from that live object. Read back after reload. | evidence/F1.2-remote-lookup.png |
+
+| Mon 14 Dec 11:45 | F1.3 | pass: Spike post HTTP custom call returned sapDocument 4900018001, replayed false, qty 180. The field is in the saved output, so it can be mapped. Kissflow does not show the status code. Journal had that transfer, then `npm run verify:sap -- reset` printed PASS mock SAP reset. Read back after reload. | evidence/F1.3-http-post.png |

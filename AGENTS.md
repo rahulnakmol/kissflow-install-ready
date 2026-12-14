@@ -92,3 +92,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A shell `MOCK_SAP_KEY` can differ from `.env`. `scripts/env.mjs` and `npm run mock:up` must keep the saved key, or the hosted mock returns 401.
 - `scripts/env.mjs` reads `.env` before `kissflow/urls.env` and does not override, so a placeholder `MOCK_SAP_URL` in `.env` hides the hosted URL. (2026-12-14)
 - Kissflow blocks Test API on a remote lookup while a formula depends on that field. Clear the formula, test, then save the formula again. (2026-12-14)
+- Kissflow "Make an HTTP call (POST)" has no raw JSON body. Use "Make an HTTP call (Custom)" for the mock posting. (2026-12-14)

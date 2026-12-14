@@ -9,3 +9,5 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
 | Field | Suggested option | Untitled_Field (label Suggested option; ID locked) | F1.2 |
+| Integration | Spike post | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/integration/Spike_post_A00 | F1.3 |
+| Connection | Spike HTTP none | no authentication; mock key is in the X-API-Key header | F1.3 |
