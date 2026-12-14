@@ -107,13 +107,23 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
     const path = url.pathname.replace(/^\/api(?=\/)/, "").replace(/\/+$/, "") || "/";
     const q = url.searchParams;
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
-    if (req.method === "GET" && path === "/health") return json(200, { ok: true, service: "mock-sap" });
+    if (req.method === "GET" && path === "/health") {
+      const body = { ok: true, service: "mock-sap" };
+      if (req.headers.get("x-diag") === "1") {
+        const configured = readKey();
+        body.keySet = typeof configured === "string" && configured.trim() !== "";
+        body.sawApiKey = (req.headers.get("x-api-key") ?? "").trim() !== "";
+      }
+      return json(200, body);
+    }
     if (req.method === "GET" && path === "/") {
       const html = await store.transaction((s) => journal(s));
       return new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } });
     }
-    const key = readKey();
-    if (typeof key !== "string" || key === "" || req.headers.get("x-api-key") !== key) return fail(401, "UNAUTHORIZED", "Missing or wrong X-API-Key header.");
+    const rawKey = readKey();
+    const key = typeof rawKey === "string" ? rawKey.trim() : "";
+    const sent = (req.headers.get("x-api-key") ?? "").trim();
+    if (key === "" || sent !== key) return fail(401, "UNAUTHORIZED", "Missing or wrong X-API-Key header.");
 
     if (req.method === "GET" && path === "/v1/availability") {
       const material = q.get("material"), plant = q.get("plant"), qty = Number(q.get("qty")), needBy = toDay(q.get("needBy"));
