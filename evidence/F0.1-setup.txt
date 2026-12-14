@@ -1,0 +1,6 @@
+Command: npm run setup
+Node: v22.24.0
+
+# pass 10
+# fail 0
+PASS setup
