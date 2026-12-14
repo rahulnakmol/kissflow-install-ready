@@ -94,3 +94,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - Kissflow blocks Test API on a remote lookup while a formula depends on that field. Clear the formula, test, then save the formula again. (2026-12-14)
 - Kissflow "Make an HTTP call (POST)" has no raw JSON body. Use "Make an HTTP call (Custom)" for the mock posting. (2026-12-14)
 - A Home page Table view is added by dragging Views > Table onto the page. Clicking it does nothing. Drag it; do not hand that step to Rahul. (2026-12-14)
+- The Kissflow Dataform connector lists a dataform only after the app is deployed, and it reads production rows. (2026-12-14)
