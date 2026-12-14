@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F2.3. Rahul is in all five Install Ready roles at 14:25 IST.
-- Next task: F3.1, blocked. The four Material fields and the read-only roles are saved. Unique has no control. Waiting for Rahul to reply continue.
+- Last verified task: F3.1. Material fields and read-only roles stand. Unique stays unavailable. Rahul accepted that. Sequence number exists as a field type and was not added.
+- Next task: F3.2. Install Job, first ten fields, Job ID through Crew lead.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.

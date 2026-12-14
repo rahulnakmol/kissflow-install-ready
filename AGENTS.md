@@ -99,4 +99,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Kissflow page that shows an unexpected error can be a stale tab. Reload it before treating the site as down. Step field permissions can hide a field on Start and show it on the next step for the same user. (2026-12-14)
 - A Kissflow formula accepts `||` inside `IF()`. F3.4 can use the spec Readiness formula, not the nested fallback. (2026-12-14)
 - A draft app's Manage page may show only Edit app. Role members are at `/view/application/<App_ID>/manage/roles`, using Manage members and the existing user. Do not use Add users or Invite. (2026-12-14)
-- A Kissflow text field has no unique or no-duplicates control in settings, validation, or form settings. (2026-12-14)
+- A Kissflow text field has no unique or key control. The field list has a Sequence number type under Advanced. It was not used for Material, because material codes are text. (2026-12-14)

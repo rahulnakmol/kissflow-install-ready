@@ -69,7 +69,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 
 ## F3 Dataforms and data
 
-- [ ] **F3.1** Material dataform, read-only except Admin. · Spec: 03 §1.2 · Needs: F2.1 · Verify: every field in the spec table matches after reload · Evidence: `evidence/F3.1-material.png`
+- [x] **F3.1** Material dataform, read-only except Admin. Unique has no control; Rahul accepted that on 14 Dec. · Spec: 03 §1.2 · Needs: F2.1 · Verify: every field in the spec table matches after reload · Evidence: `evidence/F3.1-material.png`
 - [ ] **F3.2** Install Job dataform, first half: Job ID to Crew lead (10 fields). Record field IDs in `kissflow/ledger.md`. · Spec: 03 §1.3 · Needs: F2.1 · Verify: the 10 rows of the spec table match after reload · Evidence: `evidence/F3.2-install-job-a.png`
 - [ ] **F3.3** Install Job, second half: three gates, Main blocker, Job status, with their dropdown values and defaults. · Spec: 03 §1.3 · Needs: F3.2 · Verify: values and defaults match after reload · Evidence: `evidence/F3.3-install-job-b.png`
 - [ ] **F3.4** Formula fields `Gates closed` and `Readiness`, using the ledger IDs (use the nested fallback if F1.6b found `||` invalid). · Spec: 03 §1.3 · Needs: F3.3, F1.6b · Verify: no formula error. · Evidence: `evidence/F3.4-formulas.png`

@@ -42,3 +42,9 @@
 | Mon 14 Dec 14:25 | F2.3 | pass: Rahul is the one member of each of the five roles. No invite. Read back after reload. | evidence/F2.3-members.png |
 
 | Mon 14 Dec 14:36 | F3.1 | not passed. Material dataform has the four fields. Material is text and required. Other roles are Read-only and Admin is Edit. No unique control exists, so Material is not unique. | evidence/F3.1-material.png |
+| Mon 14 Dec 14:37 | F3.1 | pass: Rahul said continue. The four fields and the read-only roles stand. Unique stays unavailable. | evidence/F3.1-material.png |
+| Mon 14 Dec 14:39 | F3.1 | note: the field list has Sequence number under Advanced. The Material text field has no key switch, and form settings have no key. Sequence number was not added. | evidence/F3.1-material.png |
+
+## F3.2 acceptance (before acting)
+
+Dataform name is exactly Install Job. The first ten fields match spec 03 §1.3 from Job ID through Crew lead: labels, types, required flags, and dropdown values. Job ID unique is skipped because the builder has no unique control. Field IDs are recorded after a reload. Evidence `evidence/F3.2-install-job-a.png` shows the ten labels and no key.
