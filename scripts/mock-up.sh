@@ -9,10 +9,13 @@ PORT=8080
 setkv() { local f=$1 k=$2 v=$3; touch "$f"; grep -v "^$k=" "$f" > "$f.tmp" || true; echo "$k=$v" >> "$f.tmp"; mv "$f.tmp" "$f"; }
 
 # 1. A throwaway key for fictional demo data. Reused if it already exists.
-KEY="${MOCK_SAP_KEY:-}"   # a cloud agent gets it from the Secrets tab
+# Prefer the saved file. A shell MOCK_SAP_KEY can be a different injected secret.
+KEY=$(grep -E '^MOCK_SAP_KEY=.{16,}' kissflow/mock.local.env 2>/dev/null | grep -v replace-with | cut -d= -f2- || true)
 [ -z "$KEY" ] && KEY=$(grep -E '^MOCK_SAP_KEY=.{16,}' .env 2>/dev/null | grep -v replace-with | cut -d= -f2-)
+[ -z "$KEY" ] && KEY="${MOCK_SAP_KEY:-}"
 if [ -z "$KEY" ]; then KEY=$(node -e "console.log(require('crypto').randomBytes(18).toString('hex'))"); setkv .env MOCK_SAP_KEY "$KEY"; fi
 setkv kissflow/mock.local.env MOCK_SAP_KEY "$KEY"
+setkv .env MOCK_SAP_KEY "$KEY"
 
 # 1b. A hosted mock (HOSTING.md) wins: nothing runs on the laptop.
 HOSTED=$(grep -E '^MOCK_SAP_URL=https://' kissflow/urls.env 2>/dev/null | grep -v trycloudflare | cut -d= -f2-)

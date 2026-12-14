@@ -1,0 +1,24 @@
+
+> test:remote
+> node scripts/test-remote.mjs --persist 120
+
+ok   public /health (208 ms). A sign-in redirect here means the app is not Public
+ok   rejects calls without X-API-Key
+ok   reset
+ok   availability costs 540 / 1620 / 6200 (125 ms)
+ok   suggestion is Transfer; summary shows Expedite misses the date
+ok   availability answers in under 3 seconds (Kissflow lookups wait on it)
+ok   batch summary 140 good, 180 failed
+ok   transfer posts, document 4900018001
+ok   same Idempotency-Key returns the same document
+ok   quality notification document starts with 20
+ok   goods issue document starts with 50
+ok   journal has exactly one transfer
+waiting 120s to check the journal survives (separate instances or a restart would lose it)...
+ok   journal still has 3 postings (read 1 of 5)
+ok   journal still has 3 postings (read 2 of 5)
+ok   journal still has 3 postings (read 3 of 5)
+ok   journal still has 3 postings (read 4 of 5)
+ok   journal still has 3 postings (read 5 of 5)
+ok   reset after the test
+PASS hosted mock matches the contract at https://install-ready-sap-5124.apps.grok.bot

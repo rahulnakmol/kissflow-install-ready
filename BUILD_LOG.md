@@ -11,3 +11,6 @@
 | Mon 14 Dec 10:21 | F0.5 | lines 5–6 pass: Rahul is super admin and can do anything in the instance. Hosted availability still 401. | evidence/F0.5-kissflow-access.md |
 | Mon 14 Dec 10:26 | F0.5 | pass: Create menu shows Integration. Nothing was created. | evidence/F0.5-4-integrations.png |
 | Mon 14 Dec 10:35 | F0.7 | pass: public app https://install-ready-sap-5124.apps.grok.bot, GET /health 200. Availability with the local key is still 401, so F0.8 is not started. | evidence/F0.7-app.txt |
+| Mon 14 Dec 10:54 | F0.8 | pass: PASS hosted mock matches the contract, including the 120 second journal check. | evidence/F0.8-test-remote.txt |
+| Mon 14 Dec 10:54 | F0.4 | pass: all MUST checks. Three SHOULD warnings: recorder session, xAI key, grok CLI. | evidence/F0.4-preflight.md |
+| Mon 14 Dec 10:54 | F0.6 | pass: access gate. RALPH_ACTIVE created. No Kissflow app created. | evidence/F0-access-report.md |
