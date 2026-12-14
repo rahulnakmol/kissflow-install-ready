@@ -43,7 +43,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
     7. The trial banner or account page shows the days remaining (expected end: 21 December).
     8. In the Kissflow home page search box, type `Install` and take a screenshot showing the text in the box. Then clear it.
     9. Whether each browser action asked Rahul for approval. If it did, tell him how to allow browser actions (KICKOFF.md).
-- [ ] **F0.6** **Access gate.** Write `evidence/F0-access-report.md`: one table of every F0.4 and F0.5 result, the fixes still needed and who owns each. If any MUST item or any F0.5 line 1–6 fails, or Rahul has not confirmed lines 5–6, write `BLOCKED.md` with the exact fixes and wait. When everything required passes, create `RALPH_ACTIVE` and commit `F0.6: access verified`.
+- [x] **F0.6** **Access gate.** Write `evidence/F0-access-report.md`: one table of every F0.4 and F0.5 result, the fixes still needed and who owns each. If any MUST item or any F0.5 line 1–6 fails, or Rahul has not confirmed lines 5–6, write `BLOCKED.md` with the exact fixes and wait. When everything required passes, create `RALPH_ACTIVE` and commit `F0.6: access verified`.
 - [x] **F0.7** Host the mock on Grok Build Apps from `mock-sap/` only (HOSTING.md). A cloud agent does it itself; Rahul enters `MOCK_SAP_KEY` and approves the Public publish. Then write `MOCK_SAP_URL=<live URL>` to `kissflow/urls.env` and commit. Running locally, ask Rahul to start a cloud agent with the brief, and continue on the tunnel meanwhile. · Evidence: `evidence/F0.7-app.txt` (the live URL and the publish result)
 - [x] **F0.8** When Rahul gives the URL: write it to `kissflow/urls.env`, then `npm run mock:up` (it switches to the hosted URL) and `npm run test:remote -- --persist 120`. · Needs: F0.7 · Verify: `PASS hosted mock matches the contract`. If it cannot pass by Monday 11:30: local agent, keep the tunnel; cloud agent, write `BLOCKED.md` asking Rahul to run `npm run mock:up` on his laptop with the same key and paste the trycloudflare URL. · Evidence: `evidence/F0.8-test-remote.txt`
 
@@ -65,7 +65,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 
 - [x] **F2.1** Create app `Install Ready` (spec 03 §1.1) and open the builder. · Needs: F1.7 · Evidence: `evidence/F2.1-app.png`
 - [x] **F2.2** Create the five roles, names only, exactly as in spec 03 §1.1. Each role's permissions are applied later, when the form or page exists (F3.5, F4.3, F4.7, F8.1). · Needs: F2.1 · Evidence: `evidence/F2.2-roles.png`
-- [ ] **F2.3** Add Rahul to all five roles. Do not create or invite any user. · Needs: F2.2 · Evidence: `evidence/F2.3-members.png`
+- [x] **F2.3** Add Rahul to all five roles. Do not create or invite any user. · Needs: F2.2 · Evidence: `evidence/F2.3-members.png`
 
 ## F3 Dataforms and data
 

@@ -7,6 +7,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | App | ZZ Spike | https://kfdw-045.kissflow.com/view/home/explorer/owned/apps | F1.1 |
 | App | Install Ready | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home | F2.1 |
 | Roles | five spec roles | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/role/list | F2.2 |
+| Role members | Rahul in all five | https://development-kfdw-045.kissflow.com/view/application/Install_Ready_A00/manage/roles | F2.3 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |

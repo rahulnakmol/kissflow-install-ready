@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F2.2. The five Install Ready roles match the spec at 14:14 IST.
-- Next task: F2.3. Add Rahul to all five roles. Do not create or invite a user.
+- Last verified task: F2.3. Rahul is in all five Install Ready roles at 14:25 IST.
+- Next task: F3.1. Create the Material dataform.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
@@ -12,7 +12,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 
 ## What exists in Kissflow
 - App `Install Ready`, Draft, description `Checks that parts, paperwork and sites are ready before a crew leaves the depot`. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps. Created from scratch. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home
-- Roles in Install Ready, names only, no members yet: Deployment Planner, Warehouse Lead, Quality Engineer, Field Supervisor, Operations Manager. Built-in Admin and User remain. Roles page: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/role/list
+- Roles in Install Ready: Deployment Planner, Warehouse Lead, Quality Engineer, Field Supervisor, Operations Manager. Rahul is the only member of each. Built-in Admin still has him. Built-in User has no members. Members page: https://development-kfdw-045.kissflow.com/view/application/Install_Ready_A00/manage/roles. The draft app Manage page does not link to Roles; open that URL. Builder roles list: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/role/list
 - App `ZZ Spike`, deployed to production. Created from scratch. Development runtime: https://development-kfdw-045.kissflow.com/view/application/ZZ_Spike_A00
 - Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list.
 - Process `Spike lookup` in ZZ Spike. Field `Stock check` (`Stock_check`) is a Remote lookup GET to `/v1/availability`. Field `Suggested option` (`Untitled_Field`) formula is `Stock_check.extractText("$.recommendedOption", 1)`.

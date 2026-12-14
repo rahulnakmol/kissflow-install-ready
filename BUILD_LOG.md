@@ -38,3 +38,5 @@
 | Mon 14 Dec 14:12 | F2.1 | pass: Install Ready is listed as Draft. Description matches the spec. Builder is open in development. Created from scratch. | evidence/F2.1-app.png |
 
 | Mon 14 Dec 14:14 | F2.2 | pass: five roles match the spec names. Admin remains. No members added. Read back after reload. | evidence/F2.2-roles.png |
+
+| Mon 14 Dec 14:25 | F2.3 | pass: Rahul is the one member of each of the five roles. No invite. Read back after reload. | evidence/F2.3-members.png |
