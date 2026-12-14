@@ -3,9 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F3.6. Admin data page at 15:36 IST. Both All items views have Import on. The menu item is Admin only.
-- Next task: F3.7. Import the two CSV files and check Gate 1 counts.
-- Mon 15:30 checkpoint missed. F3.7 is still open. No step is stuck. Continuing, as Rahul asked not to wait.
+- Last verified task: F3.7. Gate 1 passed at about 15:50 IST. 12 jobs: 5 Blocked, 3 In progress, 2 Ready, 2 Released. Blocked total $198,000. 4 materials.
+- Next task: F4.0. Record the mock URL, then F4.1 the exception form.
+- Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.

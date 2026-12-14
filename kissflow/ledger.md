@@ -33,6 +33,8 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Readiness | Readiness, text formula, spec IF with double-pipe or | F3.4 |
 | Page | Admin data | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Admin_data_A00 | F3.6 |
 | Menu | Admin data | Main Navigation item, visible to Admin only | F3.6 |
+| Data | Material rows | 4 imported from seed-data/materials.csv | F3.7 |
+| Data | Install Job rows | 12 imported from seed-data/install_jobs.csv. Gate 1 counts match. | F3.7 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
