@@ -1,0 +1,10 @@
+# Add this to ~/.grok/config.toml for the CLI, then run `grok mcp doctor`.
+# One Kissflow login plays every role. The browser starts from the session that `npm run login` saved,
+# so the agent never signs in. If the session expires, run `npm run login` again.
+# Replace /ABSOLUTE/PATH with the full path to this repo. For the Agents Window, add the same server in Customize > MCP,
+# or simply use the built-in browser after signing in there.
+
+[mcp_servers.pw_kissflow]
+command = "npx"
+args = ["@playwright/mcp@latest", "--isolated", "--storage-state", "/ABSOLUTE/PATH/install-ready-build/profiles/kissflow-state.json", "--viewport-size", "1600x1000", "--output-dir", "/ABSOLUTE/PATH/install-ready-build/evidence/mcp"]
+startup_timeout_sec = 60

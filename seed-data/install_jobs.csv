@@ -1,0 +1,13 @@
+Job ID,Site,Region,Home plant,Job type,Install date,Material,Job qty,Job value USD,Crew lead,Gate 1 Receiving,Gate 2 Parts,Gate 3 Site,Main blocker,Job status
+IJ-1042,"Prairie Fork Gas, North District",Iowa,DSM1,Gas endpoints,2026-12-17,GM-500G,320,86000,R. Alvarez,Open,Open,Open,,Planned
+IJ-1043,"Prairie Fork Gas, East District",Iowa,DSM1,Gas endpoints,2026-12-18,GM-500G,180,49000,R. Alvarez,Closed,Blocked,Closed,Parts short,Planned
+IJ-1044,Cedar Bluff Water,Iowa,DSM1,Water endpoints,2026-12-18,WM-100W,240,52000,T. Nguyen,Closed,Closed,Blocked,Customer access,Planned
+IJ-1045,"Cedar Bluff Water, Hillside",Iowa,DSM1,Water endpoints,2026-12-21,WM-100W,120,27000,T. Nguyen,Closed,Closed,Closed,,Planned
+IJ-1046,Platte Hollow Utilities,Nebraska,OMA1,Network routers,2026-12-17,NR-ROUTER,6,38000,M. Osei,Blocked,Open,Closed,Damaged delivery,Planned
+IJ-1047,"Platte Hollow Utilities, South",Nebraska,OMA1,Water endpoints,2026-12-22,WM-100W,90,21000,M. Osei,Closed,Closed,Closed,,Planned
+IJ-1048,Ridgeway Municipal Gas,Nebraska,OMA1,Gas endpoints,2026-12-21,GM-500G,60,17500,K. Larsen,Closed,Closed,Open,,Planned
+IJ-1049,Illini Bend Water District,Illinois,PIA1,Water endpoints,2026-12-18,WM-100W,150,33000,D. Brooks,Blocked,Closed,Closed,Certificate missing,Planned
+IJ-1050,"Illini Bend Water, Riverside",Illinois,PIA1,Water endpoints,2026-12-22,WM-100W,140,31000,D. Brooks,Closed,Closed,Closed,,Released
+IJ-1051,Fox Crossing Electric,Illinois,PIA1,Network routers,2026-12-21,NR-ROUTER,4,26000,S. Patel,Closed,Closed,Blocked,Permit pending,Planned
+IJ-1052,"Fox Crossing Electric, West",Illinois,PIA1,Network routers,2026-12-23,NR-ROUTER,2,14000,S. Patel,Closed,Closed,Closed,,Released
+IJ-1053,"Ridgeway Municipal Gas, Phase 2",Nebraska,OMA1,Gas endpoints,2026-12-23,GM-500G,100,29000,K. Larsen,Open,Open,Open,,Planned

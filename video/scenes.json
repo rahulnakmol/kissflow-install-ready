@@ -1,0 +1,191 @@
+{
+  "_note": "One clip per scene. One Kissflow login plays every role; `role` names the hat for the narration and the card. Every number must be in facts.json (npm run lint:claims). offCamera steps run first, unrecorded.",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "card": true,
+      "cardText": {
+        "client": {
+          "title": "Install Ready",
+          "subtitle": "Send crews only to jobs they can finish",
+          "lines": [
+            "A working prototype on Kissflow",
+            "One user plays every role in this demo",
+            "Demo data is fictional. SAP is a mock service.",
+            "Narration: AI voice"
+          ]
+        },
+        "interviewer": {
+          "title": "Install Ready",
+          "subtitle": "Kissflow Solution Architect assignment · Rahul Akmol",
+          "lines": [
+            "A working prototype on Kissflow, built with help from AI coding agents",
+            "One user plays every role in this demo",
+            "Demo data is fictional. SAP is a mock service.",
+            "Narration: AI voice"
+          ]
+        }
+      },
+      "text": {
+        "client": "This is Install Ready, a working prototype built on Kissflow. It answers one question for a field deployment team: can this crew finish the job? One person plays every role here, as the job moves between teams. The data is fictional, SAP is a mock service built for this demo, and this narration uses an AI voice.",
+        "interviewer": "This is Install Ready, Rahul Akmol's working prototype for the Kissflow solution architect assignment. It reimagines a field operations project he worked on as engineering and architecture lead, from 2019 to 2021. He built it with help from AI coding agents. One login plays every role, as the job moves between teams. The data is fictional, SAP is a mock service, and the narration uses an AI voice."
+      }
+    },
+    {
+      "id": "control-room",
+      "role": "planner",
+      "action": "openControlRoom",
+      "text": {
+        "both": "It is eight in the morning. The planner opens the control room and sees which jobs are ready, which are blocked, and what is blocking each one. Job 1042 is 320 gas modules, due for installation on December 17."
+      }
+    },
+    {
+      "id": "receiving",
+      "role": "warehouse",
+      "action": "reportReceivingIssue",
+      "text": {
+        "both": "The delivery has arrived, but 180 of the 320 units carry old firmware. Acting as the warehouse lead, we report it once, against the job. Kissflow checks the batch with SAP: 140 good, 180 failed. The receiving gate turns blocked, and this form shows no cost at all."
+      }
+    },
+    {
+      "id": "quality",
+      "role": "quality",
+      "action": "acceptGoodUnits",
+      "text": {
+        "both": "Now as Quality: keep the 140 good units and reject the rest. That is a named decision, and the record shows who made it and when."
+      },
+      "offCamera": [
+        {
+          "role": "warehouse",
+          "action": "inspectDelivery"
+        }
+      ]
+    },
+    {
+      "id": "shortage",
+      "role": "planner",
+      "action": "raiseShortageAndCheckStock",
+      "text": {
+        "both": "Now the job is 180 units short. The planner raises a shortage, and Kissflow asks SAP what is possible. A transfer from the Omaha depot costs $540 and arrives in time. A substitute part costs $1,620 and needs Quality approval. Expediting from the supplier costs $6,200 and misses the install date."
+      },
+      "offCamera": [
+        {
+          "role": "planner",
+          "action": "checkAndCloseReceiving"
+        }
+      ]
+    },
+    {
+      "id": "decide",
+      "role": "planner",
+      "action": "chooseTransfer",
+      "mustInclude": [
+        "not AI"
+      ],
+      "text": {
+        "both": "The suggestion comes from a plain rule, not AI: meet the date first, avoid an engineering change, then take the lowest cost. The planner can overrule it, but only with a written reason."
+      }
+    },
+    {
+      "id": "sap-document",
+      "role": "planner",
+      "action": "showSapDocumentBeforeClose",
+      "text": {
+        "both": "SAP confirms the transfer with a document number, and the planner sees it before closing the exception. Then the parts gate closes."
+      }
+    },
+    {
+      "id": "journal",
+      "role": "public",
+      "action": "showMockJournal",
+      "text": {
+        "both": "Here is the mock SAP journal, with the same document number. Each posting carries a unique key, so if Kissflow sends it twice, the mock returns the same document instead of moving stock twice. A real SAP interface needs the same safeguard."
+      }
+    },
+    {
+      "id": "site",
+      "role": "field",
+      "action": "confirmSite",
+      "text": {
+        "both": "As the field supervisor, we confirm customer access, the permit and crew qualification before the truck is loaded. The third gate closes."
+      }
+    },
+    {
+      "id": "control-room-ready",
+      "role": "planner",
+      "action": "openControlRoomReady",
+      "offCamera": [
+        {
+          "role": "planner",
+          "action": "checkAndCloseSite"
+        }
+      ],
+      "text": {
+        "both": "With all three gates closed, job 1042 moves to ready, and the ready count goes from two to three."
+      }
+    },
+    {
+      "id": "release",
+      "role": "ops",
+      "action": "approveRelease",
+      "text": {
+        "both": "This is an $86,000 job, above the $50,000 threshold, so the release goes to the operations manager for approval. The goods issue posts to SAP, and the crew can go. Smaller jobs skip this step."
+      },
+      "fallbackText": {
+        "both": "This is an $86,000 job, above the $50,000 threshold, so in the full design the operations manager approves the release. In this prototype the release step is set by an administrator."
+      },
+      "offCamera": [
+        {
+          "role": "planner",
+          "action": "startRelease"
+        }
+      ]
+    },
+    {
+      "id": "control-room-after",
+      "role": "planner",
+      "action": "openControlRoomAfter",
+      "text": {
+        "both": "After the release, the ready count is back to two, and job 1042 shows as released. Nobody had to send an email to find out."
+      },
+      "offCamera": [
+        {
+          "role": "planner",
+          "action": "confirmCrewBriefed"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "card": true,
+      "cardText": {
+        "client": {
+          "title": "What this first release is",
+          "subtitle": "And what it is not",
+          "lines": [
+            "Does: makes decisions between teams visible, owned and recorded",
+            "Does not: plan inventory, route crews or connect to a real SAP system",
+            "Proposed next step: a two-week baseline at one depot"
+          ]
+        },
+        "interviewer": {
+          "title": "What this first release is",
+          "subtitle": "And what it is not",
+          "lines": [
+            "Built in Kissflow: roles, rules, approvals, control room, mocked SAP",
+            "Not included: inventory planning, crew routing, a real SAP connection",
+            "Feedback welcome on where it falls short"
+          ]
+        }
+      },
+      "text": {
+        "client": "This is a first release. It does not plan inventory or route crews, and it is not connected to a real SAP system. What it shows is how decisions between teams become visible, owned and recorded. The proposed next step is a two-week baseline at one depot, so your own numbers replace our assumptions.",
+        "interviewer": "This is a first release, built in Kissflow with roles, rules, approvals, a control room and a mocked SAP integration. It does not plan inventory or route crews, and it is not connected to a real SAP system. Rahul would value the panel's view on where it falls short."
+      }
+    }
+  ]
+}

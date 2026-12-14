@@ -1,0 +1,22 @@
+// Checks the hosted mock SAP service the way Kissflow will call it.
+import { env, need } from "./env.mjs";
+need("MOCK_SAP_URL", "MOCK_SAP_KEY");
+const base = env.MOCK_SAP_URL.replace(/\/+$/, "");
+const fail = (m) => { console.error(`FAIL ${m}`); process.exit(1); };
+if (!base.startsWith("https://") && !process.argv.includes("--allow-http")) fail("MOCK_SAP_URL must be HTTPS so Kissflow can call it");
+const h = await fetch(`${base}/health`).catch((e) => fail(`health: ${e.message}`));
+const hb = await h.text();
+if (h.status !== 200 || !hb.includes("mock-sap")) fail(`health returned ${h.status}. If you see a login page, the host is not public.`);
+console.log("ok   /health is public");
+const noKey = await fetch(`${base}/v1/postings`);
+if (noKey.status !== 401) fail(`expected 401 without a key, got ${noKey.status}`);
+console.log("ok   API rejects calls without the key");
+const a = await fetch(`${base}/v1/availability?material=GM-500G&plant=DSM1&qty=180&needBy=2026-12-17`, { headers: { "x-api-key": env.MOCK_SAP_KEY } });
+const ab = await a.json().catch(() => ({}));
+if (a.status !== 200 || ab.recommendedOption !== "Transfer") fail(`availability: ${a.status} ${JSON.stringify(ab).slice(0, 200)}`);
+const costs = Object.fromEntries(ab.options.map((o) => [o.option, [o.cost, o.meetsDate]]));
+console.log(`ok   availability: ${ab.recommendedReason}`);
+console.log(`     options: ${JSON.stringify(costs)}`);
+if (costs.Transfer?.[0] !== 540 || costs.Substitute?.[0] !== 1620 || costs.Expedite?.[0] !== 6200) fail("option costs do not match facts.json");
+if (costs.Expedite?.[1] !== false || costs.Transfer?.[1] !== true) fail("date logic changed: Transfer must meet and Expedite must miss Dec 17. Check the server clock or IJ-1042 install date.");
+console.log("PASS mock SAP is ready for Kissflow");

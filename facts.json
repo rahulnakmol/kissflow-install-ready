@@ -1,0 +1,15 @@
+{
+  "_note": "Canonical demo facts. Narration, slides and tests must match these. All data is fictional.",
+  "job": { "id": "IJ-1042", "qty": 320, "valueUsd": 86000, "installDate": "2026-12-17", "homePlant": "DSM1" },
+  "batch": { "id": "GM-B7731", "ordered": 320, "good": 140, "failed": 180 },
+  "options": {
+    "transfer": { "costUsd": 540, "from": "Omaha depot", "days": 1, "meetsDate": true },
+    "substitute": { "costUsd": 1620, "days": 1, "meetsDate": true, "needs": "Quality approval" },
+    "expedite": { "costUsd": 6200, "days": 6, "meetsDate": false }
+  },
+  "rules": { "expediteApprovalAboveUsd": 2500, "releaseApprovalFromUsd": 50000 },
+  "documentPrefixes": { "STOCK_TRANSFER": "49", "QUALITY_NOTIFICATION": "20", "GOODS_ISSUE": "50", "PURCHASE_REQ": "10" },
+  "controlRoomAtStart": { "ready": 2, "blocked": 5, "inProgress": 3, "released": 2, "blockedValueUsd": 198000 },
+  "allowedNumbers": [320, 180, 140, 540, 1620, 6200, 86000, 50000, 2500, 1042, 17, 8, 2, 3, 2019, 2021, 2026, 49, 50, 15, 14, 12],
+  "forbiddenPhrases": ["AI suggests", "AI recommends", "AI-powered", "AI picks", "the AI chose", "real SAP system shows", "Itron's data"]
+}

@@ -1,0 +1,15 @@
+.env
+profiles/
+node_modules/
+logs/
+video/raw/
+video/out/
+video/audio/
+video/voices/
+evidence/mcp/
+STOP
+BLOCKED.md
+DONE.md
+RALPH_ACTIVE
+.DS_Store
+kissflow/mock.local.env

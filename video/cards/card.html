@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Install Ready card</title>
+<style>
+  html,body{margin:0;width:1920px;height:1080px;background:#0E1B3A;color:#F4F7FD;font-family:Inter,"Segoe UI",system-ui,sans-serif}
+  .wrap{padding:150px 160px}
+  .eyebrow{font-size:30px;font-weight:600;color:#9CC2FF;letter-spacing:.5px}
+  h1{font-size:120px;line-height:1.05;margin:40px 0 0;font-weight:650;letter-spacing:-3px}
+  h2{font-size:44px;font-weight:500;color:#C9D6F0;margin:28px 0 0}
+  ul{list-style:none;padding:0;margin:90px 0 0;border-top:4px solid #0565FF;max-width:1500px}
+  li{font-size:36px;line-height:1.4;padding:22px 0;border-bottom:2px solid #24345E}
+</style>
+<div class="wrap">
+  <div class="eyebrow">Install Ready · Kissflow prototype</div>
+  <h1 id="t"></h1><h2 id="s"></h2><ul id="l"></ul>
+</div>
+<script>
+  const d = JSON.parse(decodeURIComponent(location.hash.slice(1) || "%7B%7D"));
+  document.getElementById("t").textContent = d.title || "";
+  document.getElementById("s").textContent = d.subtitle || "";
+  for (const line of d.lines || []) { const li = document.createElement("li"); li.textContent = line; document.getElementById("l").append(li); }
+</script>
