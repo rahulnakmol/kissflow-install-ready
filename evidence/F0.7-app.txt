@@ -1,5 +1,7 @@
-Published app: install-ready-sap
-MOCK_SAP_URL=https://install-ready-sap.apps.grok.bot
+Published app: install-ready-sap-5124
+MOCK_SAP_URL=https://install-ready-sap-5124.apps.grok.bot
+Visibility: public
 GET /health: 200 {"ok":true,"service":"mock-sap"}
 GET /v1/availability with the local mock key: 401 UNAUTHORIZED
+The name install-ready-sap is taken by another app and cannot be updated from this folder.
 Publish result: live, Public. Contract test (F0.8) is not run until the hosted key matches kissflow/mock.local.env.
