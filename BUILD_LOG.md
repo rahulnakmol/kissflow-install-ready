@@ -8,3 +8,4 @@
 | Mon 14 Dec 10:15 | F0.3 | pass: home and development URLs are signed in. Trial banner says 7 days. | evidence/F0.3-signed-in.png |
 | Mon 14 Dec 10:15 | F0.4 | fail: one MUST. Hosted availability returns 401 with the local key. Three SHOULD warnings (recorder session, xAI key, grok CLI). | evidence/F0.4-preflight.md |
 | Mon 14 Dec 10:15 | F0.5 | partial: lines 1–3 and 7–9 pass. Line 4 integrations not in the left nav. Lines 5–6 not confirmed. | evidence/F0.5-kissflow-access.md |
+| Mon 14 Dec 10:21 | F0.5 | lines 5–6 pass: Rahul is super admin and can do anything in the instance. Hosted availability still 401. | evidence/F0.5-kissflow-access.md |
