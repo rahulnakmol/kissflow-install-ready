@@ -5,12 +5,19 @@ import { PLANTS, MATERIALS, STOCK, BATCHES, TRANSFER, SUBSTITUTE_DAYS, EXPEDITE 
 const DOC_PREFIX = { STOCK_TRANSFER: "49", PURCHASE_REQ: "10", QUALITY_NOTIFICATION: "20", GOODS_ISSUE: "50" };
 const DAY = 86400000;
 
-// Swap this for a Postgres-backed store if the host runs more than one instance.
-export function memoryStore() {
+// In-process store. durable.mjs reloads one of these inside a database transaction.
+export function memoryStore(initial) {
   let stock, postings, byKey, seq;
   const reset = () => { stock = structuredClone(STOCK); postings = []; byKey = new Map(); seq = 18000; };
-  reset();
-  return {
+  const load = (state) => {
+    stock = structuredClone(state.stock);
+    postings = structuredClone(state.postings ?? []);
+    byKey = new Map(Object.entries(state.byKey ?? {}));
+    seq = Number(state.seq);
+  };
+  if (initial) load(initial);
+  else reset();
+  const api = {
     reset,
     stock: (m, p) => stock[m]?.[p] ?? 0,
     move: (m, p, q) => { stock[m][p] = (stock[m][p] ?? 0) + q; },
@@ -18,7 +25,20 @@ export function memoryStore() {
     add: (k, fingerprint, doc) => { byKey.set(k, { fingerprint, doc }); postings.unshift(doc); },
     next: () => ++seq,
     list: () => postings,
+    snapshot: () => ({
+      stock: structuredClone(stock),
+      postings: structuredClone(postings),
+      byKey: Object.fromEntries(byKey),
+      seq,
+    }),
   };
+  // Same object the handler already mutates. A durable store replaces this method.
+  api.transaction = (fn) => Promise.resolve(fn(api));
+  return api;
+}
+
+export function seedState() {
+  return memoryStore().snapshot();
 }
 
 const json = (status, body) =>
@@ -86,7 +106,10 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
     const q = url.searchParams;
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
     if (req.method === "GET" && path === "/health") return json(200, { ok: true, service: "mock-sap" });
-    if (req.method === "GET" && path === "/") return new Response(journal(store), { headers: { "content-type": "text/html; charset=utf-8" } });
+    if (req.method === "GET" && path === "/") {
+      const html = await store.transaction((s) => journal(s));
+      return new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } });
+    }
     if (req.headers.get("x-api-key") !== apiKey) return fail(401, "UNAUTHORIZED", "Missing or wrong X-API-Key header.");
 
     if (req.method === "GET" && path === "/v1/availability") {
@@ -95,7 +118,7 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
       if (!PLANTS[plant]) return fail(404, "PLANT_UNKNOWN", `Plant ${plant} not found.`);
       if (!Number.isInteger(qty) || qty <= 0) return fail(422, "QTY_INVALID", "qty must be a whole number above zero.");
       if (!needBy) return fail(422, "DATE_INVALID", "needBy must be a date, such as 2026-12-17.");
-      return json(200, availability(store, { material, plant, qty, needBy }, now()));
+      return store.transaction((s) => json(200, availability(s, { material, plant, qty, needBy }, now())));
     }
 
     if (req.method === "GET" && path.startsWith("/v1/batches/")) {
@@ -120,28 +143,36 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
       if (!MATERIALS[material]) return fail(422, "MATERIAL_UNKNOWN", `Material ${material} not found.`);
       if (!Number.isInteger(qty) || qty <= 0) return fail(422, "QTY_INVALID", "qty must be a whole number above zero.");
 
-      const fingerprint = JSON.stringify([type, jobId, material, qty, fromPlant, toPlant]);
-      const seen = store.find(key);
-      if (seen) return seen.fingerprint === fingerprint
-        ? json(200, { ...seen.doc, replayed: true })
-        : fail(409, "KEY_REUSED", "This Idempotency-Key was used for a different posting.");
+      return store.transaction((s) => {
+        const fingerprint = JSON.stringify([type, jobId, material, qty, fromPlant, toPlant]);
+        const seen = s.find(key);
+        if (seen) return seen.fingerprint === fingerprint
+          ? json(200, { ...seen.doc, replayed: true })
+          : fail(409, "KEY_REUSED", "This Idempotency-Key was used for a different posting.");
 
-      if (type === "STOCK_TRANSFER") {
-        if (!PLANTS[fromPlant] || !PLANTS[toPlant] || fromPlant === toPlant) return fail(422, "PLANT_INVALID", "A transfer needs two different valid plants.");
-        if (store.stock(material, fromPlant) < qty) return fail(422, "STOCK_SHORT", `${fromPlant} has only ${store.stock(material, fromPlant)}.`);
-        store.move(material, fromPlant, -qty);
-        store.move(material, toPlant, qty);
-      }
-      const doc = {
-        ok: true, sapDocument: `${DOC_PREFIX[type]}000${store.next()}`, type, jobId, material, qty, fromPlant, toPlant,
-        postedAt: new Date(now()).toISOString().slice(0, 19).replace("T", " "), replayed: false, message: `${type} posted for ${jobId}`,
-      };
-      store.add(key, fingerprint, doc);
-      return json(201, doc);
+        if (type === "STOCK_TRANSFER") {
+          if (!PLANTS[fromPlant] || !PLANTS[toPlant] || fromPlant === toPlant) return fail(422, "PLANT_INVALID", "A transfer needs two different valid plants.");
+          if (s.stock(material, fromPlant) < qty) return fail(422, "STOCK_SHORT", `${fromPlant} has only ${s.stock(material, fromPlant)}.`);
+          s.move(material, fromPlant, -qty);
+          s.move(material, toPlant, qty);
+        }
+        const doc = {
+          ok: true, sapDocument: `${DOC_PREFIX[type]}000${s.next()}`, type, jobId, material, qty, fromPlant, toPlant,
+          postedAt: new Date(now()).toISOString().slice(0, 19).replace("T", " "), replayed: false, message: `${type} posted for ${jobId}`,
+        };
+        s.add(key, fingerprint, doc);
+        return json(201, doc);
+      });
     }
 
-    if (req.method === "GET" && path === "/v1/postings") return json(200, { ok: true, count: store.list().length, postings: store.list() });
-    if (req.method === "POST" && path === "/v1/reset") { store.reset(); return json(200, { ok: true, message: "Demo data reset." }); }
+    if (req.method === "GET" && path === "/v1/postings") {
+      const postings = await store.transaction((s) => s.list());
+      return json(200, { ok: true, count: postings.length, postings });
+    }
+    if (req.method === "POST" && path === "/v1/reset") {
+      await store.transaction((s) => { s.reset(); });
+      return json(200, { ok: true, message: "Demo data reset." });
+    }
     return fail(404, "NOT_FOUND", `${req.method} ${path} is not part of this mock.`);
   };
 }

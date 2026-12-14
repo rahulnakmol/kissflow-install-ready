@@ -1,7 +1,8 @@
 import { createServer } from "node:http";
 import { createHandler } from "./sap-mock.mjs";
+import { durableStore } from "./durable.mjs";
 
-const handle = createHandler({ apiKey: process.env.MOCK_SAP_KEY });
+const handle = createHandler({ apiKey: process.env.MOCK_SAP_KEY, store: durableStore() });
 const port = Number(process.env.PORT || 8080);
 
 createServer(async (req, res) => {
@@ -15,7 +16,7 @@ createServer(async (req, res) => {
     res.writeHead(out.status, Object.fromEntries(out.headers));
     res.end(await out.text());
   } catch (e) {
-    console.error(e);
+    console.error(e instanceof Error ? e.message : "request failed");
     res.writeHead(500, { "content-type": "application/json" });
     res.end('{"ok":false,"code":"INTERNAL"}');
   }
