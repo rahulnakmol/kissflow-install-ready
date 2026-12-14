@@ -99,7 +99,8 @@ function journal(store) {
 }
 
 export function createHandler({ apiKey, store = memoryStore(), now = () => Date.now() }) {
-  if (!apiKey) throw new Error("MOCK_SAP_KEY is required");
+  // Fail closed until MOCK_SAP_KEY is set. Do not invent a key: a fallback in this file would ship with the app.
+  const key = typeof apiKey === "string" ? apiKey : "";
   return async function handle(req) {
     const url = new URL(req.url);
     const path = url.pathname.replace(/^\/api(?=\/)/, "").replace(/\/+$/, "") || "/";
@@ -110,7 +111,7 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
       const html = await store.transaction((s) => journal(s));
       return new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } });
     }
-    if (req.headers.get("x-api-key") !== apiKey) return fail(401, "UNAUTHORIZED", "Missing or wrong X-API-Key header.");
+    if (!key || req.headers.get("x-api-key") !== key) return fail(401, "UNAUTHORIZED", "Missing or wrong X-API-Key header.");
 
     if (req.method === "GET" && path === "/v1/availability") {
       const material = q.get("material"), plant = q.get("plant"), qty = Number(q.get("qty")), needBy = toDay(q.get("needBy"));
