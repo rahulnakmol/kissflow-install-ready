@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F1.0. Connection Install Ready is listed in ZZ Spike at 11:15 IST. No key was visible.
-- Next task: F1.2, blocked. Process Spike lookup exists. Stock check remote lookup returned 200 once. The formula was not proven on the live response. Waiting for Rahul to reply retest or fallback.
+- Last verified task: F1.2. Remote lookup Stock check returned 200 at 11:34 IST. The formula outputs Transfer from the live response.
+- Next task: F1.3. HTTP POST to `/v1/postings` in ZZ Spike.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
@@ -12,7 +12,8 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 
 ## What exists in Kissflow
 - App `ZZ Spike`, Draft, no description. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps under Explore > Managed by me > Apps. Created from scratch.
-- Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list. IDs are in kissflow/ledger.md.
+- Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list.
+- Process `Spike lookup` in ZZ Spike. Field `Stock check` (`Stock_check`) is a Remote lookup GET to `/v1/availability`. Field `Suggested option` (`Untitled_Field`) formula is `Stock_check.extractText("$.recommendedOption", 1)`. IDs are in kissflow/ledger.md.
 
 ## Open issues and decisions
 - Signed in at https://kfdw-045.kissflow.com/view/home. Development URL shows the orange "Kfdw-045 Development" tag. No apps yet. Trial ends in 7 days (21 December).

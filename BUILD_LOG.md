@@ -18,3 +18,4 @@
 | Mon 14 Dec 11:15 | F1.0 | pass: connection Install Ready is listed in ZZ Spike. Connection ID install-ready. No key is visible. | evidence/F1.0-connection.png |
 
 | Mon 14 Dec 11:27 | F1.2 | not passed. Test API was 200 and the response included optionsSummary before the formula existed. The formula text is Stock_check.extractText("$.recommendedOption", 1) and Evaluate showed Transfer from a short sample. A second Test API is blocked while that formula depends on Stock check. The Kissflow evaluate dialog calls its sample inputs AI-generated; that wording is the product's, and the suggestion is not labeled that way. | evidence/F1.2-test-api-200.png |
+| Mon 14 Dec 11:34 | F1.2 | pass: Test API 200, live response includes optionsSummary, formula Stock_check.extractText("$.recommendedOption", 1) outputs Transfer from that live object. Read back after reload. | evidence/F1.2-remote-lookup.png |
