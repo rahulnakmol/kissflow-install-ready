@@ -17,3 +17,6 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Page | Home Page | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/page/Home_Page_A00 | F1.4 |
 | Integration | Spike update | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/integration/Spike_update_A00 | F1.4 |
 | App runtime | ZZ Spike production | https://kfdw-045.kissflow.com/view/application/ZZ_Spike_A00 | F1.4 |
+| Role | Spike crew | Rahul is the only member | F1.5 |
+| Process | Spike steps | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_steps_A00 | F1.5 |
+| Step | Close | assigned to role Spike crew | F1.5 |

@@ -25,3 +25,5 @@
 | Mon 14 Dec 11:53 | F1.4 | not passed. Dataform Spike calc exists. Doubled formula is Source_qty * 2 and read back after reload. All items cannot be opened: the Home page Table view only responds to drag, and two clicks did nothing. Waiting for Rahul to drag Views > Table onto the Home page. | evidence/F1.4-needs-drag.png |
 | Mon 14 Dec 12:08 | F1.4 | not passed. The table is on the Home page. The list shows Source qty 10 and Doubled 20 without opening the row. Spike update cannot select Spike calc: the Install Ready connection says No item found. Not deployed. Waiting for Rahul to reply deploy. | evidence/F1.4-list-before.png |
 | Mon 14 Dec 12:29 | F1.4 | pass: ZZ Spike deployed. Update an item set Source qty to 90 in production. The list shows Doubled 180 without opening the row. Formula read back as Source_qty * 2. | evidence/F1.4-formula.png |
+
+| Mon 14 Dec 12:47 | F1.5 | pass: Rahul is in Spike crew. Close is assigned to that role. My items showed Close for the item he started, and he submitted it. The item is completed. | evidence/F1.5-same-user-steps.png |
