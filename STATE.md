@@ -3,8 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F4.4. Kissflow Dataform connection `install-ready-key` is in Install Ready at 20:37 IST. No key is visible.
-- Next task: F4.5, blocked on deploy. 2 Post to SAP is mapped. 1 Open the gate and 3 Close the gate cannot see Install Job until Install Ready is deployed. Waiting for Rahul to reply deploy.
+- Last verified task: F4.6. Slice 1 passed at 22:56 IST. IJ-1042 shortage posted 4900018001 and Gate 2 is Closed. Main blocker was cleared by hand. Readiness is In progress because gates 1 and 3 are still Open.
+- Next task: F4.7. Control room page Which crews can roll?
+- Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.

@@ -107,3 +107,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - The workflow add menu has no approval step type. Conditional user steps can skip Engineering approval and Cost approval. Reject cannot be routed back. A new parallel branch comes as a pair, so the spare branch is conditioned on Receiving instead of Always. (2026-12-14)
 - Click Use my Kissflow account on an integration trigger when it does not ask for a typed key. A Kissflow Dataform connection does not satisfy a process trigger. (2026-12-14)
 - The Dataform connector in Install Ready still lists only deployed apps. Install Job stays hidden until Install Ready is deployed. (2026-12-14)
+- Use my Kissflow account on a dataform action creates a connection that can update the development row. An empty Main blocker is dropped when Stop sending NULL values is on. (2026-12-14)

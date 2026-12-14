@@ -70,6 +70,8 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Integration | 2 Post to SAP | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/2_Post_to_SAP_A00 · Transfer and Expedite HTTP. SAP document mapped from sapDocument. SAP status Posted. Auto retry on. | F4.5 |
 | Integration | 3 Close the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/3_Close_the_gate_A00 · trigger and Shortage condition, no dataform action yet | F4.5 |
 | Connection | Mock SAP none | CustomAuth - Mock SAP none. No authentication. The mock key is only in the X-API-Key header. | F4.5 |
+| Connection | Kissflow Dataform #388 | Created with Use my Kissflow account. The gate updates use this account and can see the development Install Job row. | F4.5 |
+| App | Install Ready deployed | Deployed to kfdw-045. Integrations 1, 2 and 3 were on in the builder before the last deploy. | F4.6 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |

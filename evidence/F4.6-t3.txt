@@ -1,0 +1,9 @@
+
+> verify:sap
+> node scripts/verify-sap.mjs T3
+
+ok   exactly one STOCK_TRANSFER for IJ-1042 (found 1)
+ok   qty 180
+ok   OMA1 to DSM1
+ok   document starts with 49
+PASS T3
