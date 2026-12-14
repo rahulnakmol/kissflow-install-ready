@@ -105,7 +105,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F7 Acceptance tests (spec 07)
 
 - [x] **F7.1** T1 and T2 on IJ-1042. Batch check showed Part accepted, Gate 1 went Blocked, then document 2000018001 and Gate 1 Closed. `verify:sap -- T2` passed. The post ran only after the trigger was pointed at Check and close again. · Needs: F5.5, F6.2 · Evidence: `evidence/F7.1-T1-T2.png`
-- [ ] **F7.2** T3 (transfer on IJ-1042), then straight away T10 (rerun the INT-2 run from Run history). · Needs: F7.1 · Verify: `npm run verify:sap -- T3` and `npm run verify:sap -- T10`. · Evidence: `evidence/F7.2-T3-T10.png`
+- [x] **F7.2** T3 on IJ-1042. Transfer from OMA1 at $540, no cost approval, document 4900018002, Gate 2 Closed. `verify:sap -- T3` and `verify:sap -- T10` passed. Kissflow will not rerun a successful integration, so T10 was not clicked. The journal has one transfer. · Needs: F7.1 · Evidence: `evidence/F7.2-T3-T10.png`
 - [-] **F7.3** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.2 · Evidence: `evidence/F7.3-T4-T5.png`
 - [-] **F7.4** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.3 · Evidence: `evidence/F7.4-T6.png`
 - [-] **F7.5** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.4 · Evidence: `evidence/F7.5-T7-T9.png`

@@ -113,3 +113,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - An integration that is On must be turned off before a new path can be saved, then turned on again. A new process field is missing from the trigger until a retest or deploy, so Open the gate leaves Main blocker empty on Receiving. (2026-12-15)
 - A page button cannot open a process from Redirection. Report a problem uses kf.app.getProcess("Readiness_Exception_A00").createItem() and openForm. (2026-12-15)
 - Moving Check and close leaves Post to SAP pointed at the old step. Re-select that step in the trigger or the integration does not run. (2026-12-15)
+- Kissflow run history can rerun a failed integration only. A successful Post to SAP run has no rerun control. (2026-12-15)

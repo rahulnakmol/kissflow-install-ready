@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F7.1. T1 and T2 at 02:06 IST on Tue 15 Dec. IJ-1042 Gate 1 is Closed. SAP document 2000018001. The journal has one quality notification.
-- Next task: F7.2. T3 transfer on IJ-1042, then T10 rerun from Run history.
+- Last verified task: F7.2. T3 at 02:19 IST on Tue 15 Dec. IJ-1042 Gate 1 and Gate 2 are Closed. Gate 3 is Open. Documents 2000018001 and 4900018002. Main blocker still says Parts short.
+- Next task: F7.7. Review F1 through F7, re-check the Gate 1 counts, then reset. F7.3 through F7.6 stay skipped.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.

@@ -68,6 +68,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Workflow | Receiving branch | Exception type Receiving. Unnamed branch. | F5.3 |
 | Step | Inspect delivery | Warehouse Lead, 4 hours. Warehouse Lead can Initiate. | F5.3 |
 | Test | T1 T2 | IJ-1042 Receiving. Document 2000018001. Gate 1 Closed. | F7.1 |
+| Test | T3 | IJ-1042 Shortage. Transfer OMA1, $540. Document 4900018002. Gate 2 Closed. Main blocker still Parts short. | F7.2 |
 | Step | Quality decision | Quality Engineer, 4 hours. User step, not an approval type. | F5.3 |
 | Workflow | Site branch | Exception type Site. | F5.3 |
 | Step | Confirm site and crew | Field Supervisor, 8 hours | F5.3 |
