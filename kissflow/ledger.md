@@ -80,6 +80,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | App | Install Ready deployed | Deployed to kfdw-045. Integrations 1, 2 and 3 were on in the builder before the last deploy. | F4.6 |
 | Page | Which crews can roll? | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Which_crews_can_roll_A00 | F4.7 |
 | Report | Blocked by main blocker | Install Job chart report. Main blocker by count of Job ID. Filter Readiness equals Blocked. | F6.1 |
+| Button | Report a problem | Which crews can roll? Opens a new Readiness Exception. Colour #0565FF. | F6.2 |
 | Reset | IJ-1042 | Gates Open, Main blocker empty, Job status Planned, install date 2026-12-17. Journal empty. | F4.8 |
 | Section | Receiving | Visible when Exception type is Receiving | F5.1 |
 | Field | Batch | Batch, text | F5.1 |

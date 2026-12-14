@@ -93,3 +93,5 @@
 | Tue 15 Dec 01:24 | clock | Rahul asked for the next task, so the loop continues. | |
 
 | Tue 15 Dec 01:35 | F6.1 | pass: Which crews can roll? shows five bars of count 1: Certificate missing, Customer access, Damaged delivery, Parts short, Permit pending. The report filters Readiness to Blocked. Cards still read Ready 2, Blocked 5, In progress 3, Blocked value 198,000. | evidence/F6.1-chart.png |
+
+| Tue 15 Dec 01:44 | F6.2 | pass: Report a problem opens a Readiness Exception draft with Exception type visible. The draft was discarded. My items has no open item. There is no Release a crew button. Cards still read Ready 2, Blocked 5, In progress 3, Blocked value 198,000. The journal is empty. | evidence/F6.2-buttons.png |

@@ -100,7 +100,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F6 Control room completion
 
 - [x] **F6.1** Bar chart of blocked jobs by Main blocker. Five bars, each count 1: Certificate missing, Customer access, Damaged delivery, Parts short, Permit pending. · Spec: 06 §4.2 · Needs: F4.7 · Evidence: `evidence/F6.1-chart.png`
-- [ ] **F6.2** Button `Report a problem` (opens a new Readiness Exception). `Release a crew` is added in F8.1. · Spec: 06 §4.2 · Needs: F4.7 · Evidence: `evidence/F6.2-buttons.png`
+- [x] **F6.2** Button `Report a problem` opens a new Readiness Exception. The draft was discarded. Release a crew is not on the page. · Spec: 06 §4.2 · Needs: F4.7 · Evidence: `evidence/F6.2-buttons.png`
 
 ## F7 Acceptance tests (spec 07)
 

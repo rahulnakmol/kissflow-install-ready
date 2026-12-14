@@ -111,3 +111,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Kissflow Yes/No field always defaults to Yes or No. It cannot be left empty. Site fields default to No. (2026-12-14)
 - A workflow step moves from its three-dot menu. Check and close belongs after the branch join, so Receiving and Site reach it. (2026-12-14)
 - An integration that is On must be turned off before a new path can be saved, then turned on again. A new process field is missing from the trigger until a retest or deploy, so Open the gate leaves Main blocker empty on Receiving. (2026-12-15)
+- A page button cannot open a process from Redirection. Report a problem uses kf.app.getProcess("Readiness_Exception_A00").createItem() and openForm. (2026-12-15)
