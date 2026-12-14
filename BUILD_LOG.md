@@ -27,3 +27,5 @@
 | Mon 14 Dec 12:29 | F1.4 | pass: ZZ Spike deployed. Update an item set Source qty to 90 in production. The list shows Doubled 180 without opening the row. Formula read back as Source_qty * 2. | evidence/F1.4-formula.png |
 
 | Mon 14 Dec 12:47 | F1.5 | pass: Rahul is in Spike crew. Close is assigned to that role. My items showed Close for the item he started, and he submitted it. The item is completed. | evidence/F1.5-same-user-steps.png |
+
+| Mon 14 Dec 13:16 | F1.6 | not passed. Crew note is Hidden on Start and Editable on Close, and the start form showed only Note. Submit failed. Development and production home pages return an unexpected error. Close was not opened. | evidence/F1.6-start-hidden.png |
