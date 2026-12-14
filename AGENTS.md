@@ -108,3 +108,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - Click Use my Kissflow account on an integration trigger when it does not ask for a typed key. A Kissflow Dataform connection does not satisfy a process trigger. (2026-12-14)
 - The Dataform connector in Install Ready still lists only deployed apps. Install Job stays hidden until Install Ready is deployed. (2026-12-14)
 - Use my Kissflow account on a dataform action creates a connection that can update the development row. An empty Main blocker is dropped when Stop sending NULL values is on. (2026-12-14)
+- A Kissflow Yes/No field always defaults to Yes or No. It cannot be left empty. Site fields default to No. (2026-12-14)

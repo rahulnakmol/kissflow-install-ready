@@ -79,6 +79,10 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Batch check | Batch_check, remote lookup GET /v1/batches/{Batch}, path $.summary | F5.1 |
 | Field | Quality decision | Quality_decision. Accept all, Accept good units only, Reject all. | F5.1 |
 | Field | Blocker found | Blocker_found. Damaged delivery, Wrong firmware, Certificate missing. | F5.1 |
+| Section | Site | Visible when Exception type is Site | F5.2 |
+| Field | Customer confirmed | Customer_confirmed, Yes/No, default No | F5.2 |
+| Field | Permit in hand | Permit_in_hand, Yes/No, default No | F5.2 |
+| Field | Crew qualified | Crew_qualified, Yes/No, default No | F5.2 |
 | Menu | Which crews can roll? | Main Navigation. Roles: Deployment Planner and Operations Manager only. | F4.7 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
