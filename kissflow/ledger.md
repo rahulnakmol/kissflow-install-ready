@@ -31,6 +31,8 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Job status | Job_status. Planned, Released. Default Planned | F3.3 |
 | Field | Gates closed | Gates_closed, number formula, sum of the three gates | F3.4 |
 | Field | Readiness | Readiness, text formula, spec IF with double-pipe or | F3.4 |
+| Page | Admin data | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Admin_data_A00 | F3.6 |
+| Menu | Admin data | Main Navigation item, visible to Admin only | F3.6 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |

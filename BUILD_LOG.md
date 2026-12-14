@@ -53,3 +53,10 @@
 
 | Mon 14 Dec 15:15 | F3.5 | not passed. Install Job and Material form access matches the role table. Gate and Job status fields have no per-role read-only control. They were not hidden. | evidence/F3.5-permissions.png |
 | Mon 14 Dec 15:22 | F3.5 | pass: Rahul said continue and not to wait. Form access matches the role table. Gates and Job status stay editable for Admin and Deployment Planner. | evidence/F3.5-permissions.png |
+
+| Mon 14 Dec 15:36 | F3.6 | pass: Admin data shows Material and Install Job, each All items, Import on. The menu item is Admin only. Read back after reload. | evidence/F3.6-admin-page.png |
+| Mon 14 Dec 15:36 | clock | Mon 15:30 checkpoint missed. F3.7 is still open, so Gate 1 has not passed. No step is failing. Continuing. | |
+
+## F3.7 acceptance (before acting)
+
+Import seed-data/materials.csv, then seed-data/install_jobs.csv, through the Admin data Import. Do not map Gates closed or Readiness. After reload, Install Job shows 12 rows. Readiness is 5 Blocked, 3 In progress, 2 Ready, 2 Released. The five Blocked job values total 198000. Evidence evidence/F3.7-gate1.png.
