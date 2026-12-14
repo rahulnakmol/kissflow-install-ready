@@ -90,3 +90,6 @@
 
 | Tue 15 Dec 01:13 | F5.5 | pass: the eight steps match the permission matrix. Read back after reload from the field menus. Parts and Cost USD are hidden on Inspect delivery. SAP is hidden on Start and read-only on Check and close. No item was submitted. The journal is still empty. | evidence/F5.5-field-perms.png |
 | Tue 15 Dec 01:13 | clock | Tue 01:00 stop. The loop stops here. F5 is green. F6 is next. | |
+| Tue 15 Dec 01:24 | clock | Rahul asked for the next task, so the loop continues. | |
+
+| Tue 15 Dec 01:35 | F6.1 | pass: Which crews can roll? shows five bars of count 1: Certificate missing, Customer access, Damaged delivery, Parts short, Permit pending. The report filters Readiness to Blocked. Cards still read Ready 2, Blocked 5, In progress 3, Blocked value 198,000. | evidence/F6.1-chart.png |

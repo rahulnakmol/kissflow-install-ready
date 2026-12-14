@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F5.5. Field permissions at 01:13 IST on Tue 15 Dec. The matrix matches. The journal is empty.
-- Next task: F6.1. Bar chart of blocked jobs by Main blocker. The Tue 01:00 stop has been reached. Do not start F6 until Rahul replies.
+- Last verified task: F6.1. Blocked-jobs chart at 01:35 IST on Tue 15 Dec. Five bars, each count 1.
+- Next task: F6.2. Button Report a problem on the control room.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
