@@ -2,10 +2,9 @@ import { createServer } from "node:http";
 import { createHandler } from "./sap-mock.mjs";
 import { durableStore } from "./durable.mjs";
 
-const apiKey = process.env.MOCK_SAP_KEY ?? "";
 const published = (process.env.CURSOR_APP_ID?.trim() ?? "") !== "";
-if (!apiKey && !published) throw new Error("MOCK_SAP_KEY is required");
-const handle = createHandler({ apiKey, store: durableStore() });
+if (!(process.env.MOCK_SAP_KEY ?? "") && !published) throw new Error("MOCK_SAP_KEY is required");
+const handle = createHandler({ apiKey: () => process.env.MOCK_SAP_KEY ?? "", store: durableStore() });
 const port = Number(process.env.PORT || 8080);
 
 createServer(async (req, res) => {
