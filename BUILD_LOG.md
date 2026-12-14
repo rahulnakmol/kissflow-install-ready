@@ -34,3 +34,5 @@
 | Mon 14 Dec 14:03 | F1.6b | pass: Or check saved IF with a double-pipe or inside it, no formula error. Evaluate returned yes for Source qty 90. Read back after reload. F3.4 can use the spec Readiness formula. | evidence/F1.6b-formula-or.png |
 
 | Mon 14 Dec 14:04 | F1.7 | pass: spike results list S1 through S6, all pass. Custom HTTP is the only spec fallback. Review requested. | evidence/F1-results.md |
+
+| Mon 14 Dec 14:12 | F2.1 | pass: Install Ready is listed as Draft. Description matches the spec. Builder is open in development. Created from scratch. | evidence/F2.1-app.png |

@@ -3,15 +3,16 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F1.7. Spike results are in evidence/F1-results.md at 14:04 IST.
-- Next task: F2.1, waiting. Rahul is reviewing the spike results. Reply done to create Install Ready.
+- Last verified task: F2.1. Install Ready is listed as Draft at 14:12 IST. Rahul accepted the spike results.
+- Next task: F2.2. Create the five roles, names only.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
-- Kissflow app: ZZ Spike, deployed to production. Install Ready is not created.
+- Kissflow app: Install Ready, Draft. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home. ZZ Spike stays deployed.
 
 ## What exists in Kissflow
-- App `ZZ Spike`, deployed to production. Created from scratch. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps. Development runtime: https://development-kfdw-045.kissflow.com/view/application/ZZ_Spike_A00
+- App `Install Ready`, Draft, description `Checks that parts, paperwork and sites are ready before a crew leaves the depot`. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps. Created from scratch. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home
+- App `ZZ Spike`, deployed to production. Created from scratch. Development runtime: https://development-kfdw-045.kissflow.com/view/application/ZZ_Spike_A00
 - Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list.
 - Process `Spike lookup` in ZZ Spike. Field `Stock check` (`Stock_check`) is a Remote lookup GET to `/v1/availability`. Field `Suggested option` (`Untitled_Field`) formula is `Stock_check.extractText("$.recommendedOption", 1)`.
 - Integration `Spike post` in ZZ Spike. Make an HTTP call (Custom), POST `/v1/postings`, headers `X-API-Key`, `Idempotency-Key`, `Content-Type`. Output includes `sapDocument`. Trigger is a webhook because the process trigger asked for another access key. Connection `Spike HTTP none` has no authentication.
