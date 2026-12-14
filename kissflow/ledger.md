@@ -70,6 +70,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Step | Quality decision | Quality Engineer, 4 hours. User step, not an approval type. | F5.3 |
 | Workflow | Site branch | Exception type Site. | F5.3 |
 | Step | Confirm site and crew | Field Supervisor, 8 hours | F5.3 |
+| Permission | Step fields | Matrix in spec 04 §2.3. Parts and Cost USD hidden on Inspect delivery. SAP hidden on Start, read-only on Check and close. | F5.5 |
 | Connection | Kissflow Dataform | Kissflow Dataform - install-ready-key · ID install-ready-key · https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/connection/list | F4.4 |
 | Integration | 1 Open the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/1_Open_the_gate_A00 · Shortage sets Gate 2 Blocked. Receiving sets Gate 1 Blocked. Site sets Gate 3 Blocked and Main blocker Customer access. Receiving Main blocker is empty. On. | F5.4 |
 | Integration | 2 Post to SAP | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/2_Post_to_SAP_A00 · Transfer and Receiving HTTP write sapDocument and Posted. Expedite HTTP has no document update. Substitute and Site set SAP status Not needed. Auto retry on. | F5.4 |

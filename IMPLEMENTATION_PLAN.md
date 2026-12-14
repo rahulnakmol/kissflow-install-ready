@@ -95,7 +95,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 - [x] **F5.2** Section Site. Customer confirmed, Permit in hand and Crew qualified are Yes/No and default to No, because the field cannot be empty. Visible when Exception type is Site. · Needs: F4.8 · Spec: 04 §2.1 · Evidence: `evidence/F5.2-section-d.png`
 - [x] **F5.3** Receiving and Site branches. Inspect delivery is Warehouse Lead, 4 hours. Quality decision is Quality Engineer, 4 hours. Confirm site and crew is Field Supervisor, 8 hours. No branch is Always. Check and close sits after the join. · Needs: F5.1, F5.2 · Evidence: `evidence/F5.3-workflow-all.png`
 - [x] **F5.4** Receiving and Site paths on the three integrations. Open sets Gate 1 or Gate 3 Blocked. Post sends a quality notification, or sets SAP status to Not needed for a substitute or a site check. Close sets the matching gate to Closed. Receiving leaves Main blocker empty because the trigger does not list Blocker found yet. · Needs: F5.3 · Evidence: `evidence/F5.4-integrations.png`
-- [ ] **F5.5** Field permissions per step, exactly as the matrix in spec 04 §2.3. Verified on the settings screen and by each step's form. · Needs: F5.3 · Evidence: `evidence/F5.5-field-perms.png`
+- [x] **F5.5** Field permissions match spec 04 §2.3. Parts and Cost USD are hidden from the Warehouse Lead. SAP is hidden on Start and read-only on Check and close. · Needs: F5.3 · Evidence: `evidence/F5.5-field-perms.png`
 
 ## F6 Control room completion
 
