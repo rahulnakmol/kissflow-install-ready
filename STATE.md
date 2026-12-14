@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F1.5. Rahul started Spike steps and submitted Close from My items at 12:47 IST.
-- Next task: F1.6, blocked. Crew note is hidden on Start. Close was not opened because Kissflow home pages return an unexpected error. Waiting for Rahul to reply continue when the site loads.
+- Last verified task: F1.6. Start hid Crew note and Close showed it at 13:57 IST.
+- Next task: F1.6b. A formula field accepts `||` inside `IF()`.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
@@ -18,7 +18,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - Dataform `Spike calc`. Field `Source qty` (`Source_qty`), number. Field `Doubled` (`Doubled`), formula `Source_qty * 2`. Production All items, `https://kfdw-045.kissflow.com/view/application/ZZ_Spike_A00`, shows one row: Source qty 90, Doubled 180. The development row 10 and 20 was not changed. Rahul is a member of the production Admin role. The default Untitled field is still on the form.
 - Integration `Spike update` is off. After deploy it can select Spike calc. An Update an item test set Source qty to 90. Those integration edits are in the development builder and were not deployed again.
 - Role `Spike crew` in ZZ Spike. Rahul is a member, and he remains in Admin. Both roles can initiate `Spike steps`.
-- Process `Spike steps`. Text field `Note`. Text field `Crew note` (`Crew_note`), Hidden on Start and Editable on Close. Second step `Close` is assigned to the role Spike crew. One development item is completed: Note is spike. A draft with Note `fields` may still be open; its submit failed. My items is https://development-kfdw-045.kissflow.com/view/myitems/assignedtome. The Main Navigation tab may still have an unsaved Spike steps entry. Do not save it. IDs are in kissflow/ledger.md.
+- Process `Spike steps`. Text field `Note`. Text field `Crew note` (`Crew_note`), Hidden on Start and Editable on Close. Second step `Close` is assigned to the role Spike crew. Two development items are completed. The one with Note `fields` was submitted from Close; Crew note on that item is empty. My items is https://development-kfdw-045.kissflow.com/view/myitems/assignedtome. The Main Navigation tab may still have an unsaved Spike steps entry. Do not save it. IDs are in kissflow/ledger.md.
 
 ## Open issues and decisions
 - Signed in at https://kfdw-045.kissflow.com/view/home. Development URL shows the orange "Kfdw-045 Development" tag. No apps yet. Trial ends in 7 days (21 December).

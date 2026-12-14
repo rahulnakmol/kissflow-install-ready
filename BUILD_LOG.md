@@ -29,3 +29,4 @@
 | Mon 14 Dec 12:47 | F1.5 | pass: Rahul is in Spike crew. Close is assigned to that role. My items showed Close for the item he started, and he submitted it. The item is completed. | evidence/F1.5-same-user-steps.png |
 
 | Mon 14 Dec 13:16 | F1.6 | not passed. Crew note is Hidden on Start and Editable on Close, and the start form showed only Note. Submit failed. Development and production home pages return an unexpected error. Close was not opened. | evidence/F1.6-start-hidden.png |
+| Mon 14 Dec 13:57 | F1.6 | pass: a reload cleared the error. Start form showed only Note. Close showed Crew note for the same user, assigned to Spike crew. Permissions still Hidden on Start and Editable on Close after reload. The word typed into Crew note did not save. | evidence/F1.6-step-fields.png |

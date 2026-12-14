@@ -96,3 +96,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Home page Table view is added by dragging Views > Table onto the page. Clicking it does nothing. Drag it; do not hand that step to Rahul. (2026-12-14)
 - The Kissflow Dataform connector lists a dataform only after the app is deployed, and it reads production rows. (2026-12-14)
 - A new process role defaults to No access. Set Initiate, or submit fails with "You don't have permission to submit this item anymore." The same user can then complete a later role step from My items. (2026-12-14)
+- A Kissflow page that shows an unexpected error can be a stale tab. Reload it before treating the site as down. Step field permissions can hide a field on Start and show it on the next step for the same user. (2026-12-14)
