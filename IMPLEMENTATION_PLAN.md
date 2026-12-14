@@ -52,7 +52,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F1 Spike tests (prove the risky parts first)
 
 - [ ] **F1.0** [HUMAN] Kissflow access key. The agent opens the integration connection screen in `ZZ Spike` (after F1.1) and stops. Rahul takes over (cloud: the desktop), creates the access key, enters it, and names the connection `Install Ready`. The agent never sees or types the key. · Needs: F1.1 · Verify: the connection is listed and no key is visible. · Evidence: `evidence/F1.0-connection.png`
-- [ ] **F1.1** Create a scratch app `ZZ Spike` from scratch. · Needs: F0.6 · Spec: 02 §0.2 · Verify: app listed. · Evidence: `evidence/F1.1-spike-app.png`
+- [x] **F1.1** Create a scratch app `ZZ Spike` from scratch. · Needs: F0.6 · Spec: 02 §0.2 · Verify: app listed. · Evidence: `evidence/F1.1-spike-app.png`
 - [ ] **F1.2** S1: a Remote lookup field calling `/v1/availability` (the agent types the mock key from `kissflow/mock.local.env` into the `X-API-Key` header), plus a formula `Stock_check.extractText("$.recommendedOption", 1)`. · Needs: F1.1 · Verify: Test API returns 200; path finder shows `optionsSummary`; the formula shows `Transfer`. · Evidence: `evidence/F1.2-remote-lookup.png`
 - [ ] **F1.3** S2: an integration HTTP POST to `/v1/postings` with headers `X-API-Key` and `Idempotency-Key`. · Needs: F1.0 · Verify: 201, `sapDocument` mappable; then `npm run verify:sap -- reset`. · Evidence: `evidence/F1.3-http-post.png`
 - [ ] **F1.4** S3: a formula recalculates after an integration updates the record. · Needs: F1.3 · Evidence: `evidence/F1.4-formula.png`

@@ -14,3 +14,4 @@
 | Mon 14 Dec 10:54 | F0.8 | pass: PASS hosted mock matches the contract, including the 120 second journal check. | evidence/F0.8-test-remote.txt |
 | Mon 14 Dec 10:54 | F0.4 | pass: all MUST checks. Three SHOULD warnings: recorder session, xAI key, grok CLI. | evidence/F0.4-preflight.md |
 | Mon 14 Dec 10:54 | F0.6 | pass: access gate. RALPH_ACTIVE created. No Kissflow app created. | evidence/F0-access-report.md |
+| Mon 14 Dec 10:57 | F1.1 | pass: scratch app ZZ Spike is listed under Explore, Managed by me, Apps, status Draft, after a reload. Created with Create from scratch. | evidence/F1.1-spike-app.png |
