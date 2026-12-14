@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F3.7. Gate 1 passed at about 15:50 IST. 12 jobs: 5 Blocked, 3 In progress, 2 Ready, 2 Released. Blocked total $198,000. 4 materials.
-- Next task: F4.0. Record the mock URL, then F4.1 the exception form.
+- Last verified task: F4.0. Mock URL for good is https://install-ready-sap-5124.apps.grok.bot. check:mock passed at 15:47 IST.
+- Next task: F4.1. Readiness Exception form, sections A and E.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.

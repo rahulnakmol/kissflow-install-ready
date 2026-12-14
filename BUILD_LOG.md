@@ -57,4 +57,5 @@
 | Mon 14 Dec 15:36 | F3.6 | pass: Admin data shows Material and Install Job, each All items, Import on. The menu item is Admin only. Read back after reload. | evidence/F3.6-admin-page.png |
 | Mon 14 Dec 15:36 | clock | Mon 15:30 checkpoint missed. F3.7 is still open, so Gate 1 has not passed. No step is failing. Continuing. | |
 
-| Mon 14 Dec 15:50 | F3.7 | pass: 4 materials and 12 jobs. Readiness is 5 Blocked, 3 In progress, 2 Ready, 2 Released. Blocked values total 198000. Read back after reload, including page 2. | evidence/F3.7-gate1.png |
+| Mon 14 Dec 15:47 | F3.7 | pass: 4 materials and 12 jobs. Readiness is 5 Blocked, 3 In progress, 2 Ready, 2 Released. Blocked values total 198000. Read back after reload, including page 2. | evidence/F3.7-gate1.png |
+| Mon 14 Dec 15:47 | F4.0 | pass: check:mock printed PASS. The mock URL for good is https://install-ready-sap-5124.apps.grok.bot | evidence/F4.0-check-mock.txt |

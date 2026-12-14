@@ -1,0 +1,7 @@
+ok   /health is public
+ok   API rejects calls without the key
+ok   availability: Transfer from Omaha depot: arrives 2026-12-15, meets the 2026-12-17 install date, costs $540.
+     options: {"Transfer":[540,true],"Substitute":[1620,true],"Expedite":[6200,false]}
+PASS mock SAP is ready for Kissflow
+
+URL: https://install-ready-sap-5124.apps.grok.bot
