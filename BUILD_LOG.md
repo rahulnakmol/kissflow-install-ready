@@ -83,3 +83,5 @@
 | Mon 14 Dec 23:39 | F5.1 | pass: Receiving shows for Exception type Receiving. Batch GM-B7731 shows Part accepted: 140 good, 180 failed of 320. Quality decision and Blocker found lists match. Read back after reload. The draft was discarded. | evidence/F5.1-section-b.png |
 
 | Mon 14 Dec 23:46 | F5.2 | pass: Site shows when Exception type is Site. Customer confirmed, Permit in hand and Crew qualified are Yes/No. Each defaults to No, because the field cannot be empty. Receiving and Parts are still there. The draft was discarded. | evidence/F5.2-section-d.png |
+
+| Tue 15 Dec 00:07 | F5.3 | pass: Receiving runs Inspect delivery then Quality decision. Site runs Confirm site and crew. Shortage is unchanged. No branch is Always. Check and close was inside Shortage and now sits after the join, so every path reaches it. Read back after reload. | evidence/F5.3-workflow-all.png |
