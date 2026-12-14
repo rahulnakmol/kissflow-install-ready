@@ -3,15 +3,16 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F1.1. Scratch app ZZ Spike is listed as Draft after a reload, 10:57 IST.
-- Next task: F1.0. It is [HUMAN]. Its need, F1.1, is done. The agent opens the connection screen in ZZ Spike and stops for Rahul to create the Kissflow access key.
+- Last verified task: F1.0. Connection Install Ready is listed in ZZ Spike at 11:15 IST. No key was visible.
+- Next task: F1.2. Remote lookup on `/v1/availability` in ZZ Spike.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
 - Kissflow app: ZZ Spike (Draft). Install Ready is not created.
 
 ## What exists in Kissflow
-- App `ZZ Spike`, Draft, no description. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps under Explore > Managed by me > Apps. Created from scratch. IDs are in kissflow/ledger.md.
+- App `ZZ Spike`, Draft, no description. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps under Explore > Managed by me > Apps. Created from scratch.
+- Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list. IDs are in kissflow/ledger.md.
 
 ## Open issues and decisions
 - Signed in at https://kfdw-045.kissflow.com/view/home. Development URL shows the orange "Kfdw-045 Development" tag. No apps yet. Trial ends in 7 days (21 December).
