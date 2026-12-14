@@ -33,7 +33,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 - [-] **F0.2** Local agent only: run `npm run mock:up`. · Verify: `PASS mock SAP is ready for Kissflow` and a URL in `kissflow/urls.env`. · Evidence: `evidence/F0.2-mock-up.txt`. cloud: hosted mock in F0.7
 - [x] **F0.3** Open the developer sandbox in the browser and ask Rahul to sign in with Google. Wait for "signed in". · Evidence: `evidence/F0.3-signed-in.png`
 - [ ] **F0.4** Run `npm run preflight`. It checks the tools, keys and services in the table below and writes `evidence/F0.4-preflight.md`. · Verify: no MUST failures. Report every warning to Rahul in one message with its fix.
-- [ ] **F0.5** Kissflow access check, **read-only** (never click Create, Save, Delete or Deploy). Record each result in `evidence/F0.5-kissflow-access.md`, with a screenshot per line:
+- [x] **F0.5** Kissflow access check, **read-only** (never click Create, Save, Delete or Deploy). Record each result in `evidence/F0.5-kissflow-access.md`, with a screenshot per line:
     1. The developer sandbox and production URL both open signed in as Rahul, with no sign-in page.
     2. Apps shows a control to create an app (do not click it).
     3. The builder for any existing app or template opens, or the account has none yet.

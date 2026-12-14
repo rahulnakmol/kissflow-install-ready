@@ -9,3 +9,4 @@
 | Mon 14 Dec 10:15 | F0.4 | fail: one MUST. Hosted availability returns 401 with the local key. Three SHOULD warnings (recorder session, xAI key, grok CLI). | evidence/F0.4-preflight.md |
 | Mon 14 Dec 10:15 | F0.5 | partial: lines 1–3 and 7–9 pass. Line 4 integrations not in the left nav. Lines 5–6 not confirmed. | evidence/F0.5-kissflow-access.md |
 | Mon 14 Dec 10:21 | F0.5 | lines 5–6 pass: Rahul is super admin and can do anything in the instance. Hosted availability still 401. | evidence/F0.5-kissflow-access.md |
+| Mon 14 Dec 10:26 | F0.5 | pass: Create menu shows Integration. Nothing was created. | evidence/F0.5-4-integrations.png |
