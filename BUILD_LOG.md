@@ -65,3 +65,5 @@
 | Mon 14 Dec 17:09 | F4.2 | pass: Parts shows for Shortage. IJ-1042 qty 180 loads Transfer, source OMA1, the three costs, and the sentence Transfer from Omaha depot: arrives 2026-12-15, meets the 2026-12-17 install date, costs $540. The draft was not submitted. | evidence/F4.2-reason.png |
 
 | Mon 14 Dec 17:25 | F4.3 | pass: Resolve runs when Exception type is Shortage. Choose supply option, Engineering approval, Cost approval and Check and close have the spec assignees, deadlines and conditions. The palette has no approval step, so Reject does not route back. The other branch is Receiving, not Always. | evidence/F4.3-workflow-shortage.png |
+
+| Mon 14 Dec 17:30 | F4.4 | not passed. Install Ready has no connections. ZZ Spike's Install Ready connection cannot be selected in this app. Waiting for Rahul to create the connection and enter the access key. | evidence/F4.4-zz-spike-connections.png |
