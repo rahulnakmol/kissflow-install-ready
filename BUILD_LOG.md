@@ -67,3 +67,5 @@
 | Mon 14 Dec 17:25 | F4.3 | pass: Resolve runs when Exception type is Shortage. Choose supply option, Engineering approval, Cost approval and Check and close have the spec assignees, deadlines and conditions. The palette has no approval step, so Reject does not route back. The other branch is Receiving, not Always. | evidence/F4.3-workflow-shortage.png |
 
 | Mon 14 Dec 17:30 | F4.4 | not passed. Install Ready has no connections. ZZ Spike's Install Ready connection cannot be selected in this app. Waiting for Rahul to create the connection and enter the access key. | evidence/F4.4-zz-spike-connections.png |
+| Mon 14 Dec 20:37 | F4.4 | pass: Rahul created the Kissflow Dataform connection. Name Kissflow Dataform - install-ready-key. ID install-ready-key. No key is visible. | evidence/F4.4-connection.png |
+| Mon 14 Dec 20:37 | clock | Mon 19:00 checkpoint missed. Slice 1 is not green. Rahul asked to keep building the demo and just finished the connection, so Kissflow work continues. | |

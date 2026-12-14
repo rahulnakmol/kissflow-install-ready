@@ -3,8 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F4.3. Shortage workflow at 17:25 IST. Approval steps are conditional user steps. Reject does not return to Choose supply option.
-- Next task: F4.4, blocked. Install Ready needs its own connection. Rahul enters the access key. Do not deploy yet.
+- Last verified task: F4.4. Kissflow Dataform connection `install-ready-key` is in Install Ready at 20:37 IST. No key is visible.
+- Next task: F4.5. Shortage integrations INT-1, INT-2 and INT-3.
+- Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.

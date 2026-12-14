@@ -65,6 +65,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Step | Engineering approval | Quality Engineer, 8 hours, when Chosen_option = "Substitute". Not an approval step type. | F4.3 |
 | Step | Cost approval | Operations Manager, 4 hours, when Expedite and Cost_USD > 2500. Not an approval step type. | F4.3 |
 | Step | Check and close | Deployment Planner, 4 hours | F4.3 |
+| Connection | Kissflow Dataform | Kissflow Dataform - install-ready-key · ID install-ready-key · https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/connection/list | F4.4 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
