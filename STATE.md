@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F4.2. Shortage stock check preview passed at 17:09 IST for IJ-1042, qty 180. The draft was not submitted.
-- Next task: F4.3. Shortage workflow only.
+- Last verified task: F4.3. Shortage workflow at 17:25 IST. Approval steps are conditional user steps. Reject does not return to Choose supply option.
+- Next task: F4.4. Reuse the Install Ready connection, or stop if this app needs a new access key.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.

@@ -104,3 +104,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Kissflow page has no role radio. Hide it by setting the navigation menu item's roles. Admin data is Admin only that way. (2026-12-14)
 - A Kissflow lookup has no autofill into other fields. Select the fields on the lookup. The Downtown rows in its preview are placeholders. (2026-12-14)
 - A remote lookup URL picker lists text fields only. Copy a lookup column with Untitled_Field.Column, a number with toText(), and a date with toText("yyyy"), toText("mm") and toText("dd"). Keep the lookup JSON at path $ so extractText still works. (2026-12-14)
+- The workflow add menu has no approval step type. Conditional user steps can skip Engineering approval and Cost approval. Reject cannot be routed back. A new parallel branch comes as a pair, so the spare branch is conditioned on Receiving instead of Always. (2026-12-14)
