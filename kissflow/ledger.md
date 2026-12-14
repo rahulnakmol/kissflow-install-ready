@@ -44,6 +44,22 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Photo | Photo, image, optional | F4.1 |
 | Field | SAP document | SAP_document, text, read-only on Start | F4.1 |
 | Field | SAP status | SAP_status, text, read-only on Start | F4.1 |
+| Field | Job material | Job_material, formula Untitled_Field.Material | F4.2 |
+| Field | Job plant | Job_plant, formula Untitled_Field.Home_plant | F4.2 |
+| Field | Job date | Job_date, date formula Untitled_Field.Install_date | F4.2 |
+| Field | Qty text | Qty_text, formula Qty_affected.toText() | F4.2 |
+| Field | Need by text | Need_by_text, formula year-month-day from the install date | F4.2 |
+| Section | Parts | Visible when Exception type is Shortage | F4.2 |
+| Field | Stock check | Stock_check, remote lookup GET /v1/availability, JSON path $. Header X-API-Key. | F4.2 |
+| Field | Options compared | Options_compared, formula Stock_check.extractText("$.optionsSummary", 1) | F4.2 |
+| Field | Suggested option | Suggested_option, formula Stock_check.extractText("$.recommendedOption", 1) | F4.2 |
+| Field | Suggested source | Suggested_source, formula Stock_check.extractText("$.recommendedSource", 1) | F4.2 |
+| Field | Chosen option | Chosen_option. Transfer, Substitute, Expedite. | F4.2 |
+| Field | Source plant | Source_plant. DSM1, OMA1, PIA1. Required when Chosen option is Transfer. | F4.2 |
+| Field | Cost USD | Cost_USD, number | F4.2 |
+| Field | Why not the suggestion | Why_not_the_suggestion. Required when Chosen option is not Suggested option. | F4.2 |
+| Field | Suggested reason | Suggested_reason, formula Stock_check.extractText("$.recommendedReason", 1) | F4.2 |
+| Page | Home Page form | One Form component opens Readiness Exception | F4.2 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |

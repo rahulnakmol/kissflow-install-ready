@@ -61,3 +61,5 @@
 | Mon 14 Dec 15:47 | F4.0 | pass: check:mock printed PASS. The mock URL for good is https://install-ready-sap-5124.apps.grok.bot | evidence/F4.0-check-mock.txt |
 
 | Mon 14 Dec 16:08 | F4.1 | pass: The problem and SAP record are on Readiness Exception. Exception type is Receiving, Shortage, Site. Qty affected is required for Receiving or Shortage. What happened is required. Photo is optional. SAP document and SAP status are read-only on Start. Job is a lookup to Install Job with those six fields selected. Separate autofill copies do not exist. | evidence/F4.1-sections-ae.png |
+
+| Mon 14 Dec 17:09 | F4.2 | pass: Parts shows for Shortage. IJ-1042 qty 180 loads Transfer, source OMA1, the three costs, and the sentence Transfer from Omaha depot: arrives 2026-12-15, meets the 2026-12-17 install date, costs $540. The draft was not submitted. | evidence/F4.2-reason.png |

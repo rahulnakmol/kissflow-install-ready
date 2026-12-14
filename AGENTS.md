@@ -103,3 +103,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Kissflow dataform field has no per-role read-only. Visibility is Visible or Hidden only. Form access is the role radio on the Roles page. (2026-12-14)
 - A Kissflow page has no role radio. Hide it by setting the navigation menu item's roles. Admin data is Admin only that way. (2026-12-14)
 - A Kissflow lookup has no autofill into other fields. Select the fields on the lookup. The Downtown rows in its preview are placeholders. (2026-12-14)
+- A remote lookup URL picker lists text fields only. Copy a lookup column with Untitled_Field.Column, a number with toText(), and a date with toText("yyyy"), toText("mm") and toText("dd"). Keep the lookup JSON at path $ so extractText still works. (2026-12-14)
