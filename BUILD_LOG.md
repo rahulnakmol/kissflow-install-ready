@@ -36,3 +36,5 @@
 | Mon 14 Dec 14:04 | F1.7 | pass: spike results list S1 through S6, all pass. Custom HTTP is the only spec fallback. Review requested. | evidence/F1-results.md |
 
 | Mon 14 Dec 14:12 | F2.1 | pass: Install Ready is listed as Draft. Description matches the spec. Builder is open in development. Created from scratch. | evidence/F2.1-app.png |
+
+| Mon 14 Dec 14:14 | F2.2 | pass: five roles match the spec names. Admin remains. No members added. Read back after reload. | evidence/F2.2-roles.png |

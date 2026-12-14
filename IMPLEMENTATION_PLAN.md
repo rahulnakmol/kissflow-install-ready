@@ -64,7 +64,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F2 App and roles
 
 - [x] **F2.1** Create app `Install Ready` (spec 03 §1.1) and open the builder. · Needs: F1.7 · Evidence: `evidence/F2.1-app.png`
-- [ ] **F2.2** Create the five roles, names only, exactly as in spec 03 §1.1. Each role's permissions are applied later, when the form or page exists (F3.5, F4.3, F4.7, F8.1). · Needs: F2.1 · Evidence: `evidence/F2.2-roles.png`
+- [x] **F2.2** Create the five roles, names only, exactly as in spec 03 §1.1. Each role's permissions are applied later, when the form or page exists (F3.5, F4.3, F4.7, F8.1). · Needs: F2.1 · Evidence: `evidence/F2.2-roles.png`
 - [ ] **F2.3** Add Rahul to all five roles. Do not create or invite any user. · Needs: F2.2 · Evidence: `evidence/F2.3-members.png`
 
 ## F3 Dataforms and data
