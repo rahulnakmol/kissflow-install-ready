@@ -15,4 +15,6 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 
 ## Open issues and decisions
 - F0.8: hosted `/v1/availability` returned 401 with the key in kissflow/mock.local.env. Rahul must set MOCK_SAP_KEY on the app to that same value.
-- F0.3: developer sandbox is not signed in yet.
+- F0.3: https://kfdw-045.kissflow.com/view/home redirects to the Kissflow sign-in page. Rahul has not signed in on this desktop.
+- Kissflow home URL Rahul named: https://kfdw-045.kissflow.com/view/home
+- MOCK_SAP_KEY is Rahul's personal secret and is bound to mock-sap, but the running app still returns 401 until that binding is on the existing app https://install-ready-sap.apps.grok.bot. Do not publish a second app.
