@@ -5,3 +5,6 @@
 | Mon 14 Dec 09:45 | F0.1 | pass: `npm run setup` printed PASS setup; mock tests 10 pass, 0 fail | evidence/F0.1-setup.txt |
 | Mon 14 Dec 09:45 | F0.2 | skipped: cloud agent, hosted mock is F0.7. No tunnel on this VM. | |
 | Mon 14 Dec 10:01 | F0.7 | pass: app live, GET /health 200. Availability with the local key is 401, so F0.8 is not started. | evidence/F0.7-app.txt |
+| Mon 14 Dec 10:15 | F0.3 | pass: home and development URLs are signed in. Trial banner says 7 days. | evidence/F0.3-signed-in.png |
+| Mon 14 Dec 10:15 | F0.4 | fail: one MUST. Hosted availability returns 401 with the local key. Three SHOULD warnings (recorder session, xAI key, grok CLI). | evidence/F0.4-preflight.md |
+| Mon 14 Dec 10:15 | F0.5 | partial: lines 1–3 and 7–9 pass. Line 4 integrations not in the left nav. Lines 5–6 not confirmed. | evidence/F0.5-kissflow-access.md |

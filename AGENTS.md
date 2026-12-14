@@ -89,3 +89,4 @@ npm run verify:all       # everything above that can run without Kissflow
 ## Learned
 
 <!-- One line per lesson. Newest last. -->
+- `scripts/env.mjs` reads `.env` before `kissflow/urls.env` and does not override, so a placeholder `MOCK_SAP_URL` in `.env` hides the hosted URL. (2026-12-14)
