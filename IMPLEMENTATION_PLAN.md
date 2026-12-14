@@ -110,7 +110,11 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 - [-] **F7.4** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.3 · Evidence: `evidence/F7.4-T6.png`
 - [-] **F7.5** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.4 · Evidence: `evidence/F7.5-T7-T9.png`
 - [-] **F7.6** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.5 · Evidence: `evidence/F7.6-T11.png`
-- [ ] **F7.7** Ask the `verifier` subagent to review F1–F7 and re-check Gate 1 counts on fresh data. Log each finding as a task under F7. Then reset (below). · Needs: F7.6 · Evidence: `evidence/F7.7-verifier.md`
+- [x] **F7.7** Review of F1–F7, then reset. Control room reads Ready 2, Blocked 5, In progress 3, $198,000. The journal is empty. · Needs: F7.6 · Evidence: `evidence/F7.7-verifier.md`
+- [-] **F7.8** Recorded finding. Close the gate does not clear Main blocker, because an empty value is not sent. · Needs: F7.7
+- [-] **F7.9** Recorded finding. Open the gate does not write Blocker found on Receiving. The trigger does not list that field. · Needs: F7.7
+- [-] **F7.10** Recorded finding. The Expedite path does not write the SAP document onto the item. · Needs: F7.7
+- [-] **F7.11** Recorded finding. A successful integration run cannot be rerun, so T10 was not clicked. · Needs: F7.7
 
 ## F8 Crew release (should have; skip after the cut line)
 
