@@ -95,3 +95,5 @@
 | Tue 15 Dec 01:35 | F6.1 | pass: Which crews can roll? shows five bars of count 1: Certificate missing, Customer access, Damaged delivery, Parts short, Permit pending. The report filters Readiness to Blocked. Cards still read Ready 2, Blocked 5, In progress 3, Blocked value 198,000. | evidence/F6.1-chart.png |
 
 | Tue 15 Dec 01:44 | F6.2 | pass: Report a problem opens a Readiness Exception draft with Exception type visible. The draft was discarded. My items has no open item. There is no Release a crew button. Cards still read Ready 2, Blocked 5, In progress 3, Blocked value 198,000. The journal is empty. | evidence/F6.2-buttons.png |
+
+| Tue 15 Dec 02:06 | F7.1 | pass: Warehouse Lead reported Receiving on IJ-1042, batch GM-B7731, qty 180. The summary started with Part accepted and Gate 1 went Blocked. Quality Engineer chose Accept good units only. Document 2000018001 was posted and Gate 1 is Closed. verify:sap T2 passed. The post did not run until the trigger was pointed at Check and close again. Warehouse Lead now has Initiate. | evidence/F7.1-T1-T2.png |
