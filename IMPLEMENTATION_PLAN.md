@@ -80,7 +80,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F4 Slice 1: the Shortage path end to end
 
 - [x] **F4.0** `npm run check:mock` passed. Mock URL for good: https://install-ready-sap-5124.apps.grok.bot · Needs: F3.7 · Evidence: `evidence/F4.0-check-mock.txt`
-- [ ] **F4.1** Exception form: section A (Job lookup with autofill, Exception type, Qty affected, What happened) and section E, SAP record (read-only). · Needs: F4.0 · Spec: 04 §2.1 · Evidence: `evidence/F4.1-sections-ae.png`
+- [x] **F4.1** Exception form sections A and E. The lookup has no autofill copies. Job carries Job ID, Site, Home plant, Install date, Material and Job qty as selected lookup fields. SAP fields are read-only on Start. · Needs: F4.0 · Spec: 04 §2.1 · Evidence: `evidence/F4.1-sections-ae.png`
 - [ ] **F4.2** Section C, Parts: Stock check, Options compared, the two suggestion formulas, Chosen option, Source plant, Cost, and "Why not the suggestion" (required when the choice differs). Visible only for Shortage. · Needs: F4.1, F1.2 · Verify: preview for IJ-1042, qty 180 shows "Transfer from Omaha depot" and all three costs. · Evidence: `evidence/F4.2-section-c.png`
 - [ ] **F4.3** Workflow, Shortage branch only: Choose supply option (Planner), Engineering approval (Quality, only for Substitute), Cost approval (Ops, only for Expedite above $2,500), then Check and close (Planner). · Needs: F4.2, F2.2 · Spec: 04 §2.2 · Evidence: `evidence/F4.3-workflow-shortage.png`
 - [ ] **F4.4** Reuse the `Install Ready` connection from F1.0 in this app. If Kissflow needs a new connection per app, write `BLOCKED.md` for Rahul to enter the key as in F1.0. · Needs: F1.0

@@ -59,3 +59,5 @@
 
 | Mon 14 Dec 15:47 | F3.7 | pass: 4 materials and 12 jobs. Readiness is 5 Blocked, 3 In progress, 2 Ready, 2 Released. Blocked values total 198000. Read back after reload, including page 2. | evidence/F3.7-gate1.png |
 | Mon 14 Dec 15:47 | F4.0 | pass: check:mock printed PASS. The mock URL for good is https://install-ready-sap-5124.apps.grok.bot | evidence/F4.0-check-mock.txt |
+
+| Mon 14 Dec 16:08 | F4.1 | pass: The problem and SAP record are on Readiness Exception. Exception type is Receiving, Shortage, Site. Qty affected is required for Receiving or Shortage. What happened is required. Photo is optional. SAP document and SAP status are read-only on Start. Job is a lookup to Install Job with those six fields selected. Separate autofill copies do not exist. | evidence/F4.1-sections-ae.png |

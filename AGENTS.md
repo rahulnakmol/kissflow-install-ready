@@ -102,3 +102,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Kissflow text field has no unique or key control. The field list has a Sequence number type under Advanced. It was not used for Material, because material codes are text. (2026-12-14)
 - A Kissflow dataform field has no per-role read-only. Visibility is Visible or Hidden only. Form access is the role radio on the Roles page. (2026-12-14)
 - A Kissflow page has no role radio. Hide it by setting the navigation menu item's roles. Admin data is Admin only that way. (2026-12-14)
+- A Kissflow lookup has no autofill into other fields. Select the fields on the lookup. The Downtown rows in its preview are placeholders. (2026-12-14)

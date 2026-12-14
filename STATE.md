@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F4.0. Mock URL for good is https://install-ready-sap-5124.apps.grok.bot. check:mock passed at 15:47 IST.
-- Next task: F4.1. Readiness Exception form, sections A and E.
+- Last verified task: F4.1. Readiness Exception sections A and E at 16:08 IST. Job lookup has no separate autofill copies. The six job fields are selected on the lookup.
+- Next task: F4.2. Section C, the Shortage stock check.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
@@ -16,6 +16,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - Roles in Install Ready: Deployment Planner, Warehouse Lead, Quality Engineer, Field Supervisor, Operations Manager. Rahul is the only member of each. Built-in Admin still has him. Built-in User has no members. Members page: https://development-kfdw-045.kissflow.com/view/application/Install_Ready_A00/manage/roles. The draft app Manage page does not link to Roles; open that URL. Builder roles list: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/role/list
 - Dataform `Material` in Install Ready. Fields: `Material` (text, required, not unique), `Description`, `Approved_substitute`, `Unit_cost_USD` (number). Admin is Edit. The five roles and User are Read-only. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Material_A00
 - Install Job form access: Admin and Deployment Planner are Edit. Warehouse Lead, Quality Engineer, Field Supervisor, Operations Manager, and User are Read-only. Gate and Job status fields are not separately read-only.
+- Process `Readiness Exception`. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/process/Readiness_Exception_A00. Sections The problem and SAP record. Job lookup field ID is Untitled_Field.
 - Page `Admin data`. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Admin_data_A00. Material All items and Install Job All items, Import on for both. Main Navigation menu item Admin data is visible to Admin only.
 - Dataform `Install Job`. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Install_Job_A00. First ten fields: `Job_ID`, `Site`, `Region`, `Home_plant`, `Job_type`, `Install_date`, `Material`, `Job_qty`, `Job_value_USD`, `Crew_lead`. Also `Gate_1_Receiving`, `Gate_2_Parts`, `Gate_3_Site` share list Gate status (Open, Blocked, Closed), default Open. `Main_blocker` has the seven spec values and no default. `Job_status` is Planned, Released, default Planned. `Gates_closed` is the spec sum of closed gates. `Readiness` is the spec formula with the double-pipe or. Job ID is not unique. IDs are in kissflow/ledger.md.
 - App `ZZ Spike`, deployed to production. Created from scratch. Development runtime: https://development-kfdw-045.kissflow.com/view/application/ZZ_Spike_A00

@@ -36,6 +36,14 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Data | Material rows | 4 imported from seed-data/materials.csv | F3.7 |
 | Data | Install Job rows | 12 imported from seed-data/install_jobs.csv. Gate 1 counts match. | F3.7 |
 | Mock URL | hosted mock | https://install-ready-sap-5124.apps.grok.bot | F4.0 |
+| Process | Readiness Exception | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/process/Readiness_Exception_A00 | F4.1 |
+| Field | Job | Untitled_Field, lookup to Install Job. Selected: Job ID, Site, Home plant, Install date, Material, Job qty. No autofill copies. | F4.1 |
+| Field | Exception type | Exception_type. Receiving, Shortage, Site. No default. | F4.1 |
+| Field | Qty affected | Qty_affected. Required when Exception type is Receiving or Shortage. | F4.1 |
+| Field | What happened | What_happened, text area, required | F4.1 |
+| Field | Photo | Photo, image, optional | F4.1 |
+| Field | SAP document | SAP_document, text, read-only on Start | F4.1 |
+| Field | SAP status | SAP_status, text, read-only on Start | F4.1 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
