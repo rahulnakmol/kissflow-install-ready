@@ -46,3 +46,5 @@
 | Mon 14 Dec 14:39 | F3.1 | note: the field list has Sequence number under Advanced. The Material text field has no key switch, and form settings have no key. Sequence number was not added. | evidence/F3.1-material.png |
 
 | Mon 14 Dec 14:54 | F3.2 | pass: Install Job has the ten fields from Job ID through Crew lead. Dropdown lists match. Job qty has 0 decimal places. Job ID is not unique. Read back after reload. | evidence/F3.2-install-job-a.png |
+
+| Mon 14 Dec 15:01 | F3.3 | pass: three gates default to Open with Open, Blocked, Closed. Main blocker has the seven values and no default. Job status defaults to Planned. Read back after reload. | evidence/F3.3-install-job-b.png |

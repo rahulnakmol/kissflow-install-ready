@@ -24,6 +24,11 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Job qty | Job_qty, number, 0 decimals | F3.2 |
 | Field | Job value USD | Job_value_USD, number | F3.2 |
 | Field | Crew lead | Crew_lead, text | F3.2 |
+| Field | Gate 1 Receiving | Gate_1_Receiving. List Gate status: Open, Blocked, Closed. Default Open | F3.3 |
+| Field | Gate 2 Parts | Gate_2_Parts. Same list. Default Open | F3.3 |
+| Field | Gate 3 Site | Gate_3_Site. Same list. Default Open | F3.3 |
+| Field | Main blocker | Main_blocker. Parts short, Damaged delivery, Wrong firmware, Certificate missing, Customer access, Permit pending, Crew not qualified. No default | F3.3 |
+| Field | Job status | Job_status. Planned, Released. Default Planned | F3.3 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
