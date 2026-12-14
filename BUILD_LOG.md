@@ -85,3 +85,5 @@
 | Mon 14 Dec 23:46 | F5.2 | pass: Site shows when Exception type is Site. Customer confirmed, Permit in hand and Crew qualified are Yes/No. Each defaults to No, because the field cannot be empty. Receiving and Parts are still there. The draft was discarded. | evidence/F5.2-section-d.png |
 
 | Tue 15 Dec 00:07 | F5.3 | pass: Receiving runs Inspect delivery then Quality decision. Site runs Confirm site and crew. Shortage is unchanged. No branch is Always. Check and close was inside Shortage and now sits after the join, so every path reaches it. Read back after reload. | evidence/F5.3-workflow-all.png |
+
+| Tue 15 Dec 00:35 | F5.4 | pass: all three integrations are On. Open sets Gate 1 Blocked for Receiving and Gate 3 Blocked with Customer access for Site. Post sends QUALITY_NOTIFICATION for Receiving and sets SAP status to Not needed for Substitute and Site. Close sets Gate 1 or Gate 3 to Closed. Receiving Main blocker stays empty because the trigger does not list Blocker found. No test was run. | evidence/F5.4-integrations.png |
