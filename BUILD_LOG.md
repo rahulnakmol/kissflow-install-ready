@@ -32,3 +32,5 @@
 | Mon 14 Dec 13:57 | F1.6 | pass: a reload cleared the error. Start form showed only Note. Close showed Crew note for the same user, assigned to Spike crew. Permissions still Hidden on Start and Editable on Close after reload. The word typed into Crew note did not save. | evidence/F1.6-step-fields.png |
 
 | Mon 14 Dec 14:03 | F1.6b | pass: Or check saved IF with a double-pipe or inside it, no formula error. Evaluate returned yes for Source qty 90. Read back after reload. F3.4 can use the spec Readiness formula. | evidence/F1.6b-formula-or.png |
+
+| Mon 14 Dec 14:04 | F1.7 | pass: spike results list S1 through S6, all pass. Custom HTTP is the only spec fallback. Review requested. | evidence/F1-results.md |

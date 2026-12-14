@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F1.6b. `||` inside `IF()` evaluated to yes at 14:03 IST. F3.4 can use the spec Readiness formula.
-- Next task: F1.7. Write the spike results and ask Rahul to review.
+- Last verified task: F1.7. Spike results are in evidence/F1-results.md at 14:04 IST.
+- Next task: F2.1, waiting. Rahul is reviewing the spike results. Reply done to create Install Ready.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
@@ -26,4 +26,4 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - F0.5 lines 5 and 6: Rahul confirmed at 10:21 IST on 14 Dec 2026 that he is super admin and can do anything in the instance, including an access key and adding himself to roles.
 - F0.8 passed at 10:54 IST. Contract test printed PASS, including the 120 second journal check. Scripts prefer the key in `.env` over a different shell `MOCK_SAP_KEY`.
 - F0.4 passed at 10:54 IST. Three SHOULD warnings, none blocking: recorder session (F10.0), xAI key (F9.1), grok CLI optional.
-- Mon 13:00 checkpoint missed. `evidence/F1-results.md` is not written. Kissflow was down at 13:16 IST, so F1.6 and F1.6b are not finished.
+- Mon 13:00 checkpoint was missed. `evidence/F1-results.md` was written at 14:04 IST. All six spikes passed.

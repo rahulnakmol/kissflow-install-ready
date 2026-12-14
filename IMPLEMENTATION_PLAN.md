@@ -59,7 +59,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 - [x] **F1.5** S4: add Rahul to a spike role, assign a step to that role, and check that the person who started the item can also complete that step from My Tasks (one login plays every role). If Kissflow blocks this, note it in `BLOCKED.md` at once: the whole demo depends on it. · Needs: F1.1 · Evidence: `evidence/F1.5-same-user-steps.png`
 - [x] **F1.6** S5: step-level field permissions hide a field on one step and show it on the next, for the same user. · Needs: F1.5 · Evidence: `evidence/F1.6-step-fields.png`
 - [x] **F1.6b** S6: a formula field accepts `||` inside `IF()` (spec 03 §1.3). If not, note it: F3.4 then uses the nested fallback formula. · Needs: F1.1 · Evidence: `evidence/F1.6b-formula-or.png`
-- [ ] **F1.7** Write `evidence/F1-results.md` (each spike, pass or fail, fallback chosen), then write `BLOCKED.md` asking Rahul to review. · Needs: F1.0–F1.6b
+- [x] **F1.7** Write `evidence/F1-results.md` (each spike, pass or fail, fallback chosen), then write `BLOCKED.md` asking Rahul to review. · Needs: F1.0–F1.6b
 
 ## F2 App and roles
 
