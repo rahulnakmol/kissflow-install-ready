@@ -91,7 +91,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 
 ## F5 Receiving and Site branches
 
-- [ ] **F5.1** (Spec 04 §2.1) Section B, Receiving, with Batch check (path `$.summary`), Quality decision and Blocker found. · Needs: F4.8 · Verify: preview with `GM-B7731` shows "Part accepted: 140 good, 180 failed of 320". · Evidence: `evidence/F5.1-section-b.png`
+- [x] **F5.1** Section Receiving. Batch check with GM-B7731 shows "Part accepted: 140 good, 180 failed of 320". · Needs: F4.8 · Spec: 04 §2.1 · Evidence: `evidence/F5.1-section-b.png`
 - [ ] **F5.2** (Spec 04 §2.1) Section D, Site: three Yes/No fields. · Needs: F4.8 · Evidence: `evidence/F5.2-section-d.png`
 - [ ] **F5.3** Workflow: add the Receiving branch (Inspect delivery, Warehouse; Quality decision, Quality) and the Site branch (Confirm site and crew, Field Supervisor). No branch set to "Always". · Needs: F5.1, F5.2 · Evidence: `evidence/F5.3-workflow-all.png`
 - [ ] **F5.4** Add the Receiving and Site paths to INT-1, INT-2 and INT-3. · Needs: F5.3 · Evidence: `evidence/F5.4-integrations.png`

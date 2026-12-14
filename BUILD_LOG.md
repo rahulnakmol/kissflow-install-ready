@@ -79,3 +79,5 @@
 | Mon 14 Dec 23:15 | F4.7 | pass: Which crews can roll? shows Ready 2, Blocked 5, In progress 3, and Blocked value 198,000. The table has 10 rows, hides the two Released jobs, and sorts by Install date. The menu is Deployment Planner and Operations Manager only. Read back after reload. | evidence/F4.7-control-room.png |
 
 | Mon 14 Dec 23:22 | F4.8 | pass: IJ-1042 gates are Open, Main blocker is empty, Job status is Planned, install date is 2026-12-17. No open exception. The journal show is empty. Control room reads Ready 2, Blocked 5, In progress 3, Blocked value 198,000. | evidence/F4.8-reset.png |
+
+| Mon 14 Dec 23:39 | F5.1 | pass: Receiving shows for Exception type Receiving. Batch GM-B7731 shows Part accepted: 140 good, 180 failed of 320. Quality decision and Blocker found lists match. Read back after reload. The draft was discarded. | evidence/F5.1-section-b.png |
