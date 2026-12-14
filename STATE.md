@@ -4,7 +4,8 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 
 ## Where we are
 - Last verified task: F4.4. Kissflow Dataform connection `install-ready-key` is in Install Ready at 20:37 IST. No key is visible.
-- Next task: F4.5, blocked. Integration `1 Open the gate` has no process account. Rahul chooses Use my Kissflow account on that trigger. Do not deploy.
+- Next task: F4.5, blocked on deploy. 2 Post to SAP is mapped. 1 Open the gate and 3 Close the gate cannot see Install Job until Install Ready is deployed. Waiting for Rahul to reply deploy.
+- Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot

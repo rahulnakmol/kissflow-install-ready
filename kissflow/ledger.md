@@ -66,7 +66,10 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Step | Cost approval | Operations Manager, 4 hours, when Expedite and Cost_USD > 2500. Not an approval step type. | F4.3 |
 | Step | Check and close | Deployment Planner, 4 hours | F4.3 |
 | Connection | Kissflow Dataform | Kissflow Dataform - install-ready-key · ID install-ready-key · https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/connection/list | F4.4 |
-| Integration | 1 Open the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/1_Open_the_gate_A00 · trigger chosen, no account, no action | F4.5 |
+| Integration | 1 Open the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/1_Open_the_gate_A00 · trigger and Shortage condition, no dataform action yet | F4.5 |
+| Integration | 2 Post to SAP | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/2_Post_to_SAP_A00 · Transfer and Expedite HTTP. SAP document mapped from sapDocument. SAP status Posted. Auto retry on. | F4.5 |
+| Integration | 3 Close the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/3_Close_the_gate_A00 · trigger and Shortage condition, no dataform action yet | F4.5 |
+| Connection | Mock SAP none | CustomAuth - Mock SAP none. No authentication. The mock key is only in the X-API-Key header. | F4.5 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |

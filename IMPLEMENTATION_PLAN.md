@@ -106,16 +106,16 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 
 - [ ] **F7.1** T1 (acting as Warehouse Lead) and T2 (quality, close) on IJ-1042. · Needs: F5.5, F6.2 · Verify: `npm run verify:sap -- T2`. · Evidence: `evidence/F7.1-T1-T2.png`
 - [ ] **F7.2** T3 (transfer on IJ-1042), then straight away T10 (rerun the INT-2 run from Run history). · Needs: F7.1 · Verify: `npm run verify:sap -- T3` and `npm run verify:sap -- T10`. · Evidence: `evidence/F7.2-T3-T10.png`
-- [ ] **F7.3** Mock reset only (`npm run verify:sap -- reset`); do not re-import. On **IJ-1043**, Qty affected 180: T4 (Expedite, Cost USD 6200, stops at Operations Manager) and T5 (Substitute, stops at Quality Engineer). Screenshot each stop, then withdraw each item. · Needs: F7.2 · Evidence: `evidence/F7.3-T4-T5.png`
-- [ ] **F7.4** T6 on IJ-1043: choose an option that differs from the suggestion with no reason; the form will not submit. Discard the draft. · Needs: F7.3 · Evidence: `evidence/F7.4-T6.png`
-- [ ] **F7.5** T7 (site checks on IJ-1042, all Yes) and T9 (single login: role permission settings and the Inspect delivery step form). · Needs: F7.4 · Verify: IJ-1042 Readiness = Ready; control room Ready = 3; Warehouse Lead has no control room access and no Cost USD on its steps. · Evidence: `evidence/F7.5-T7-T9.png`
-- [ ] **F7.6** T11 on IJ-1043, exactly as spec 07 T11, including its cleanup. · Needs: F7.5 · Evidence: `evidence/F7.6-T11.png`
+- [-] **F7.3** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.2 · Evidence: `evidence/F7.3-T4-T5.png`
+- [-] **F7.4** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.3 · Evidence: `evidence/F7.4-T6.png`
+- [-] **F7.5** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.4 · Evidence: `evidence/F7.5-T7-T9.png`
+- [-] **F7.6** Skipped at the Mon 21:30 cut line. Shortage story only. · Needs: F7.5 · Evidence: `evidence/F7.6-T11.png`
 - [ ] **F7.7** Ask the `verifier` subagent to review F1–F7 and re-check Gate 1 counts on fresh data. Log each finding as a task under F7. Then reset (below). · Needs: F7.6 · Evidence: `evidence/F7.7-verifier.md`
 
 ## F8 Crew release (should have; skip after the cut line)
 
-- [ ] **F8.1** Crew Release process with the $50,000 approval rule, its role permissions, and the control room button `Release a crew`. · Spec: 06 §4.1 · Needs: F7.7 · Evidence: `evidence/F8.1-process.png`
-- [ ] **F8.2** INT-4a (goods issue, body in spec 06 §4.1, key = item ID + `-release`) and INT-4b (Job status Released). · Needs: F8.1 · Verify: T8, `npm run verify:sap -- T8`. · Evidence: `evidence/F8.2-T8.png`
+- [-] **F8.1** Skipped at the Mon 21:30 cut line. Shortage story only. Admin sets Job status to Released by hand. · Spec: 06 §4.1 · Needs: F7.7 · Evidence: `evidence/F8.1-process.png`
+- [-] **F8.2** Skipped at the Mon 21:30 cut line because F8.1 is skipped. · Needs: F8.1 · Evidence: `evidence/F8.2-T8.png`
 - [ ] **F8.3** Only if F8.1 is marked `[-]`; otherwise mark this `[-]`. If F8 is skipped: Admin sets Job status to Released by hand, and the narration is rendered with `npm run tts -- <variant> --fallback-release`.
 
 ## F9 Narration and voice (the agent can do this in parallel from Sunday)

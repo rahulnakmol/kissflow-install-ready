@@ -71,3 +71,5 @@
 | Mon 14 Dec 20:37 | clock | Mon 19:00 checkpoint missed. Slice 1 is not green. Rahul asked to keep building the demo and just finished the connection, so Kissflow work continues. | |
 
 | Mon 14 Dec 20:39 | F4.5 | not passed. Integration 1 Open the gate exists with no action. The process trigger has no Kissflow Process account. I did not create an access key. | |
+| Mon 14 Dec 21:30 | clock | Cut line. F7.3 through F7.6 and F8.1 and F8.2 are skipped. The shortage story continues. | |
+| Mon 14 Dec 21:32 | F4.5 | not passed. 2 Post to SAP maps sapDocument to SAP document and sets SAP status to Posted. A test returned 4900018001, then the journal was reset. Open the gate and Close the gate cannot see Install Job until the app is deployed. | evidence/F4.5-sap-map.png |
