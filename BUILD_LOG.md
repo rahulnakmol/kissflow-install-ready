@@ -40,3 +40,5 @@
 | Mon 14 Dec 14:14 | F2.2 | pass: five roles match the spec names. Admin remains. No members added. Read back after reload. | evidence/F2.2-roles.png |
 
 | Mon 14 Dec 14:25 | F2.3 | pass: Rahul is the one member of each of the five roles. No invite. Read back after reload. | evidence/F2.3-members.png |
+
+| Mon 14 Dec 14:36 | F3.1 | not passed. Material dataform has the four fields. Material is text and required. Other roles are Read-only and Admin is Edit. No unique control exists, so Material is not unique. | evidence/F3.1-material.png |

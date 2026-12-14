@@ -8,6 +8,11 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | App | Install Ready | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home | F2.1 |
 | Roles | five spec roles | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/role/list | F2.2 |
 | Role members | Rahul in all five | https://development-kfdw-045.kissflow.com/view/application/Install_Ready_A00/manage/roles | F2.3 |
+| Dataform | Material | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Material_A00 | F3.1 |
+| Field | Material | Material, text, required, not unique | F3.1 |
+| Field | Description | Description | F3.1 |
+| Field | Approved substitute | Approved_substitute | F3.1 |
+| Field | Unit cost USD | Unit_cost_USD, number | F3.1 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
