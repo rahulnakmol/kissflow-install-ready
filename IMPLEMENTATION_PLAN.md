@@ -86,7 +86,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 - [x] **F4.4** Kissflow Dataform connection in this app, ID `install-ready-key`. The name is `Kissflow Dataform - install-ready-key`. No key is visible. · Needs: F1.0 · Evidence: `evidence/F4.4-connection.png`
 - [x] **F4.5** Shortage integrations are on. Open sets Gate 2 Blocked and Parts short. Post writes document 4900018001. Close sets Gate 2 Closed. The empty Main blocker value was not sent, so it was cleared by hand after the test. · Needs: F4.3, F4.4 · Evidence: `evidence/F4.5-open-gate.png`
 - [x] **F4.6** Slice 1 passed. IJ-1042 shortage shows the Omaha sentence, posts 4900018001, and Gate 2 closes. `verify:sap -- T3` passed. · Needs: F4.5 · Evidence: `evidence/F4.6-slice1.png`
-- [ ] **F4.7** Control room page `Which crews can roll?` with the four number cards and the jobs table, visible to Deployment Planner and Operations Manager only. · Spec: 06 §4.2 (report definitions) · Needs: F3.7 · Verify: on fresh data, Ready 2, Blocked 5, In progress 3, Blocked value $198,000. · Evidence: `evidence/F4.7-control-room.png`
+- [x] **F4.7** Control room page `Which crews can roll?`. Cards read Ready 2, Blocked 5, In progress 3, Blocked value 198,000. The table hides Released jobs. The menu is Deployment Planner and Operations Manager only. · Spec: 06 §4.2 · Needs: F3.7 · Evidence: `evidence/F4.7-control-room.png`
 - [ ] **F4.8** Reset (see "Reset" below). · Needs: F4.6 · Verify: IJ-1042 gates all Open, Main blocker empty, no open exceptions, `verify:sap -- show` empty. · Evidence: `evidence/F4.8-reset.png`
 
 ## F5 Receiving and Site branches

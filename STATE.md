@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F4.6. Slice 1 passed at 22:56 IST. IJ-1042 shortage posted 4900018001 and Gate 2 is Closed. Main blocker was cleared by hand. Readiness is In progress because gates 1 and 3 are still Open.
-- Next task: F4.7. Control room page Which crews can roll?
+- Last verified task: F4.7. Control room page at 23:15 IST. Cards read Ready 2, Blocked 5, In progress 3, Blocked value 198,000.
+- Next task: F4.8. Reset IJ-1042 and the SAP journal.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
@@ -21,6 +21,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - Install Job form access: Admin and Deployment Planner are Edit. Warehouse Lead, Quality Engineer, Field Supervisor, Operations Manager, and User are Read-only. Gate and Job status fields are not separately read-only.
 - Process `Readiness Exception`. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/process/Readiness_Exception_A00. Sections The problem, Parts (visible when Exception type is Shortage) and SAP record. Job lookup field ID is Untitled_Field. Helper fields Job material, Job plant, Job date, Qty text and Need by text feed the stock-check URL. Suggested reason shows the mock sentence. Admin and Deployment Planner can Initiate. The Home page has one Form that opens this process.
 - Page `Admin data`. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Admin_data_A00. Material All items and Install Job All items, Import on for both. Main Navigation menu item Admin data is visible to Admin only.
+- Page `Which crews can roll?`. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/page/Which_crews_can_roll_A00. Runtime: https://development-kfdw-045.kissflow.com/view/application/Install_Ready_A00/page/Which_crews_can_roll_A00. Menu item is Deployment Planner and Operations Manager only.
 - Dataform `Install Job`. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Install_Job_A00. First ten fields: `Job_ID`, `Site`, `Region`, `Home_plant`, `Job_type`, `Install_date`, `Material`, `Job_qty`, `Job_value_USD`, `Crew_lead`. Also `Gate_1_Receiving`, `Gate_2_Parts`, `Gate_3_Site` share list Gate status (Open, Blocked, Closed), default Open. `Main_blocker` has the seven spec values and no default. `Job_status` is Planned, Released, default Planned. `Gates_closed` is the spec sum of closed gates. `Readiness` is the spec formula with the double-pipe or. Job ID is not unique. IDs are in kissflow/ledger.md.
 - App `ZZ Spike`, deployed to production. Created from scratch. Development runtime: https://development-kfdw-045.kissflow.com/view/application/ZZ_Spike_A00
 - Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list.
