@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F3.1. Material fields and read-only roles stand. Unique stays unavailable. Rahul accepted that. Sequence number exists as a field type and was not added.
-- Next task: F3.2. Install Job, first ten fields, Job ID through Crew lead.
+- Last verified task: F3.2. Install Job has Job ID through Crew lead at 14:54 IST.
+- Next task: F3.3. Install Job gates, Main blocker, and Job status.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
@@ -14,6 +14,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - App `Install Ready`, Draft, description `Checks that parts, paperwork and sites are ready before a crew leaves the depot`. Listed at https://kfdw-045.kissflow.com/view/home/explorer/owned/apps. Created from scratch. Builder: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/explorer/home
 - Roles in Install Ready: Deployment Planner, Warehouse Lead, Quality Engineer, Field Supervisor, Operations Manager. Rahul is the only member of each. Built-in Admin still has him. Built-in User has no members. Members page: https://development-kfdw-045.kissflow.com/view/application/Install_Ready_A00/manage/roles. The draft app Manage page does not link to Roles; open that URL. Builder roles list: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/role/list
 - Dataform `Material` in Install Ready. Fields: `Material` (text, required, not unique), `Description`, `Approved_substitute`, `Unit_cost_USD` (number). Admin is Edit. The five roles and User are Read-only. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Material_A00
+- Dataform `Install Job`. First ten fields and IDs: `Job_ID` (text, required), `Site` (text, required), `Region` (Iowa, Nebraska, Illinois), `Home_plant` (DSM1, OMA1, PIA1), `Job_type` (Gas endpoints, Water endpoints, Network routers), `Install_date` (date, required), `Material` (text), `Job_qty` (number, 0 decimals), `Job_value_USD` (number), `Crew_lead` (text). Job ID is not unique. URL: https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Install_Job_A00
 - App `ZZ Spike`, deployed to production. Created from scratch. Development runtime: https://development-kfdw-045.kissflow.com/view/application/ZZ_Spike_A00
 - Connection `Install Ready`, Connection ID `install-ready`, in ZZ Spike. Builder URL: https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list. The key is not shown on the list.
 - Process `Spike lookup` in ZZ Spike. Field `Stock check` (`Stock_check`) is a Remote lookup GET to `/v1/availability`. Field `Suggested option` (`Untitled_Field`) formula is `Stock_check.extractText("$.recommendedOption", 1)`.

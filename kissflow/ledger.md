@@ -13,6 +13,17 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Description | Description | F3.1 |
 | Field | Approved substitute | Approved_substitute | F3.1 |
 | Field | Unit cost USD | Unit_cost_USD, number | F3.1 |
+| Dataform | Install Job | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/form/Install_Job_A00 | F3.2 |
+| Field | Job ID | Job_ID, text, required, not unique | F3.2 |
+| Field | Site | Site, text, required | F3.2 |
+| Field | Region | Region. List: Iowa, Nebraska, Illinois | F3.2 |
+| Field | Home plant | Home_plant. List: DSM1, OMA1, PIA1 | F3.2 |
+| Field | Job type | Job_type. List: Gas endpoints, Water endpoints, Network routers | F3.2 |
+| Field | Install date | Install_date, date, required | F3.2 |
+| Field | Material | Material, text, on Install Job | F3.2 |
+| Field | Job qty | Job_qty, number, 0 decimals | F3.2 |
+| Field | Job value USD | Job_value_USD, number | F3.2 |
+| Field | Crew lead | Crew_lead, text | F3.2 |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
