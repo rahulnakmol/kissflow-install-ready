@@ -100,3 +100,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A Kissflow formula accepts `||` inside `IF()`. F3.4 can use the spec Readiness formula, not the nested fallback. (2026-12-14)
 - A draft app's Manage page may show only Edit app. Role members are at `/view/application/<App_ID>/manage/roles`, using Manage members and the existing user. Do not use Add users or Invite. (2026-12-14)
 - A Kissflow text field has no unique or key control. The field list has a Sequence number type under Advanced. It was not used for Material, because material codes are text. (2026-12-14)
+- A Kissflow dataform field has no per-role read-only. Visibility is Visible or Hidden only. Form access is the role radio on the Roles page. (2026-12-14)

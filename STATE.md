@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F3.4. Gates closed and Readiness saved with no formula error at 15:06 IST. Readiness uses the double-pipe or.
-- Next task: F3.5, blocked. Form access matches the role table. Gates and Job status cannot be read-only for Deployment Planner while Admin can edit them. Waiting for Rahul to reply continue.
+- Last verified task: F3.5. Form access matches the role table at 15:22 IST. Rahul accepted that gates and Job status have no per-role read-only.
+- Next task: F3.6. Admin data page with both All items views and Import switched on.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.

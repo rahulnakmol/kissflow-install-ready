@@ -52,3 +52,4 @@
 | Mon 14 Dec 15:06 | F3.4 | pass: Gates closed and Readiness saved with no formula error. Readiness keeps the double-pipe or. Both formulas read back after reload. | evidence/F3.4-formulas.png |
 
 | Mon 14 Dec 15:15 | F3.5 | not passed. Install Job and Material form access matches the role table. Gate and Job status fields have no per-role read-only control. They were not hidden. | evidence/F3.5-permissions.png |
+| Mon 14 Dec 15:22 | F3.5 | pass: Rahul said continue and not to wait. Form access matches the role table. Gates and Job status stay editable for Admin and Deployment Planner. | evidence/F3.5-permissions.png |
