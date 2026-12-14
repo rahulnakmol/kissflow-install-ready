@@ -21,3 +21,5 @@
 | Mon 14 Dec 11:34 | F1.2 | pass: Test API 200, live response includes optionsSummary, formula Stock_check.extractText("$.recommendedOption", 1) outputs Transfer from that live object. Read back after reload. | evidence/F1.2-remote-lookup.png |
 
 | Mon 14 Dec 11:45 | F1.3 | pass: Spike post HTTP custom call returned sapDocument 4900018001, replayed false, qty 180. The field is in the saved output, so it can be mapped. Kissflow does not show the status code. Journal had that transfer, then `npm run verify:sap -- reset` printed PASS mock SAP reset. Read back after reload. | evidence/F1.3-http-post.png |
+
+| Mon 14 Dec 11:53 | F1.4 | not passed. Dataform Spike calc exists. Doubled formula is Source_qty * 2 and read back after reload. All items cannot be opened: the Home page Table view only responds to drag, and two clicks did nothing. Waiting for Rahul to drag Views > Table onto the Home page. | evidence/F1.4-needs-drag.png |

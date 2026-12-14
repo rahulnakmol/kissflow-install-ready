@@ -93,3 +93,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - `scripts/env.mjs` reads `.env` before `kissflow/urls.env` and does not override, so a placeholder `MOCK_SAP_URL` in `.env` hides the hosted URL. (2026-12-14)
 - Kissflow blocks Test API on a remote lookup while a formula depends on that field. Clear the formula, test, then save the formula again. (2026-12-14)
 - Kissflow "Make an HTTP call (POST)" has no raw JSON body. Use "Make an HTTP call (Custom)" for the mock posting. (2026-12-14)
+- A Home page Table view is added by dragging Views > Table onto the page. Clicking it does nothing. (2026-12-14)
