@@ -4,7 +4,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 
 ## Where we are
 - Last verified task: F1.0. Connection Install Ready is listed in ZZ Spike at 11:15 IST. No key was visible.
-- Next task: F1.2. Remote lookup on `/v1/availability` in ZZ Spike.
+- Next task: F1.2, blocked. Process Spike lookup exists. Stock check remote lookup returned 200 once. The formula was not proven on the live response. Waiting for Rahul to reply retest or fallback.
 - Mock SAP URL in use: https://install-ready-sap-5124.apps.grok.bot
 - Subagent browser: no. The verifier subagent cannot be started from this cloud agent. Build and verify each task here, with a full read-back after every save.
 - Agreed clock: confirmed by Rahul on Mon 14 Dec at 09:25 IST. The clock table in IMPLEMENTATION_PLAN.md stands, with the pre-read and video sent by Tue 15 Dec 10:00 IST. Do not ask again unless a checkpoint is missed.
