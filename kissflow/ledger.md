@@ -15,3 +15,4 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Source qty | Source_qty | F1.4 |
 | Field | Doubled | Doubled, formula Source_qty * 2 | F1.4 |
 | Page | Home Page | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/page/Home_Page_A00 | F1.4 |
+| Integration | Spike update | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/integration/Spike_update_A00 | F1.4 |

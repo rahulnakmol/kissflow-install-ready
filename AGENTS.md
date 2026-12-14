@@ -65,7 +65,7 @@ npm run verify:all       # everything above that can run without Kissflow
 
 - Create the app in production, then **Manage > Edit app** opens the builder in development.
 - Field IDs are generated from labels. Read each ID in the builder before you write a formula, and record it in `kissflow/ledger.md`.
-- Prefer clicking named buttons and menu items over dragging. If a builder control needs drag and drop and clicks fail twice, write `BLOCKED.md` with a screenshot: Rahul will do that one action by hand.
+- Prefer clicking named buttons and menu items. Page components are placed by drag and drop: drag them onto the canvas. Do not stop for Rahul to drag a component. If a drag fails twice, write `BLOCKED.md` with a screenshot.
 - After each change, take a screenshot of the result and save it as `evidence/<TASK-ID>-<short-name>.png`.
 - Integrations: **Test action runs for real** and creates real records. After a test, reset the mock (`POST /v1/reset`) if the task says so.
 - Analytics lags by up to an hour. Use dataform views and reports for anything shown live.
@@ -93,4 +93,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - `scripts/env.mjs` reads `.env` before `kissflow/urls.env` and does not override, so a placeholder `MOCK_SAP_URL` in `.env` hides the hosted URL. (2026-12-14)
 - Kissflow blocks Test API on a remote lookup while a formula depends on that field. Clear the formula, test, then save the formula again. (2026-12-14)
 - Kissflow "Make an HTTP call (POST)" has no raw JSON body. Use "Make an HTTP call (Custom)" for the mock posting. (2026-12-14)
-- A Home page Table view is added by dragging Views > Table onto the page. Clicking it does nothing. (2026-12-14)
+- A Home page Table view is added by dragging Views > Table onto the page. Clicking it does nothing. Drag it; do not hand that step to Rahul. (2026-12-14)
