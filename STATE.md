@@ -3,7 +3,7 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F10.5. At 10:54 IST on Tue 15 Dec. Both videos were reviewed and the failed scenes were re-recorded. Client video/out/install-ready-client.mp4 is 3.6 min. Interviewer video/out/install-ready-interviewer.mp4 is 3.7 min. Both are 1920x1080 with audio and stay gitignored.
+- Last verified task: F10.5. At 10:54 IST on Tue 15 Dec. Both videos were reviewed and the failed scenes were re-recorded. Client video/out/install-ready-client.mp4 is 3.6 min. Interviewer video/out/install-ready-interviewer.mp4 is 3.7 min. Both are 1920x1080 with audio. Rahul asked for them in git so he can download them. The raw clips under video/raw/ stay gitignored.
 - Next task: F10.6. [HUMAN] Watch both videos end to end and approve before anything is sent.
 - Re-recorded scenes: control-room, sap-document, journal, site, release. The journal and Kissflow both show document 4900018001. The opening control room shows Ready 2 and IJ-1042 on 12/17/2026. That table has no quantity column, so 320 is not on the opening screen. The site scene ends with the three Yes answers. The release screen shows Job status Released and job value 86,000.
 - IJ-1042 Gate 1 was set to Blocked so the opening list would include the job, and the release scene then set Job status to Released. A site form was left on the Yes answers and was not submitted.

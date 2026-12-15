@@ -152,3 +152,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 10:54 | F10.5 | pass: re-recorded control-room, sap-document, journal, site and release, then assembled again. Client 3.6 min, interviewer 3.7 min, both 1920x1080 with audio. The SAP document in Kissflow and the journal is 4900018001. The opening table has no quantity column, so 320 is not on that screen. | evidence/F10.5-review.md |
 
+| Tue 15 Dec 11:21 | videos | Rahul asked for the two finished mp4 files in git so he can download them and send feedback. Raw clips stay gitignored. F10.6 is still waiting on his approval. | video/out/install-ready-client.mp4 |
+
