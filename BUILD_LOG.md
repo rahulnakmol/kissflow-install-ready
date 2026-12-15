@@ -154,3 +154,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 11:21 | videos | Rahul asked for the two finished mp4 files in git so he can download them and send feedback. Raw clips stay gitignored. F10.6 is still waiting on his approval. | video/out/install-ready-client.mp4 |
 
+| Tue 15 Dec 12:23 | review | partial, before any new recording. Landing page, card lines, currency, column order, branch names and hidden helper fields read back on the live app. Main blocker list includes None. Close the gate still stores an empty Main blocker formula. The chart axis is still tenths. Stock check still returns the whole JSON. Deployment Planner stays Edit. IJ-1042 is Open, Open, Open, None, Planned. Journal empty. Control room reads Ready 2, Blocked 5, In progress 3, $198,000. Local mock tests 10 passing. F10.6 is not ticked. | evidence/F10.6-control-room-reset.png |
+

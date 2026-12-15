@@ -85,7 +85,7 @@ export function availability(store, { material, plant, qty, needBy }, now = Date
       : "Enough unrestricted stock at the home depot.",
     options,
     optionsSummary: options.length
-      ? options.map((o) => `${o.option} (${o.sourceName}): $${o.cost.toLocaleString("en-US")}, arrives ${o.arrives}, ${o.meetsDate ? "meets" : "misses"} the date${o.needsEngineering ? ", needs Quality approval" : ""}`).join(" | ")
+      ? options.map((o) => `${o.option} (${o.sourceName}): $${o.cost.toLocaleString("en-US")}, arrives ${o.arrives}, ${o.meetsDate ? "meets" : "misses"} the date${o.needsEngineering ? ", needs Quality approval" : ""}`).join("\n")
       : "No shortage.",
   };
 }

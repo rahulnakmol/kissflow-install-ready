@@ -76,6 +76,8 @@ test("summaries show every option and the batch split, for on-screen fields", as
   const call = make();
   const { body } = await call("GET", avail);
   for (const part of ["Transfer", "$540", "Substitute", "$1,620", "needs Quality approval", "Expedite", "$6,200", "misses the date"]) assert.ok(body.optionsSummary.includes(part), part);
+  assert.equal(body.optionsSummary.split("\n").length, 3);
+  assert.equal(body.optionsSummary.includes(" | "), false);
   const batch = await call("GET", "/v1/batches/GM-B7731");
   assert.ok(batch.body.summary.startsWith("Part accepted: 140 good, 180 failed of 320"));
 });

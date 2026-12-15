@@ -118,3 +118,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - Assigned to me is empty until Viewing as matches the step's role. Parts is hidden on Start and shows on Choose supply option. (2026-12-15)
 - After Submit, confirm only a button inside the dialog. A page-level OK starts a second copy of the item. Reset the mock only after the journal shows the posting. (2026-12-15)
 - The recorder holds the last frame of run(). The thing the narration describes has to be on screen at the end of run(), or the hold shows a later page. (2026-12-15)
+- Deployment Planner Read-only on Install Job hides the control-room cards. Leave that role on Edit. A Monaco formula of "None" on Close the gate did not persist after reload. (2026-12-15)

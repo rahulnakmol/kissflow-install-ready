@@ -78,7 +78,7 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Connection | Kissflow Dataform | Kissflow Dataform - install-ready-key · ID install-ready-key · https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/connection/list | F4.4 |
 | Integration | 1 Open the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/1_Open_the_gate_A00 · Shortage sets Gate 2 Blocked. Receiving sets Gate 1 Blocked. Site sets Gate 3 Blocked and Main blocker Customer access. Receiving Main blocker is empty. On. | F5.4 |
 | Integration | 2 Post to SAP | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/2_Post_to_SAP_A00 · Transfer and Receiving HTTP write sapDocument and Posted. Expedite HTTP has no document update. Substitute and Site set SAP status Not needed. Auto retry on. | F5.4 |
-| Integration | 3 Close the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/3_Close_the_gate_A00 · Shortage closes Gate 2. Receiving closes Gate 1. Site closes Gate 3. Main blocker is an empty formula. On. | F5.4 |
+| Integration | 3 Close the gate | https://development-kfdw-045.kissflow.com/appbuilder/Install_Ready_A00/integration/3_Close_the_gate_A00 · Shortage closes Gate 2. Receiving closes Gate 1. Site closes Gate 3. Main blocker is an empty formula on all three updates. A typed "None" did not persist after reload. Switch is On. | F5.4 |
 | Connection | Mock SAP none | CustomAuth - Mock SAP none. No authentication. The mock key is only in the X-API-Key header. | F4.5 |
 | Connection | Kissflow Dataform #388 | Created with Use my Kissflow account. The gate updates use this account and can see the development Install Job row. | F4.5 |
 | App | Install Ready deployed | Deployed to kfdw-045. Integrations 1, 2 and 3 were on in the builder before the last deploy. | F4.6 |
@@ -95,7 +95,12 @@ Record IDs as you create them, so later iterations and the recorder can find thi
 | Field | Customer confirmed | Customer_confirmed, Yes/No, default No | F5.2 |
 | Field | Permit in hand | Permit_in_hand, Yes/No, default No | F5.2 |
 | Field | Crew qualified | Crew_qualified, Yes/No, default No | F5.2 |
-| Menu | Which crews can roll? | Main Navigation. Roles: Deployment Planner and Operations Manager only. | F4.7 |
+| Menu | Which crews can roll? | Main Navigation. Roles: Deployment Planner and Operations Manager only. Home navigates here, and this page is the app default. | F4.7 |
+| List | Main blocker | Eight values. The eighth is None. | review |
+| Workflow | Branch names | Receiving (2 steps), Shortage (3 steps), Site (1 step). Conditions are the matching Exception type. | review |
+| Report | Four cards | Ready "All three gates closed". Blocked "At least one gate is open". In progress "An exception is still open". Blocked value "Value of jobs that cannot roll", format Currency. | review |
+| Report | Crew readiness table | Column order: Job ID, Site, Install date, Readiness, Main blocker, Gate 1 Receiving, Gate 2 Parts, Gate 3 Site, Job value USD. | review |
+| Reset | IJ-1042 before re-record | Gates Open, Main blocker None, Job status Planned, Readiness In progress. Cards Ready 2, Blocked 5, In progress 3, $198,000. Journal empty. | review |
 | Connection | Install Ready | install-ready · https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/connection/list | F1.0 |
 | Process | Spike lookup | https://development-kfdw-045.kissflow.com/appbuilder/ZZ_Spike_A00/process/Spike_lookup_A00 | F1.2 |
 | Field | Stock check | Stock_check | F1.2 |
