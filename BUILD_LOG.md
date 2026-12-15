@@ -158,3 +158,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 12:32 | mock | The mock requires its key before it listens, refuses a body over 64 KB, and keeps at most 200 journal rows. Health stays open and only names the service. The home page still lists every document. `npm test` in mock-sap is 10 passing. Waiting on whether that page stays open for the recording. | |
 
+| Tue 15 Dec 12:33 | mock | Rahul said the home page that lists every document stays open for the demo. | |
+
