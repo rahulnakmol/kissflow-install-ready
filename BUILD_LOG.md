@@ -115,3 +115,9 @@
 Both narrations are rendered again in the rex voice, with the administrator release line. Each variant has one mp3 per scene, 13 files, and the total is between 3 and 4 minutes. Evidence evidence/F9.3-durations.txt.
 
 | Tue 15 Dec 09:24 | F9.3 | pass: 13 files each. Client 3.2 min, interviewer 3.2 min, voice rex at speed 0.9. The first pass at speed 1.0 was 2.8 and 2.9 minutes, under the 3 minute floor, so the speed was lowered and both were rendered again. | evidence/F9.3-durations.txt |
+
+## F10.0 acceptance (before acting)
+
+The recorder has a saved Kissflow session at profiles/kissflow-state.json, taken from the Chrome already signed in on this machine. `npm run login -- --check` reports signed in. The session file stays out of git. Evidence evidence/F10.0-session.txt.
+
+| Tue 15 Dec 09:27 | F10.0 | pass: session saved from the signed-in Chrome on this machine. Check printed signed in at development-kfdw-045.kissflow.com. The session file stays gitignored. | evidence/F10.0-session.txt |

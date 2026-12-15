@@ -1,0 +1,6 @@
+F10.0 recorder session.
+
+Saved profiles/kissflow-state.json from the Chrome already signed in on this machine (development-kfdw-045.kissflow.com). The file stays gitignored.
+
+npm run login -- --check
+signed in at development-kfdw-045.kissflow.com
