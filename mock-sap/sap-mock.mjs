@@ -97,12 +97,50 @@ export function availability(store, { material, plant, qty, needBy }, now = Date
   };
 }
 
+const DOC_LABEL = {
+  STOCK_TRANSFER: "Stock transfer",
+  PURCHASE_REQ: "Purchase request",
+  QUALITY_NOTIFICATION: "Quality notification",
+  GOODS_ISSUE: "Goods issue",
+};
+
 function journal(store) {
-  const rows = store.list().map((d) => `<tr><td>${esc(d.sapDocument)}</td><td>${esc(d.type)}</td><td>${esc(d.jobId)}</td><td>${esc(d.material)}</td><td>${esc(d.qty)}</td><td>${esc(d.fromPlant)}</td><td>${esc(d.toPlant)}</td><td>${esc(d.postedAt)}</td></tr>`).join("");
-  return `<!doctype html><meta charset="utf-8"><title>Mock SAP journal</title><meta http-equiv="refresh" content="5">
-<style>body{font:16px system-ui;margin:40px;color:#14213d}b.tag{background:#fff3cd;padding:4px 10px;border-radius:4px}table{border-collapse:collapse;width:100%;margin-top:24px}td,th{border-bottom:1px solid #d5dbe6;padding:10px;text-align:left}</style>
-<h1>Document journal</h1><b class="tag">Mock service. Not SAP. Fictional data.</b>
-<table><tr><th>Document</th><th>Type</th><th>Job</th><th>Material</th><th>Qty</th><th>From</th><th>To</th><th>Posted (UTC)</th></tr>${rows || '<tr><td colspan="8">No postings yet</td></tr>'}</table>`;
+  const docs = store.list();
+  const rows = docs.map((d) => `<tr><td>${esc(d.sapDocument)}</td><td>${esc(DOC_LABEL[d.type] || d.type)}</td><td>${esc(d.jobId)}</td><td>${esc(d.material)}</td><td>${esc(d.qty)}</td><td>${esc(d.fromPlant)}</td><td>${esc(d.toPlant)}</td><td>${esc(d.postedAt)}</td></tr>`).join("");
+  const empty = '<tr><td colspan="8">No documents yet. They show up here when Kissflow posts one.</td></tr>';
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Document journal</title>
+<style>
+  body{margin:0;background:#f4f7fb;color:#14213d;font:17px/1.45 system-ui,sans-serif}
+  main{max-width:1440px;margin:0 auto;padding:40px 48px 72px}
+  .top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+  h1{font-size:34px;line-height:1.1;margin:0 0 10px}
+  b.tag{background:#fff3cd;padding:4px 10px;border-radius:4px;font-weight:600}
+  .actions{display:flex;gap:12px;flex:none}
+  button,a.btn{font:inherit;border-radius:8px;padding:12px 16px;cursor:pointer;text-decoration:none}
+  button{background:#0565ff;color:#fff;border:0}
+  a.btn{background:#fff;color:#14213d;border:1px solid #d5dbe6}
+  p{max-width:68ch;color:#3d4c63}
+  table{width:100%;border-collapse:collapse;background:#fff;margin-top:28px}
+  td,th{border-bottom:1px solid #d5dbe6;padding:14px 12px;text-align:left}
+  th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#5c6b82}
+  td:first-child{font-variant-numeric:tabular-nums;font-weight:650}
+</style>
+<main>
+  <div class="top">
+    <div><h1>Document journal</h1><b class="tag">Mock service. Not SAP. Fictional data.</b></div>
+    <div class="actions"><a class="btn" href="">Refresh</a><button type="button" id="reset">Reset the journal</button></div>
+  </div>
+  <p>This list is the stock record. Kissflow keeps the decision. Reset clears these documents and puts the stock back at the start, so the same job can be told again. The jobs in Kissflow stay as they are.</p>
+  <table><tr><th>Document</th><th>Type</th><th>Job</th><th>Material</th><th>Qty</th><th>From</th><th>To</th><th>Posted (UTC)</th></tr>${rows || empty}</table>
+</main>
+<script>
+document.getElementById("reset").onclick = async () => {
+  if (!confirm("Reset the journal? The documents go away and the stock goes back to the start. The jobs in Kissflow stay as they are.")) return;
+  const r = await fetch("/demo/reset", { method: "POST" });
+  if (!r.ok) { alert("The journal did not reset. Leave this page as it is and tell the story from the jobs."); return; }
+  location.reload();
+};
+</script>`
 }
 
 export function createHandler({ apiKey, store = memoryStore(), now = () => Date.now() }) {
@@ -118,6 +156,10 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
     if (req.method === "GET" && path === "/") {
       const html = await store.transaction((s) => journal(s));
       return new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } });
+    }
+    if (req.method === "POST" && path === "/demo/reset") {
+      await store.transaction((s) => { s.reset(); });
+      return json(200, { ok: true, message: "Demo data reset." });
     }
     const rawKey = readKey();
     const key = typeof rawKey === "string" ? rawKey.trim() : "";
