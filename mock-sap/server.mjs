@@ -2,14 +2,31 @@ import { createServer } from "node:http";
 import { createHandler } from "./sap-mock.mjs";
 import { durableStore } from "./durable.mjs";
 
-const published = (process.env.CURSOR_APP_ID?.trim() ?? "") !== "";
-if (!(process.env.MOCK_SAP_KEY ?? "") && !published) throw new Error("MOCK_SAP_KEY is required");
+if (!(process.env.MOCK_SAP_KEY ?? "").trim()) throw new Error("MOCK_SAP_KEY is required");
 const handle = createHandler({ apiKey: () => process.env.MOCK_SAP_KEY ?? "", store: durableStore() });
 const port = Number(process.env.PORT || 8080);
+const MAX_BODY = 64 * 1024;
 
 createServer(async (req, res) => {
+  const declared = Number(req.headers["content-length"] || 0);
+  if (declared > MAX_BODY) {
+    res.writeHead(413, { "content-type": "application/json" });
+    res.end('{"ok":false,"code":"BODY_TOO_LARGE","message":"Body is too large."}');
+    req.resume();
+    return;
+  }
   const chunks = [];
-  for await (const c of req) chunks.push(c);
+  let size = 0;
+  for await (const c of req) {
+    size += c.length;
+    if (size > MAX_BODY) {
+      res.writeHead(413, { "content-type": "application/json" });
+      res.end('{"ok":false,"code":"BODY_TOO_LARGE","message":"Body is too large."}');
+      req.destroy();
+      return;
+    }
+    chunks.push(c);
+  }
   const hasBody = !["GET", "HEAD"].includes(req.method);
   try {
     const out = await handle(new Request(`http://localhost${req.url}`, {

@@ -156,3 +156,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 12:23 | review | partial, before any new recording. Landing page, card lines, currency, column order, branch names and hidden helper fields read back on the live app. Main blocker list includes None. Close the gate still stores an empty Main blocker formula. The chart axis is still tenths. Stock check still returns the whole JSON. Deployment Planner stays Edit. IJ-1042 is Open, Open, Open, None, Planned. Journal empty. Control room reads Ready 2, Blocked 5, In progress 3, $198,000. Local mock tests 10 passing. F10.6 is not ticked. | evidence/F10.6-control-room-reset.png |
 
+| Tue 15 Dec 12:32 | mock | The mock requires its key before it listens, refuses a body over 64 KB, and keeps at most 200 journal rows. Health stays open and only names the service. The home page still lists every document. `npm test` in mock-sap is 10 passing. Waiting on whether that page stays open for the recording. | |
+

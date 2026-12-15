@@ -21,6 +21,11 @@ test("rejects a missing key, but health stays open", async () => {
   const call = make();
   assert.equal((await call("GET", avail, { auth: "wrong" })).status, 401);
   assert.equal((await call("GET", "/health", { auth: "wrong" })).status, 200);
+  const health = await createHandler({ apiKey: "k" })(new Request("http://x/health", { headers: { "x-diag": "1" } }));
+  const hb = await health.json();
+  assert.equal(hb.service, "mock-sap");
+  assert.equal("keySet" in hb, false);
+  assert.equal((await call("GET", "/", { auth: "wrong" })).status, 200);
 });
 test("hero shortage: transfer recommended, all three options priced", async () => {
   const { body } = await make()("GET", avail);
@@ -56,6 +61,7 @@ test("same key, different payload is refused", async () => {
 test("bad input and outage are distinct", async () => {
   const call = make();
   assert.equal((await call("POST", "/v1/postings", { body: transfer })).status, 422);
+  assert.equal((await call("POST", "/v1/postings", { body: { ...transfer, note: "x".repeat(70000) }, key: "big" })).status, 413);
   assert.equal((await call("POST", "/v1/postings", { body: { ...transfer, qty: 999 }, key: "z" })).body.code, "STOCK_SHORT");
   assert.equal((await call("POST", "/v1/postings?simulate=503", { body: transfer, key: "z" })).status, 503);
 });

@@ -22,7 +22,14 @@ export function memoryStore(initial) {
     stock: (m, p) => stock[m]?.[p] ?? 0,
     move: (m, p, q) => { stock[m][p] = (stock[m][p] ?? 0) + q; },
     find: (k) => byKey.get(k),
-    add: (k, fingerprint, doc) => { byKey.set(k, { fingerprint, doc }); postings.unshift(doc); },
+    add: (k, fingerprint, doc) => {
+      byKey.set(k, { fingerprint, doc });
+      postings.unshift(doc);
+      while (postings.length > 200) {
+        const dropped = postings.pop();
+        for (const [id, row] of byKey) if (row.doc === dropped) byKey.delete(id);
+      }
+    },
     next: () => ++seq,
     list: () => postings,
     snapshot: () => ({
@@ -42,7 +49,7 @@ export function seedState() {
 }
 
 const json = (status, body) =>
-  new Response(JSON.stringify(body, null, 2), { status, headers: { "content-type": "application/json", ...CORS } });
+  new Response(JSON.stringify(body, null, 2), { status, headers: { "content-type": "application/json" } });
 const fail = (status, code, message) => json(status, { ok: false, code, message });
 const isoDay = (ms) => new Date(ms).toISOString().slice(0, 10);
 // Kissflow may send a date as 2026-12-17, a timestamp or "Dec 17, 2026". Returns "" when unreadable.
@@ -52,7 +59,7 @@ const toDay = (v) => {
   const ms = Date.parse(`${s} UTC`);
   return Number.isNaN(ms) ? "" : isoDay(ms);
 };
-const CORS = { "access-control-allow-origin": "*", "access-control-allow-headers": "x-api-key, content-type, idempotency-key", "access-control-allow-methods": "GET, POST, OPTIONS" };
+const MAX_BODY = 64 * 1024;
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 export function availability(store, { material, plant, qty, needBy }, now = Date.now()) {
@@ -106,16 +113,8 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
     const url = new URL(req.url);
     const path = url.pathname.replace(/^\/api(?=\/)/, "").replace(/\/+$/, "") || "/";
     const q = url.searchParams;
-    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
-    if (req.method === "GET" && path === "/health") {
-      const body = { ok: true, service: "mock-sap" };
-      if (req.headers.get("x-diag") === "1") {
-        const configured = readKey();
-        body.keySet = typeof configured === "string" && configured.trim() !== "";
-        body.sawApiKey = (req.headers.get("x-api-key") ?? "").trim() !== "";
-      }
-      return json(200, body);
-    }
+    if (req.method === "OPTIONS") return new Response(null, { status: 204 });
+    if (req.method === "GET" && path === "/health") return json(200, { ok: true, service: "mock-sap" });
     if (req.method === "GET" && path === "/") {
       const html = await store.transaction((s) => journal(s));
       return new Response(html, { headers: { "content-type": "text/html; charset=utf-8" } });
@@ -145,8 +144,12 @@ export function createHandler({ apiKey, store = memoryStore(), now = () => Date.
 
     if (req.method === "POST" && path === "/v1/postings") {
       if (q.get("simulate") === "503") return fail(503, "SAP_UNAVAILABLE", "Simulated outage.");
+      const declared = Number(req.headers.get("content-length") || 0);
+      if (declared > MAX_BODY) return fail(413, "BODY_TOO_LARGE", "Body is too large.");
+      const text = await req.text();
+      if (text.length > MAX_BODY) return fail(413, "BODY_TOO_LARGE", "Body is too large.");
       let body;
-      try { body = await req.json(); } catch { return fail(400, "BAD_JSON", "Body must be JSON."); }
+      try { body = JSON.parse(text); } catch { return fail(400, "BAD_JSON", "Body must be JSON."); }
       const key = req.headers.get("idempotency-key") || body.idempotencyKey;
       const { type, jobId, material, fromPlant = "", toPlant = "" } = body;
       const qty = Number(body.qty);
