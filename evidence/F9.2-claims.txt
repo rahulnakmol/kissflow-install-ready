@@ -1,0 +1,5 @@
+
+> lint:claims
+> node scripts/claims-lint.mjs
+
+PASS narration matches facts.json (13 scenes, 2 variants)

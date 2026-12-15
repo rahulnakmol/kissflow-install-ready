@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F9.1. At 09:21 IST on Tue 15 Dec. VOICE_ID is rex. The F8.3 audio files still use eve until the next render. Render again with --fallback-release so the release line stays the administrator line.
-- Next task: F9.2. Check the narration against what the app actually shows.
+- Last verified task: F9.2. At 09:22 IST on Tue 15 Dec. Narration matches the built app. VOICE_ID is rex. Render again with --fallback-release so the release line stays the administrator line and the voice is rex.
+- Next task: F9.3. Render both narrations again.
 - Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.

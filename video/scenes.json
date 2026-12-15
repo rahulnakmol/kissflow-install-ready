@@ -133,7 +133,7 @@
       "role": "ops",
       "action": "approveRelease",
       "text": {
-        "both": "This is an $86,000 job, above the $50,000 threshold, so the release goes to the operations manager for approval. The goods issue posts to SAP, and the crew can go. Smaller jobs skip this step."
+        "both": "This is an $86,000 job, above the $50,000 threshold, so in the full design the operations manager approves the release. In this prototype the release step is set by an administrator."
       },
       "fallbackText": {
         "both": "This is an $86,000 job, above the $50,000 threshold, so in the full design the operations manager approves the release. In this prototype the release step is set by an administrator."
@@ -150,7 +150,7 @@
       "role": "planner",
       "action": "openControlRoomAfter",
       "text": {
-        "both": "After the release, the ready count is back to two, and job 1042 shows as released. Nobody had to send an email to find out."
+        "both": "After the release, the ready count is back to two. Job 1042 is released on its record, and the control room list leaves released jobs out. Nobody had to send an email to find out."
       },
       "offCamera": [
         {

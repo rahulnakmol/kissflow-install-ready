@@ -107,3 +107,5 @@
 | Tue 15 Dec 09:16 | clock | Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording. | |
 | Tue 15 Dec 09:17 | F9.1 | not passed. Twelve voice samples were rendered. Waiting for Rahul to pick one. The current voice is eve. | |
 | Tue 15 Dec 09:21 | F9.1 | pass: Rahul asked for a natural, formal Canadian and Midwestern voice. Set VOICE_ID to rex. Eve is British and upbeat, so it was not kept. The AI-voice line in the intro stays. | evidence/F9.1-voice.txt |
+
+| Tue 15 Dec 09:22 | F9.2 | pass: the release line no longer claims an operations-manager approval or a goods-issue post. The closing control-room line says the list leaves released jobs out. lint:claims passed, 13 scenes. | evidence/F9.2-claims.txt |

@@ -125,7 +125,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F9 Narration and voice (the agent can do this in parallel from Sunday)
 
 - [x] **F9.1** Voice is `rex`: confident and clear, not a British accent. The intro still says the narration uses an AI voice. The key stays out of the repo. · Evidence: `evidence/F9.1-voice.txt`
-- [ ] **F9.2** Check `video/scenes.json` against what was actually built. Remove or reword any line the app does not show. · Verify: `npm run lint:claims`. · Evidence: `evidence/F9.2-claims.txt`
+- [x] **F9.2** Narration matches the built app. The release line says an administrator sets it. The control room line says released jobs are left off the list. `lint:claims` passed. · Evidence: `evidence/F9.2-claims.txt`
 - [ ] **F9.3** `npm run tts -- client` and `npm run tts -- interviewer`. · Verify: one mp3 per scene; total 3 to 4 minutes. · Evidence: `evidence/F9.3-durations.txt`
 
 ## F10 Recording and assembly
