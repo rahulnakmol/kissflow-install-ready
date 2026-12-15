@@ -3,11 +3,12 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F10.2. At 10:30 IST on Tue 15 Dec. The full recorder dry run passed, including every off-camera step. Release shows the administrator setting Job status to Released. The crew-release steps do nothing because F8 was skipped.
-- Next task: F10.3. Reset, then `npm run record`.
-- The F10.2 dry posted a quality notification and a transfer. Reset the mock after those posts are in the journal, confirm DSM1 onHand is 0 and the suggestion is Transfer, then record. A reset while a post is still in flight refills the depot and the stock check says no shortage.
+- Last verified task: F10.3. At 10:38 IST on Tue 15 Dec. One clip per scene is in `video/raw/` (gitignored). Intro and outro each have a client clip and an interviewer clip. The other eleven scenes are shared. The recorder printed PASS all scenes.
+- Next task: F10.4. Assemble the client and interviewer mp4 files.
+- The site clip's actions ran 18.0s against a 10.3s hold, 7.7s over the narration. Assemble cuts that scene at the narration plus 4 seconds. The recording posted a new quality notification and transfer after the reset.
+- Reset the mock only after those posts are in the journal. A reset while a post is still in flight refills the depot and the stock check says no shortage.
 - Tue 10:00 checkpoint missed. The pre-read and the video were not sent. Tell Nisha the demo will be live only.
-- Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
+- Tue 07:00 checkpoint missed. The fallback was a manual screen recording. The clips are now in video/raw/.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.

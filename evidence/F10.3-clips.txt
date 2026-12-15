@@ -1,0 +1,23 @@
+F10.3 record. Journal showed 4900018002 and 2000018001, then the mock was reset. Availability was Transfer, shortBy 180, DSM1 onHand 0. Assigned to me was empty. RECORD_HEADLESS=1 npm run record printed PASS all scenes.
+
+One clip per scene. Intro and outro are title cards, so each has a client clip and an interviewer clip. The other scenes are shared.
+
+video/raw/client/intro.webm  22.12s  1961570 bytes
+video/raw/client/outro.webm  21.40s  2334257 bytes
+video/raw/interviewer/intro.webm  29.28s  2960510 bytes
+video/raw/interviewer/outro.webm  18.92s  1942948 bytes
+video/raw/shared/control-room.webm  20.16s  2174997 bytes
+video/raw/shared/receiving.webm  23.56s  2314650 bytes
+video/raw/shared/quality.webm  17.72s  1931908 bytes
+video/raw/shared/shortage.webm  26.40s  3356485 bytes
+video/raw/shared/decide.webm  20.52s  2560068 bytes
+video/raw/shared/sap-document.webm  15.24s  1666559 bytes
+video/raw/shared/journal.webm  23.60s  1241959 bytes
+video/raw/shared/site.webm  21.92s  2202069 bytes
+video/raw/shared/control-room-ready.webm  12.24s  1420684 bytes
+video/raw/shared/release.webm  39.40s  3445287 bytes
+video/raw/shared/control-room-after.webm  18.88s  2218300 bytes
+
+Recorder on-camera times and holds: intro client 0.0/21.7, intro interviewer 0.0/28.8, control-room 4.6/16.0, receiving 12.3/22.4, quality 3.4/10.7, shortage 17.8/25.6, decide 7.0/13.5, sap-document 3.1/9.3, journal 4.1/17.1, site 18.0/10.3, control-room-ready 3.1/7.8, release 1.5/14.9, control-room-after 2.8/13.9, outro client 0.0/21.0, outro interviewer 0.0/18.5.
+
+The site actions ran 7.7s longer than the narration. Assemble cuts a long scene at the narration plus 4 seconds. The clip is present. These files stay gitignored.

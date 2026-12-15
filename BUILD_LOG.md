@@ -133,3 +133,9 @@ The on-camera run() steps through sap-document are real Kissflow clicks, and eac
 The remaining on-camera steps and every off-camera step run without error. `npm run record -- --dry` passes. F8 was skipped, so the release scene shows the administrator setting Job status to Released, and the crew-release steps do nothing. Evidence evidence/F10.2-dry.txt.
 
 | Tue 15 Dec 10:30 | F10.2 | pass: full dry run printed PASS all scenes. On-camera times 0.0, 3.5, 11.8, 3.3, 18.4, 7.0, 3.1, 4.1, 9.8, 3.2, 1.5 and 2.8 seconds, each inside the longer narration plus 3 seconds. Off-camera inspect, both closes, and the empty crew-release steps ran. The release scene shows Job status Released. | evidence/F10.2-dry.txt |
+
+## F10.3 acceptance (before acting)
+
+Reset the mock after the F10.2 posts are in the journal, confirm DSM1 is short and the suggestion is Transfer, then `npm run record` writes one clip per scene under `video/raw/`. Evidence evidence/F10.3-clips.txt. The clip files stay gitignored.
+
+| Tue 15 Dec 10:38 | F10.3 | pass: reset confirmed Transfer, shortBy 180, DSM1 onHand 0. Record printed PASS all scenes. Fifteen clips: intro and outro for each audience, and eleven shared scenes. The site actions ran 7.7s longer than the narration. | evidence/F10.3-clips.txt |
