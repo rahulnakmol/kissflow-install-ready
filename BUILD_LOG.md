@@ -105,3 +105,4 @@
 | Tue 15 Dec 02:32 | F8.3 | not passed. IJ-1042 Job status is Released and Readiness is Released. The gates stayed Open. The table no longer lists it, and In progress is 2. The fallback narration was not rendered because XAI_API_KEY is not in .env. | evidence/F8.3-released.png |
 | Tue 15 Dec 09:16 | F8.3 | pass: Rahul saved the voice key in the secure form. Client and interviewer narration each have 13 scenes and total 3.0 minutes, rendered with the administrator release line. | evidence/F8.3-durations.txt |
 | Tue 15 Dec 09:16 | clock | Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording. | |
+| Tue 15 Dec 09:17 | F9.1 | not passed. Twelve voice samples were rendered. Waiting for Rahul to pick one. The current voice is eve. | |
