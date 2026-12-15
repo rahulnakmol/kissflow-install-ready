@@ -1,0 +1,42 @@
+F10.2 dry run. RECORD_HEADLESS=1 npm run record -- --dry
+Mock reset immediately before the run. Availability was Transfer, shortBy 180, DSM1 onHand 0.
+PASS all scenes
+
+dry ok  intro (client)  on-camera 0.0s
+dry ok  intro (interviewer)  on-camera 0.0s
+dry ok  control-room  on-camera 3.5s
+dry ok  receiving  on-camera 11.8s
+  off camera: inspectDelivery as warehouse
+dry ok  quality  on-camera 3.3s
+  off camera: checkAndCloseReceiving as planner
+dry ok  shortage  on-camera 18.4s
+dry ok  decide  on-camera 7.0s
+dry ok  sap-document  on-camera 3.1s
+dry ok  journal  on-camera 4.1s
+dry ok  site  on-camera 9.8s
+  off camera: checkAndCloseSite as planner
+dry ok  control-room-ready  on-camera 3.2s
+  off camera: startRelease as planner
+dry ok  release  on-camera 1.5s
+  off camera: confirmCrewBriefed as planner
+dry ok  control-room-after  on-camera 2.8s
+dry ok  outro (client)  on-camera 0.0s
+dry ok  outro (interviewer)  on-camera 0.0s
+
+Longer narration from evidence/F9.3-durations.txt plus 3 seconds, and the on-camera time:
+intro 30.8 / 0.0
+control-room 18.0 / 3.5
+receiving 24.4 / 11.8
+quality 12.7 / 3.3
+shortage 27.6 / 18.4
+decide 15.5 / 7.0
+sap-document 11.3 / 3.1
+journal 19.1 / 4.1
+site 12.3 / 9.8
+control-room-ready 9.8 / 3.2
+release 16.9 / 1.5
+control-room-after 15.9 / 2.8
+outro 23.0 / 0.0
+
+Each on-camera run is inside its cap. The recorder printed no overrun note.
+F8 was skipped. Release shows the administrator Job status screen. startRelease and confirmCrewBriefed do nothing.

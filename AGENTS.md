@@ -116,3 +116,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - Kissflow run history can rerun a failed integration only. A successful Post to SAP run has no rerun control. (2026-12-15)
 - The signed-in Chrome on port 9222 can save profiles/kissflow-state.json over CDP. Disconnect without browser.close(). Never commit that file. (2026-12-15)
 - Assigned to me is empty until Viewing as matches the step's role. Parts is hidden on Start and shows on Choose supply option. (2026-12-15)
+- After Submit, confirm only a button inside the dialog. A page-level OK starts a second copy of the item. Reset the mock only after the journal shows the posting. (2026-12-15)

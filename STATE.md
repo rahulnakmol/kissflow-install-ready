@@ -3,9 +3,10 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F10.1. At 09:54 IST on Tue 15 Dec. On-camera steps through sap-document dry-ran. Parts stays hidden on Start, so the shortage clip submits and then shows the costs on Choose supply option. Viewing as must match the step role or Assigned to me is empty.
-- Next task: F10.2. Fill the remaining run() steps and every off-camera step.
-- Dry run left a Quality decision open on a second receiving item, and the journal holds 2000018001 (quality) and 4900018002 (transfer). F10.3 resets before the real recording.
+- Last verified task: F10.2. At 10:30 IST on Tue 15 Dec. The full recorder dry run passed, including every off-camera step. Release shows the administrator setting Job status to Released. The crew-release steps do nothing because F8 was skipped.
+- Next task: F10.3. Reset, then `npm run record`.
+- The F10.2 dry posted a quality notification and a transfer. Reset the mock after those posts are in the journal, confirm DSM1 onHand is 0 and the suggestion is Transfer, then record. A reset while a post is still in flight refills the depot and the stock check says no shortage.
+- Tue 10:00 checkpoint missed. The pre-read and the video were not sent. Tell Nisha the demo will be live only.
 - Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.

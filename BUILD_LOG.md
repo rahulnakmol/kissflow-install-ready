@@ -127,3 +127,9 @@ The recorder has a saved Kissflow session at profiles/kissflow-state.json, taken
 The on-camera run() steps through sap-document are real Kissflow clicks, and each dry run passes. Each on-camera run stays within its narration plus 3 seconds. Page URLs are in kissflow/urls.env. Evidence evidence/F10.1-dry.txt.
 
 | Tue 15 Dec 09:54 | F10.1 | pass: dry run of intro, control-room, receiving, quality, shortage, decide and sap-document. On-camera times 0.0, 3.6, 17.7, 1.9, 20.4, 3.6 and 1.8 seconds, each inside its narration plus 3 seconds. The shortage costs show on Choose supply option, because Parts is hidden on Start. Journal now has 2000018001 and 4900018002. | evidence/F10.1-dry.txt |
+
+## F10.2 acceptance (before acting)
+
+The remaining on-camera steps and every off-camera step run without error. `npm run record -- --dry` passes. F8 was skipped, so the release scene shows the administrator setting Job status to Released, and the crew-release steps do nothing. Evidence evidence/F10.2-dry.txt.
+
+| Tue 15 Dec 10:30 | F10.2 | pass: full dry run printed PASS all scenes. On-camera times 0.0, 3.5, 11.8, 3.3, 18.4, 7.0, 3.1, 4.1, 9.8, 3.2, 1.5 and 2.8 seconds, each inside the longer narration plus 3 seconds. Off-camera inspect, both closes, and the empty crew-release steps ran. The release scene shows Job status Released. | evidence/F10.2-dry.txt |
