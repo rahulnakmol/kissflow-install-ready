@@ -119,3 +119,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - After Submit, confirm only a button inside the dialog. A page-level OK starts a second copy of the item. Reset the mock only after the journal shows the posting. (2026-12-15)
 - The recorder holds the last frame of run(). The thing the narration describes has to be on screen at the end of run(), or the hold shows a later page. (2026-12-15)
 - Deployment Planner Read-only on Install Job hides the control-room cards. Leave that role on Edit. A Monaco formula of "None" on Close the gate did not persist after reload. (2026-12-15)
+- A 1366 viewport is recorded in the top-left of the 1920 frame. Crop 1366:768 before scaling, or the picture sits in a gray margin. Keep a narration line only when a frame at that time shows it. The form document and the journal transfer can differ. (2026-12-15)

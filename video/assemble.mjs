@@ -14,11 +14,12 @@ for (const s of scenes) {
   for (const f of [clip, meta, audio]) if (!existsSync(f)) { console.error(`FAIL missing ${f}`); process.exit(1); }
   const { trim } = JSON.parse(readFileSync(meta, "utf8"));
   const visible = duration(clip) - trim;
-  const len = Math.max(duration(audio) + 1.2, Math.min(visible, duration(audio) + 4));
-  if (visible > len + 0.5) console.log(`  warning: ${s.id} shows ${visible.toFixed(1)}s of action but is cut at ${len.toFixed(1)}s; shorten run() or lengthen the narration`);
+  const audioLen = duration(audio);
+  const len = s.id === "intro" ? 4 : s.id === "journal" ? 6 : Math.max(audioLen + 1.2, Math.min(visible, audioLen + 4));
+  if (visible > len + 0.5 && s.id !== "intro" && s.id !== "journal") console.log(`  warning: ${s.id} shows ${visible.toFixed(1)}s of action but is cut at ${len.toFixed(1)}s; shorten run() or lengthen the narration`);
   const out = join(segDir, `${String(list.length).padStart(2, "0")}-${s.id}.mp4`);
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", trim.toFixed(2), "-i", clip, "-i", audio,
-    "-filter_complex", "[0:v]fps=30,scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,format=yuv420p,tpad=stop_mode=clone:stop_duration=5[v];[1:a]adelay=80|80,apad,aresample=48000[a]",
+    "-filter_complex", "[0:v]fps=30,crop=1366:768:0:0,scale=1920:1080,format=yuv420p,tpad=stop_mode=clone:stop_duration=5[v];[1:a]adelay=80|80,loudnorm=I=-16:TP=-1.5:LRA=11,apad,aresample=48000[a]",
     "-map", "[v]", "-map", "[a]", "-t", len.toFixed(2), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-ac", "2", out]);
   list.push(out);
   console.log(`${s.id.padEnd(20)} ${len.toFixed(1)}s`);

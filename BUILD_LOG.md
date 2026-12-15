@@ -160,3 +160,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 12:33 | mock | Rahul said the home page that lists every document stays open for the demo. | |
 
+| Tue 15 Dec 13:12 | narration | The voice walks the demo as a person. Lines the picture does not show were cut, including any line that called the two document numbers the same. Client 2.3 min, interviewer 2.4 min, both 1920x1080. Loudness measured at -16.1 and -16.0 LUFS. Each remaining sentence has a time in the claim note. The form shows 4900018001 and the journal transfer is 4900018002. F10.6 is not ticked. | evidence/F10.6-claims.md |
+

@@ -12,7 +12,8 @@ import { actions, facts } from "./actions.mjs";
 
 const dry = process.argv.includes("--dry");
 const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1] : null;
-const { scenes, viewport } = loadScenes();
+const { scenes, viewport, record } = loadScenes();
+const recordSize = record ?? { width: 1920, height: 1080 };
 const headless = process.env.RECORD_HEADLESS === "1";
 const browser = await chromium.launch({ headless });
 let failures = 0;
@@ -41,9 +42,10 @@ async function recordOne(scene, variant) {
   const holds = VARIANTS.filter((v) => !variant || v === variant).map((v) => duration(join(VIDEO, "audio", v, `${scene.id}.mp3`)));
   if (!dry && holds.some((h) => h == null)) throw new Error(`no audio for ${scene.id}; run npm run tts first`);
   const hold = dry ? 0 : Math.max(...holds) + 1.0;
+  const look = dry ? 0 : Math.max(...holds) + 4;
   const role = scene.role;
   for (const step of scene.offCamera ?? []) await runOffCamera(step, scene);
-  const recordVideo = dry ? undefined : { dir: join(outDir, "tmp"), size: viewport };
+  const recordVideo = dry ? undefined : { dir: join(outDir, "tmp"), size: recordSize };
   const ctx = await openContext(scene.card ? "public" : role, { viewport, recordVideo });
   const page = ctx.pages()[0] ?? (await ctx.newPage());
   const t0 = Date.now();
@@ -54,7 +56,7 @@ async function recordOne(scene, variant) {
   const ctxArgs = { env, facts, scene, cardUrl };
   await action.prepare(page, ctxArgs);
   const trim = (Date.now() - t0) / 1000;
-  await action.run(page, ctxArgs);
+  await action.run(page, { ...ctxArgs, look });
   const shown = (Date.now() - t0) / 1000 - trim;
   if (shown < hold) await page.waitForTimeout((hold - shown) * 1000);
   const video = page.video();

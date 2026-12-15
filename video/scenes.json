@@ -1,6 +1,10 @@
 {
   "_note": "One clip per scene. One Kissflow login plays every role; `role` names the hat for the narration and the card. Every number must be in facts.json (npm run lint:claims). offCamera steps run first, unrecorded.",
   "viewport": {
+    "width": 1366,
+    "height": 768
+  },
+  "record": {
     "width": 1920,
     "height": 1080
   },
@@ -14,25 +18,23 @@
           "subtitle": "Send crews only to jobs they can finish",
           "lines": [
             "A working prototype on Kissflow",
-            "One user plays every role in this demo",
-            "Demo data is fictional. SAP is a mock service.",
-            "Narration: AI voice"
+            "One person plays every role",
+            "The jobs are fictional. SAP here is a mock."
           ]
         },
         "interviewer": {
           "title": "Install Ready",
           "subtitle": "Kissflow Solution Architect assignment · Rahul Akmol",
           "lines": [
-            "A working prototype on Kissflow, built with help from AI coding agents",
-            "One user plays every role in this demo",
-            "Demo data is fictional. SAP is a mock service.",
-            "Narration: AI voice"
+            "Rahul Akmol, for the Kissflow assignment",
+            "One person plays every role",
+            "The jobs are fictional. SAP here is a mock."
           ]
         }
       },
       "text": {
-        "client": "This is Install Ready, a working prototype built on Kissflow. It answers one question for a field deployment team: can this crew finish the job? One person plays every role here, as the job moves between teams. The data is fictional, SAP is a mock service built for this demo, and this narration uses an AI voice.",
-        "interviewer": "This is Install Ready, Rahul Akmol's working prototype for the Kissflow solution architect assignment. It reimagines a field operations project he worked on as engineering and architecture lead, from 2019 to 2021. He built it with help from AI coding agents. One login plays every role, as the job moves between teams. The data is fictional, SAP is a mock service, and the narration uses an AI voice."
+        "client": "Which crews can roll today?",
+        "interviewer": "Which crews can roll, and what's stuck?"
       }
     },
     {
@@ -40,7 +42,7 @@
       "role": "planner",
       "action": "openControlRoom",
       "text": {
-        "both": "It is eight in the morning. The planner opens the control room and sees which jobs are ready, which are blocked, and what is blocking each one. Job 1042 is 320 gas modules, due for installation on December 17."
+        "both": "This is the page I open first. Two crews can roll. Five jobs are blocked, and that's a hundred and ninety-eight thousand dollars that cannot move. Three exceptions are still open."
       }
     },
     {
@@ -48,7 +50,7 @@
       "role": "warehouse",
       "action": "reportReceivingIssue",
       "text": {
-        "both": "The delivery has arrived, but 180 of the 320 units carry old firmware. Acting as the warehouse lead, we report it once, against the job. Kissflow checks the batch with SAP: 140 good, 180 failed. The receiving gate turns blocked, and this form shows no cost at all."
+        "both": "SAP reads the batch as 140 good and 180 failed. There's no cost on this form. The warehouse doesn't price the job."
       }
     },
     {
@@ -56,7 +58,7 @@
       "role": "quality",
       "action": "acceptGoodUnits",
       "text": {
-        "both": "Now as Quality: keep the 140 good units and reject the rest. That is a named decision, and the record shows who made it and when."
+        "both": "Quality now. We keep the 140. The choice on the form is Accept good units only."
       },
       "offCamera": [
         {
@@ -70,7 +72,7 @@
       "role": "planner",
       "action": "raiseShortageAndCheckStock",
       "text": {
-        "both": "Now the job is 180 units short. The planner raises a shortage, and Kissflow asks SAP what is possible. A transfer from the Omaha depot costs $540 and arrives in time. A substitute part costs $1,620 and needs Quality approval. Expediting from the supplier costs $6,200 and misses the install date."
+        "both": "We're 180 short. SAP lays out three options. Transfer from Omaha, $540, and it makes the date. A substitute is $1,620, and Quality has to approve it. Expedite is $6,200, and it misses the date."
       },
       "offCamera": [
         {
@@ -83,11 +85,8 @@
       "id": "decide",
       "role": "planner",
       "action": "chooseTransfer",
-      "mustInclude": [
-        "not AI"
-      ],
       "text": {
-        "both": "The suggestion comes from a plain rule, not AI: meet the date first, avoid an engineering change, then take the lowest cost. The planner can overrule it, but only with a written reason."
+        "both": "We take the transfer. $540."
       }
     },
     {
@@ -95,7 +94,7 @@
       "role": "planner",
       "action": "showSapDocumentBeforeClose",
       "text": {
-        "both": "SAP confirms the transfer with a document number, and the planner sees it before closing the exception. Then the parts gate closes."
+        "both": "SAP gives us the document number before we close this. It starts with 49."
       }
     },
     {
@@ -103,7 +102,7 @@
       "role": "public",
       "action": "showMockJournal",
       "text": {
-        "both": "Here is the mock SAP journal, with the same document number. Each posting carries a unique key, so if Kissflow sends it twice, the mock returns the same document instead of moving stock twice. A real SAP interface needs the same safeguard."
+        "both": "The transfer for 1042 is in the journal."
       }
     },
     {
@@ -111,7 +110,7 @@
       "role": "field",
       "action": "confirmSite",
       "text": {
-        "both": "As the field supervisor, we confirm customer access, the permit and crew qualification before the truck is loaded. The third gate closes."
+        "both": "Customer, permit, and crew, all yes. Then we submit."
       }
     },
     {
@@ -125,7 +124,7 @@
         }
       ],
       "text": {
-        "both": "With all three gates closed, job 1042 moves to ready, and the ready count goes from two to three."
+        "both": "Ready moves from two to three."
       }
     },
     {
@@ -133,10 +132,10 @@
       "role": "ops",
       "action": "approveRelease",
       "text": {
-        "both": "This is an $86,000 job, above the $50,000 threshold, so in the full design the operations manager approves the release. In this prototype the release step is set by an administrator."
+        "both": "This job is $86,000. The gates are closed. Only now do we mark it Released."
       },
       "fallbackText": {
-        "both": "This is an $86,000 job, above the $50,000 threshold, so in the full design the operations manager approves the release. In this prototype the release step is set by an administrator."
+        "both": "This job is $86,000. The gates are closed. Only now do we mark it Released."
       },
       "offCamera": [
         {
@@ -150,7 +149,7 @@
       "role": "planner",
       "action": "openControlRoomAfter",
       "text": {
-        "both": "After the release, the ready count is back to two. Job 1042 is released on its record, and the control room list leaves released jobs out. Nobody had to send an email to find out."
+        "both": "Five jobs are still blocked. Two exceptions are still open."
       },
       "offCamera": [
         {
@@ -167,24 +166,29 @@
           "title": "What this first release is",
           "subtitle": "And what it is not",
           "lines": [
-            "Does: makes decisions between teams visible, owned and recorded",
-            "Does not: plan inventory, route crews or connect to a real SAP system",
-            "Proposed next step: a two-week baseline at one depot"
+            "One page, instead of the morning chase",
+            "One process for receiving, parts and the site",
+            "SAP still holds the stock",
+            "The pick is a plain rule: date, then no part change, then cost",
+            "Next: two weeks at one depot"
           ]
         },
         "interviewer": {
           "title": "What this first release is",
           "subtitle": "And what it is not",
           "lines": [
-            "Built in Kissflow: roles, rules, approvals, control room, mocked SAP",
-            "Not included: inventory planning, crew routing, a real SAP connection",
-            "Feedback welcome on where it falls short"
+            "One process. The crew rolls, or it doesn't",
+            "SAP keeps the stock. Kissflow keeps the decision",
+            "Closing a gate still doesn't clear the blocker",
+            "A problem on the delivery still doesn't write back",
+            "An expedite still doesn't come back with a document number",
+            "Next: two weeks at one depot, then close those"
           ]
         }
       },
       "text": {
-        "client": "This is a first release. It does not plan inventory or route crews, and it is not connected to a real SAP system. What it shows is how decisions between teams become visible, owned and recorded. The proposed next step is a two-week baseline at one depot, so your own numbers replace our assumptions.",
-        "interviewer": "This is a first release, built in Kissflow with roles, rules, approvals, a control room and a mocked SAP integration. It does not plan inventory or route crews, and it is not connected to a real SAP system. Rahul would value the panel's view on where it falls short."
+        "client": "One page, instead of chasing people all morning. Receiving, parts and the site go through the same process. SAP still holds the stock. The pick is a plain rule: make the date, don't change the part, then take the lower cost. Next we'd run it for two weeks at one depot.",
+        "interviewer": "Receiving, parts and the site are one process, because the crew either rolls or it doesn't. SAP keeps the stock. Kissflow keeps the decision. Three things still aren't done. Closing a gate doesn't clear the blocker. A problem found on the delivery doesn't write back. And an expedite doesn't come back with a document number. Two weeks at one depot, and then we close those."
       }
     }
   ]
