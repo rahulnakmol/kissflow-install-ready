@@ -166,3 +166,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 16:30 | kissflow | Which crews can roll? has Reset job 1042. Clicked as Deployment Planner. The board read back Ready 2, Blocked 5, In progress 3, $198,000. IJ-1042 is In progress, None, Open, Open, Open. The crew table is narrowed so Job ID through Job value USD, including the three gates, fit at 1920×1080. | evidence/F10.6-kissflow-reset.png |
 
+| Tue 15 Dec 16:45 | prod | Production shows "You are not part of an app role." The Roles table painted only the name column. Members do not come across on deploy. Production session is expired here, so the role click has to be Rahul's. | |
+

@@ -13,7 +13,7 @@ Updated by the orchestrator after every verified task. A fresh session reads thi
 - The crew table column widths are saved on Rahul's report view. At 1920×1080 the row shows Job ID through Job value USD, including the three gates. The chart axis is still tenths.
 - Tue 10:00 checkpoint missed. The pre-read and the video were not sent. Tell Nisha the demo will be live only.
 - Tue 07:00 checkpoint missed. The fallback was a manual screen recording. The clips are now in video/raw/.
-- Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
+- Install Ready is deployed to production. The development runtime is what the slice used. At 16:45 IST the production app told Rahul he is not part of an app role, and the production Roles table drew only the name column in a sliver. Role members do not copy on deploy. The saved production session has expired, so this agent cannot open that host. The working board is the development app.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.
 - Mon 15:30 checkpoint was missed while F3.7 was still open. Gate 1 has now passed. Continuing, as Rahul asked not to wait.
