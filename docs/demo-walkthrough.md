@@ -20,7 +20,7 @@ Stay as Deployment Planner.
 
 Say: "This is the page I open first. Two crews can roll. Five jobs are blocked, and that's a hundred and ninety-eight thousand dollars that cannot move. Three exceptions are still open."
 
-Add: "Job 1042 is due December 17, and its gates are still open." Point at the three Open cells and 86,000 on that row.
+If the 1042 row shows 12/17/2026, add: "Job 1042 is due December 17, and its gates are still open." Point at the three Open cells and 86,000 on that row. Reset job 1042 does not change the install date.
 
 ## Receiving
 
