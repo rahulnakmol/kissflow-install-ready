@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F8.3. At 09:16 IST on Tue 15 Dec. IJ-1042 Job status is Released. Both narrations are rendered with the administrator release line, 13 scenes and 3.0 minutes each.
-- Next task: F9.1. Waiting on Rahul to pick a voice. Samples are in video/voices/. The current voice is eve. Do not ask him to paste the key. See BLOCKED.md.
+- Last verified task: F9.1. At 09:21 IST on Tue 15 Dec. VOICE_ID is rex. The F8.3 audio files still use eve until the next render. Render again with --fallback-release so the release line stays the administrator line.
+- Next task: F9.2. Check the narration against what the app actually shows.
 - Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.

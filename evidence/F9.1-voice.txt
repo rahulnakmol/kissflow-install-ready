@@ -1,0 +1,5 @@
+VOICE_ID=rex
+
+Chosen for a formal North American narration. The xAI voice list calls Rex confident and clear, and does not mark it British, Australian, or Indian. Eve, the previous voice, is described as energetic and upbeat with a British accent. The intro still says the narration uses an AI voice.
+
+The audio already rendered for F8.3 still uses Eve. The next narration render will use Rex.

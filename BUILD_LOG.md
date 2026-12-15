@@ -106,3 +106,4 @@
 | Tue 15 Dec 09:16 | F8.3 | pass: Rahul saved the voice key in the secure form. Client and interviewer narration each have 13 scenes and total 3.0 minutes, rendered with the administrator release line. | evidence/F8.3-durations.txt |
 | Tue 15 Dec 09:16 | clock | Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording. | |
 | Tue 15 Dec 09:17 | F9.1 | not passed. Twelve voice samples were rendered. Waiting for Rahul to pick one. The current voice is eve. | |
+| Tue 15 Dec 09:21 | F9.1 | pass: Rahul asked for a natural, formal Canadian and Midwestern voice. Set VOICE_ID to rex. Eve is British and upbeat, so it was not kept. The AI-voice line in the intro stays. | evidence/F9.1-voice.txt |
