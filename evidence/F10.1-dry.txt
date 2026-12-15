@@ -1,0 +1,14 @@
+F10.1 dry runs. RECORD_HEADLESS=1. Each line is the passing run.
+
+dry ok  intro (client)  on-camera 0.0s
+dry ok  intro (interviewer)  on-camera 0.0s
+dry ok  control-room  on-camera 3.6s
+dry ok  receiving  on-camera 17.7s
+dry ok  quality  on-camera 1.9s
+dry ok  shortage  on-camera 20.4s
+dry ok  decide  on-camera 3.6s
+dry ok  sap-document  on-camera 1.8s
+
+Caps are the longer narration plus 3 seconds: intro 30.8, control-room 18.0, receiving 24.4, quality 12.7, shortage 27.6, decide 15.5, sap-document 11.3. Every on-camera run is inside its cap.
+
+Section C is hidden on Start, so the shortage scene submits and then shows the three costs on Choose supply option. Assigned to me stays empty until Viewing as matches the step's role.

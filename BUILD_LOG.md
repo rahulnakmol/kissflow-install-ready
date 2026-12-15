@@ -121,3 +121,9 @@ Both narrations are rendered again in the rex voice, with the administrator rele
 The recorder has a saved Kissflow session at profiles/kissflow-state.json, taken from the Chrome already signed in on this machine. `npm run login -- --check` reports signed in. The session file stays out of git. Evidence evidence/F10.0-session.txt.
 
 | Tue 15 Dec 09:27 | F10.0 | pass: session saved from the signed-in Chrome on this machine. Check printed signed in at development-kfdw-045.kissflow.com. The session file stays gitignored. | evidence/F10.0-session.txt |
+
+## F10.1 acceptance (before acting)
+
+The on-camera run() steps through sap-document are real Kissflow clicks, and each dry run passes. Each on-camera run stays within its narration plus 3 seconds. Page URLs are in kissflow/urls.env. Evidence evidence/F10.1-dry.txt.
+
+| Tue 15 Dec 09:54 | F10.1 | pass: dry run of intro, control-room, receiving, quality, shortage, decide and sap-document. On-camera times 0.0, 3.6, 17.7, 1.9, 20.4, 3.6 and 1.8 seconds, each inside its narration plus 3 seconds. The shortage costs show on Choose supply option, because Parts is hidden on Start. Journal now has 2000018001 and 4900018002. | evidence/F10.1-dry.txt |

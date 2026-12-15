@@ -3,8 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F10.0. At 09:27 IST on Tue 15 Dec. Recorder session saved from the signed-in Chrome on this machine. Check: signed in at development-kfdw-045.kissflow.com. profiles/kissflow-state.json stays gitignored.
-- Next task: F10.1. Fill the on-camera run() steps up to sap-document.
+- Last verified task: F10.1. At 09:54 IST on Tue 15 Dec. On-camera steps through sap-document dry-ran. Parts stays hidden on Start, so the shortage clip submits and then shows the costs on Choose supply option. Viewing as must match the step role or Assigned to me is empty.
+- Next task: F10.2. Fill the remaining run() steps and every off-camera step.
+- Dry run left a Quality decision open on a second receiving item, and the journal holds 2000018001 (quality) and 4900018002 (transfer). F10.3 resets before the real recording.
 - Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.

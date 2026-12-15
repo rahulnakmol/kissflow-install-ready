@@ -131,7 +131,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 ## F10 Recording and assembly
 
 - [x] **F10.0** [HUMAN] Run `npm run login`, sign in with Google in the Chrome window, press Enter. The recorder uses this saved session (the agent's browser session cannot be exported). · Verify: `npm run login -- --check`. · Evidence: `evidence/F10.0-session.txt`
-- [ ] **F10.1** Fill the on-camera `run()` steps in `video/actions.mjs` for scenes up to `sap-document`. Keep each `run()` no longer than its narration plus 3 seconds. · Needs: F4.6 (Slice 1), F10.0 · Verify: `npm run record -- --dry --only <scene>` for each. · Evidence: `evidence/F10.1-dry.txt`
+- [x] **F10.1** Fill the on-camera `run()` steps in `video/actions.mjs` for scenes up to `sap-document`. Keep each `run()` no longer than its narration plus 3 seconds. · Needs: F4.6 (Slice 1), F10.0 · Verify: `npm run record -- --dry --only <scene>` for each. · Evidence: `evidence/F10.1-dry.txt`
 - [ ] **F10.2** Fill the remaining `run()` steps and every `offCamera` step (`video/scenes.json`). · Needs: F10.1 · Verify: `npm run record -- --dry` passes. · Evidence: `evidence/F10.2-dry.txt`
 - [ ] **F10.3** Reset, then `npm run record`. · Needs: F10.2, F9.3 · Verify: one clip per scene in `video/raw/`. · Evidence: `evidence/F10.3-clips.txt`
 - [ ] **F10.4** `npm run assemble -- client` and `-- interviewer`. · Verify: both mp4 files are 1920×1080 with audio (ffprobe). · Evidence: `evidence/F10.4-ffprobe.txt`

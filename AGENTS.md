@@ -115,3 +115,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - Moving Check and close leaves Post to SAP pointed at the old step. Re-select that step in the trigger or the integration does not run. (2026-12-15)
 - Kissflow run history can rerun a failed integration only. A successful Post to SAP run has no rerun control. (2026-12-15)
 - The signed-in Chrome on port 9222 can save profiles/kissflow-state.json over CDP. Disconnect without browser.close(). Never commit that file. (2026-12-15)
+- Assigned to me is empty until Viewing as matches the step's role. Parts is hidden on Start and shows on Choose supply option. (2026-12-15)
