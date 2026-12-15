@@ -22,6 +22,8 @@ Say: "This is the page I open first. Two crews can roll. Five jobs are blocked, 
 
 If the 1042 row shows 12/17/2026, add: "Job 1042 is due December 17, and its gates are still open." Point at the three Open cells and 86,000 on that row. Reset job 1042 does not change the install date.
 
+Click the IJ-1042 row. The Install Job form opens on top of this page. You should see Job ID IJ-1042, Prairie Fork Gas, North District, 12/17/2026, and the three gates Open. Close the form to come back to the board.
+
 ## Receiving
 
 Set **Viewing as** to Warehouse Lead. On Which crews can roll?, click **Report a problem**.
@@ -92,7 +94,7 @@ Which crews can roll?, as Deployment Planner. Reload once if the cards are still
 
 Say: "Ready moves from two to three." Only say it when the Ready card shows 3.
 
-Set **Viewing as** to Admin. Admin data. Open IJ-1042. You should see Job value 86,000 and all three gates Closed. Main blocker may still say Parts short. Leave it.
+Stay on Which crews can roll?. Click the IJ-1042 row. The Install Job form opens. You should see Job value 86,000 and all three gates Closed. Main blocker may still say Parts short. Leave it.
 
 Say: "This job is $86,000. The gates are closed. Only now do we mark it Released."
 

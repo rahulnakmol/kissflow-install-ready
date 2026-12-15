@@ -168,3 +168,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 16:45 | prod | Production shows "You are not part of an app role." The Roles table painted only the name column. Members do not come across on deploy. Production session is expired here, so the role click has to be Rahul's. | |
 
+| Tue 15 Dec 18:03 | kissflow | Clicking IJ-1042 on Which crews can roll? opens the Install Job form. Read back Job ID IJ-1042, Prairie Fork Gas, North District, 12/17/2026, gates Open, blocker None, status Planned. Development only. | evidence/F10.6-row-opens-form.png |
+
