@@ -70,6 +70,16 @@ test("reset restores the demo", async () => {
   await call("POST", "/v1/postings", { body: transfer, key: "i1" });
   await call("POST", "/v1/reset");
   assert.equal((await call("GET", avail)).body.onHand, 0);
+  const h = createHandler({ apiKey: "k", now: () => NOW });
+  await h(new Request("http://x/v1/postings", { method: "POST", headers: { "x-api-key": "k", "content-type": "application/json", "idempotency-key": "i1" }, body: JSON.stringify(transfer) }));
+  const page = await h(new Request("http://x/"));
+  const html = await page.text();
+  assert.match(html, /Reset the journal/);
+  assert.match(html, /Mock service\. Not SAP\. Fictional data\./);
+  assert.match(html, /Stock transfer/);
+  assert.equal((await h(new Request("http://x/v1/reset", { method: "POST" }))).status, 401);
+  assert.equal((await h(new Request("http://x/demo/reset", { method: "POST" }))).status, 200);
+  assert.equal((await (await h(new Request("http://x/v1/postings", { headers: { "x-api-key": "k" } }))).json()).count, 0);
 });
 test("reads the date formats Kissflow may send", async () => {
   const call = make();

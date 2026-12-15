@@ -1,0 +1,114 @@
+# Walk the demo
+
+Desktop, full screen, 1920×1080 or larger. Browser zoom 100%. Use the development app, the one with the orange Development tag. Do not click Deploy.
+
+Close the left app menu so the Ready card is not behind it. On the jobs table, scroll left until Job ID is the first column. Say a number only when you can see it.
+
+The journal is https://install-ready-sap-5124.apps.grok.bot. Reset there clears the documents and puts the stock back. It does not change the jobs in Kissflow.
+
+## Put the data back
+
+1. Open the journal. Click **Reset the journal**. Confirm. The list should say no documents yet.
+2. In Kissflow, set **Viewing as** to Admin. Open **Admin data**. Click **IJ-1042**.
+3. Set Gate 1 Receiving to Open, Gate 2 Parts to Open, Gate 3 Site to Open, Main blocker to None, Job status to Planned. Save.
+4. Set **Viewing as** to Deployment Planner. Open **Which crews can roll?**. Wait until the cards settle. You want Ready 2, Blocked 5, In progress 3, and Blocked value $198,000. Job 1042 should be on the list, gates open, install date 12/17/2026.
+
+If those four numbers are not what you see, say the numbers on the screen. Do not force the sentence.
+
+## The page you open first
+
+Stay as Deployment Planner.
+
+Say: "This is the page I open first. Two crews can roll. Five jobs are blocked, and that's a hundred and ninety-eight thousand dollars that cannot move. Three exceptions are still open."
+
+If Job ID and 12/17/2026 are both on the 1042 row, add: "Job 1042 is due December 17, and its gates are still open."
+
+## Receiving
+
+Set **Viewing as** to Warehouse Lead. On Which crews can roll?, click **Report a problem**.
+
+Job IJ-1042. Exception type Receiving. Qty affected 180. What happened: "180 units arrived with old firmware." Batch GM-B7731. Click **Load Data** on the batch check. Wait until it says 140 good and 180 failed.
+
+Say: "SAP reads the batch as 140 good and 180 failed. There's no cost on this form. The warehouse doesn't price the job."
+
+Click **Submit**. If a dialog asks Yes, OK, or Confirm, click that button inside the dialog. Do not click an OK that sits on the page behind it.
+
+Then open **My items**. Click the title **Readiness Exception from Rahul** on Inspect delivery. Submit it. Nothing to add. If My items is empty, Viewing as is the wrong role.
+
+## Quality
+
+Set **Viewing as** to Quality Engineer. My items. Open the title, not the step name. The step is Quality decision.
+
+Choose **Accept good units only**.
+
+Say: "Quality now. We keep the 140. The choice on the form is Accept good units only."
+
+Submit. If Blocker found is empty, leave it. You will say that at the end.
+
+Set **Viewing as** to Deployment Planner. My items. Open the Receiving item on Check and close. Submit. That closes the receiving gate.
+
+## The shortage
+
+Stay as Deployment Planner. Which crews can roll?, **Report a problem**.
+
+Job IJ-1042. Exception type Shortage. Qty affected 180. What happened: "180 units short for the install." Submit.
+
+My items. Open Choose supply option. **Load Data** on the stock check. Wait until the three options are on the form, one per line.
+
+Say: "We're 180 short. SAP lays out three options. Transfer from Omaha, $540, and it makes the date. A substitute is $1,620, and Quality has to approve it. Expedite is $6,200, and it misses the date."
+
+Then: "We take the transfer. $540."
+
+Chosen option Transfer. Source plant OMA1. Cost USD 540. Submit.
+
+My items. Open Check and close. Reload until SAP document shows a number that starts with 49, and SAP status says Posted. Read the digits on that field.
+
+Say: "SAP gives us the document number before we close this. It starts with 49."
+
+Submit.
+
+## The journal
+
+Open the journal. Click **Refresh** if the new row is not there yet.
+
+Find the stock transfer for IJ-1042. If its document number is the same one you just read, say so and point at it. If it is a different number, say: "The transfer for 1042 is in the journal." Do not call two different numbers the same.
+
+## The site
+
+Set **Viewing as** to Deployment Planner. Report a problem. Job IJ-1042. Exception type Site. What happened: "Customer access, the permit and the crew are confirmed." Submit.
+
+Set **Viewing as** to Field Supervisor. My items. Open Confirm site and crew.
+
+Customer confirmed Yes. Permit in hand Yes. Crew qualified Yes.
+
+Say: "Customer, permit, and crew, all yes. Then we submit."
+
+Submit.
+
+Set **Viewing as** to Deployment Planner. My items. Open the Site item on Check and close. Submit.
+
+## Ready, then released
+
+Which crews can roll?, as Deployment Planner. Reload once if the cards are still the old numbers.
+
+Say: "Ready moves from two to three." Only say it when the Ready card shows 3.
+
+Set **Viewing as** to Admin. Admin data. Open IJ-1042. You should see Job value 86,000 and all three gates Closed. Main blocker may still say Parts short. Leave it.
+
+Say: "This job is $86,000. The gates are closed. Only now do we mark it Released."
+
+Set Job status to Released. Save. Wait until the form says it saved.
+
+Which crews can roll?, as Deployment Planner. Close the left menu if it covers the cards.
+
+Say what you can see. Five jobs are still blocked. If the Ready card shows 2, say Ready is back to two. If 1042 is not on the list, say it has left. A released job does not sit on this list.
+
+## What you close on
+
+"One page, instead of chasing people all morning. Receiving, parts and the site go through the same process. SAP still holds the stock. The pick is a plain rule: make the date, don't change the part, then take the lower cost. Next we'd run it for two weeks at one depot."
+
+If you saw them, name the gaps. Closing a gate does not clear the blocker. A problem found on the delivery does not write back. You do not have to mention an expedite unless you ran one.
+
+## Tell it again
+
+Reset the journal. Set IJ-1042 back to Open, Open, Open, None, Planned. The four cards should read 2, 5, 3 and $198,000 before you start.
