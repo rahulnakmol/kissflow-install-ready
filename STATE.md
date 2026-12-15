@@ -3,9 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F10.3. At 10:38 IST on Tue 15 Dec. One clip per scene is in `video/raw/` (gitignored). Intro and outro each have a client clip and an interviewer clip. The other eleven scenes are shared. The recorder printed PASS all scenes.
-- Next task: F10.4. Assemble the client and interviewer mp4 files.
-- The site clip's actions ran 18.0s against a 10.3s hold, 7.7s over the narration. Assemble cuts that scene at the narration plus 4 seconds. The recording posted a new quality notification and transfer after the reset.
+- Last verified task: F10.4. At 10:40 IST on Tue 15 Dec. Client video is video/out/install-ready-client.mp4, 1920x1080, h264 and aac, 3.6 min. Interviewer video is video/out/install-ready-interviewer.mp4, 1920x1080, h264 and aac, 3.7 min. Both stay gitignored.
+- Next task: F10.5. Review both videos against video/REVIEW_CHECKLIST.md and re-record any scene that fails.
+- Assemble cut two long scenes. Journal action is 22.1s, cut at 19.7s (client) and 20.1s (interviewer). Site action is 19.0s, cut at 13.3s (client) and 13.0s (interviewer). The recording posted a new quality notification and transfer after the reset.
 - Reset the mock only after those posts are in the journal. A reset while a post is still in flight refills the depot and the stock check says no shortage.
 - Tue 10:00 checkpoint missed. The pre-read and the video were not sent. Tell Nisha the demo will be live only.
 - Tue 07:00 checkpoint missed. The fallback was a manual screen recording. The clips are now in video/raw/.

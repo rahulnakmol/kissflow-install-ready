@@ -1,0 +1,29 @@
+F10.4 assemble. npm run assemble -- client, then npm run assemble -- interviewer. Both printed PASS.
+
+video/out/install-ready-client.mp4
+codec_name=h264
+codec_type=video
+width=1920
+height=1080
+codec_name=aac
+codec_type=audio
+sample_rate=48000
+channels=2
+duration=216.284375
+size=7210381
+3.6 min
+
+video/out/install-ready-interviewer.mp4
+codec_name=h264
+codec_type=video
+width=1920
+height=1080
+codec_name=aac
+codec_type=audio
+sample_rate=48000
+channels=2
+duration=221.164667
+size=7393837
+3.7 min
+
+Assemble warnings, for the review: journal action is 22.1s and is cut at 19.7s (client) and 20.1s (interviewer). Site action is 19.0s and is cut at 13.3s (client) and 13.0s (interviewer). The mp4 files stay gitignored.

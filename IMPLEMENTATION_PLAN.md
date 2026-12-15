@@ -134,7 +134,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 - [x] **F10.1** Fill the on-camera `run()` steps in `video/actions.mjs` for scenes up to `sap-document`. Keep each `run()` no longer than its narration plus 3 seconds. · Needs: F4.6 (Slice 1), F10.0 · Verify: `npm run record -- --dry --only <scene>` for each. · Evidence: `evidence/F10.1-dry.txt`
 - [x] **F10.2** Fill the remaining `run()` steps and every `offCamera` step (`video/scenes.json`). · Needs: F10.1 · Verify: `npm run record -- --dry` passes. · Evidence: `evidence/F10.2-dry.txt`
 - [x] **F10.3** Reset, then `npm run record`. · Needs: F10.2, F9.3 · Verify: one clip per scene in `video/raw/`. · Evidence: `evidence/F10.3-clips.txt`
-- [ ] **F10.4** `npm run assemble -- client` and `-- interviewer`. · Verify: both mp4 files are 1920×1080 with audio (ffprobe). · Evidence: `evidence/F10.4-ffprobe.txt`
+- [x] **F10.4** `npm run assemble -- client` and `-- interviewer`. · Verify: both mp4 files are 1920×1080 with audio (ffprobe). · Evidence: `evidence/F10.4-ffprobe.txt`
 - [ ] **F10.5** Review both videos against `video/REVIEW_CHECKLIST.md`; re-record any scene that fails. · Evidence: `evidence/F10.5-review.md`
 - [ ] **F10.6** [HUMAN] Watch both videos end to end and approve before anything is sent.
 
