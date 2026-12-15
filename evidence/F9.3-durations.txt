@@ -1,0 +1,7 @@
+F9.3 narration render. Voice rex, speed 0.9, fallback release line.
+
+client 13 files, 3.2 min
+intro 20.7s, control-room 15.0s, receiving 21.0s, quality 9.7s, shortage 24.6s, decide 12.5s, sap-document 7.9s, journal 15.7s, site 9.3s, control-room-ready 6.8s, release 13.9s, control-room-after 12.5s, outro 20.0s
+
+interviewer 13 files, 3.2 min
+intro 27.8s, control-room 14.7s, receiving 21.4s, quality 9.0s, shortage 24.6s, decide 12.5s, sap-document 8.3s, journal 16.1s, site 9.0s, control-room-ready 6.8s, release 13.2s, control-room-after 12.9s, outro 17.5s

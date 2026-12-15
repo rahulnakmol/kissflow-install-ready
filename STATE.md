@@ -3,8 +3,8 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F9.2. At 09:22 IST on Tue 15 Dec. Narration matches the built app. VOICE_ID is rex. Render again with --fallback-release so the release line stays the administrator line and the voice is rex.
-- Next task: F9.3. Render both narrations again.
+- Last verified task: F9.3. At 09:24 IST on Tue 15 Dec. Both narrations rendered in rex at speed 0.9: 13 files each, 3.2 minutes each. Audio is gitignored.
+- Next task: F10.0. Sign in for the recorder. This step needs Rahul.
 - Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.

@@ -109,3 +109,9 @@
 | Tue 15 Dec 09:21 | F9.1 | pass: Rahul asked for a natural, formal Canadian and Midwestern voice. Set VOICE_ID to rex. Eve is British and upbeat, so it was not kept. The AI-voice line in the intro stays. | evidence/F9.1-voice.txt |
 
 | Tue 15 Dec 09:22 | F9.2 | pass: the release line no longer claims an operations-manager approval or a goods-issue post. The closing control-room line says the list leaves released jobs out. lint:claims passed, 13 scenes. | evidence/F9.2-claims.txt |
+
+## F9.3 acceptance (before acting)
+
+Both narrations are rendered again in the rex voice, with the administrator release line. Each variant has one mp3 per scene, 13 files, and the total is between 3 and 4 minutes. Evidence evidence/F9.3-durations.txt.
+
+| Tue 15 Dec 09:24 | F9.3 | pass: 13 files each. Client 3.2 min, interviewer 3.2 min, voice rex at speed 0.9. The first pass at speed 1.0 was 2.8 and 2.9 minutes, under the 3 minute floor, so the speed was lowered and both were rendered again. | evidence/F9.3-durations.txt |
