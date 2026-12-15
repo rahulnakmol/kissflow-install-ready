@@ -3,9 +3,9 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F7.7. Review and reset at 02:26 IST on Tue 15 Dec. The journal is empty.
-- F8.3 is not finished. At 02:32 IST, IJ-1042 Job status is Released and Readiness is Released. The gates are still Open. The control room reads Ready 2, Blocked 5, In progress 2, Blocked value 198,000. The fallback narration is waiting on XAI_API_KEY in .env. See BLOCKED.md.
-- Next task: finish F8.3 narration after the key is in .env. Do not set Job status again.
+- Last verified task: F8.3. At 09:16 IST on Tue 15 Dec. IJ-1042 Job status is Released. Both narrations are rendered with the administrator release line, 13 scenes and 3.0 minutes each.
+- Next task: F9.1. Rahul listens to the voices and confirms VOICE_ID. The voice key is already in the environment. Do not ask him to paste it.
+- Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording.
 - Install Ready is deployed to production. The development runtime is what the slice used. Production sign-in was a login page, so production rows were not opened.
 - Mon 21:30 cut line applied. F7.3 through F7.6 and F8 are skipped. The shortage story continues.
 - Mon 19:00 checkpoint missed. Slice 1 is not green. Continuing the shortage path because Rahul asked for the demo and finished the connection.

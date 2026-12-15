@@ -1,0 +1,31 @@
+client --fallback-release
+intro                20.2s
+control-room         13.8s
+receiving            20.5s
+quality              9.3s
+shortage             24.0s
+decide               12.2s
+sap-document         8.0s
+journal              15.1s
+site                 8.7s
+control-room-ready   7.1s
+release              12.5s
+control-room-after   8.4s
+outro                18.6s
+total 3.0 min for client
+
+interviewer --fallback-release
+intro                26.3s
+control-room         14.4s
+receiving            19.5s
+quality              8.7s
+shortage             24.0s
+decide               12.2s
+sap-document         7.7s
+journal              15.1s
+site                 8.7s
+control-room-ready   7.1s
+release              12.2s
+control-room-after   8.7s
+outro                17.6s
+total 3.0 min for interviewer

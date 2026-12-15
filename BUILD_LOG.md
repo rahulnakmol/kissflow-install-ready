@@ -103,3 +103,5 @@
 | Tue 15 Dec 02:26 | F7.7 | pass: review is in evidence/F7.7-verifier.md. IJ-1042 gates are Open, Main blocker is empty, and the journal is empty. No exception is in progress. Control room reads Ready 2, Blocked 5, In progress 3, Blocked value 198,000. Four findings are recorded as F7.8 through F7.11. | evidence/F7.7-verifier.md |
 
 | Tue 15 Dec 02:32 | F8.3 | not passed. IJ-1042 Job status is Released and Readiness is Released. The gates stayed Open. The table no longer lists it, and In progress is 2. The fallback narration was not rendered because XAI_API_KEY is not in .env. | evidence/F8.3-released.png |
+| Tue 15 Dec 09:16 | F8.3 | pass: Rahul saved the voice key in the secure form. Client and interviewer narration each have 13 scenes and total 3.0 minutes, rendered with the administrator release line. | evidence/F8.3-durations.txt |
+| Tue 15 Dec 09:16 | clock | Tue 07:00 checkpoint missed. Recording has not started. The fallback is a manual screen recording. | |

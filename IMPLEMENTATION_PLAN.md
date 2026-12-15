@@ -120,7 +120,7 @@ No Kissflow building starts until F0.6 passes. Hosting the mock (F0.7–F0.8) ru
 
 - [-] **F8.1** Skipped at the Mon 21:30 cut line. Shortage story only. Admin sets Job status to Released by hand. · Spec: 06 §4.1 · Needs: F7.7 · Evidence: `evidence/F8.1-process.png`
 - [-] **F8.2** Skipped at the Mon 21:30 cut line because F8.1 is skipped. · Needs: F8.1 · Evidence: `evidence/F8.2-T8.png`
-- [ ] **F8.3** Only if F8.1 is marked `[-]`; otherwise mark this `[-]`. If F8 is skipped: Admin sets Job status to Released by hand, and the narration is rendered with `npm run tts -- <variant> --fallback-release`.
+- [x] **F8.3** IJ-1042 Job status is Released by hand. Both narrations were rendered with `--fallback-release`. Each is 13 scenes and 3.0 minutes. The release line says an administrator sets the release. · Evidence: `evidence/F8.3-released.png`
 
 ## F9 Narration and voice (the agent can do this in parallel from Sunday)
 
