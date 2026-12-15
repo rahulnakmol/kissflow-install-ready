@@ -164,3 +164,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 15:59 | walkthrough | The journal page is laid out for a 1080p desktop, with Refresh and Reset the journal. Reset clears documents and stock only. The spoken walk, including how to set IJ-1042 back to Open, Open, Open, None, Planned, is in docs/demo-walkthrough.md. Tests 10 passing. | docs/demo-walkthrough.md |
 
+| Tue 15 Dec 16:30 | kissflow | Which crews can roll? has Reset job 1042. Clicked as Deployment Planner. The board read back Ready 2, Blocked 5, In progress 3, $198,000. IJ-1042 is In progress, None, Open, Open, Open. The crew table is narrowed so Job ID through Job value USD, including the three gates, fit at 1920×1080. | evidence/F10.6-kissflow-reset.png |
+

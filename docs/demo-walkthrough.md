@@ -2,16 +2,15 @@
 
 Desktop, full screen, 1920×1080 or larger. Browser zoom 100%. Use the development app, the one with the orange Development tag. Do not click Deploy.
 
-Close the left app menu so the Ready card is not behind it. On the jobs table, scroll left until Job ID is the first column. Say a number only when you can see it.
+Close the left app menu so the Ready card is not behind it. The jobs table then shows Job ID, the site, the date, readiness, the blocker, the three gates, and the job value on one screen. Say a number only when you can see it.
 
-The journal is https://install-ready-sap-5124.apps.grok.bot. Reset there clears the documents and puts the stock back. It does not change the jobs in Kissflow.
+The journal is https://install-ready-sap-5124.apps.grok.bot. Reset the journal clears the documents and puts the stock back. It does not change the jobs. **Reset job 1042** on Which crews can roll? puts that job back. It does not clear the journal.
 
 ## Put the data back
 
-1. Open the journal. Click **Reset the journal**. Confirm. The list should say no documents yet.
-2. In Kissflow, set **Viewing as** to Admin. Open **Admin data**. Click **IJ-1042**.
-3. Set Gate 1 Receiving to Open, Gate 2 Parts to Open, Gate 3 Site to Open, Main blocker to None, Job status to Planned. Save.
-4. Set **Viewing as** to Deployment Planner. Open **Which crews can roll?**. Wait until the cards settle. You want Ready 2, Blocked 5, In progress 3, and Blocked value $198,000. Job 1042 should be on the list, gates open, install date 12/17/2026.
+1. Set **Viewing as** to Deployment Planner. Open **Which crews can roll?**. Click **Reset job 1042** and confirm. Wait for the page to reload.
+2. You want Ready 2, Blocked 5, In progress 3, and Blocked value $198,000. Job 1042 should be on the list, gates open, main blocker None, install date 12/17/2026.
+3. Open the journal. Click **Reset the journal**. Confirm. The list should say no documents yet.
 
 If those four numbers are not what you see, say the numbers on the screen. Do not force the sentence.
 
@@ -21,7 +20,7 @@ Stay as Deployment Planner.
 
 Say: "This is the page I open first. Two crews can roll. Five jobs are blocked, and that's a hundred and ninety-eight thousand dollars that cannot move. Three exceptions are still open."
 
-If Job ID and 12/17/2026 are both on the 1042 row, add: "Job 1042 is due December 17, and its gates are still open."
+Add: "Job 1042 is due December 17, and its gates are still open." Point at the three Open cells and 86,000 on that row.
 
 ## Receiving
 
@@ -111,4 +110,4 @@ If you saw them, name the gaps. Closing a gate does not clear the blocker. A pro
 
 ## Tell it again
 
-Reset the journal. Set IJ-1042 back to Open, Open, Open, None, Planned. The four cards should read 2, 5, 3 and $198,000 before you start.
+On Which crews can roll?, as Deployment Planner, click **Reset job 1042**. Then reset the journal. The four cards should read 2, 5, 3 and $198,000 before you start.
