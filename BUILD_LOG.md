@@ -146,3 +146,9 @@ Assemble the client video and the interviewer video. Each finished mp4 is 1920x1
 
 | Tue 15 Dec 10:40 | F10.4 | pass: client 1920x1080 h264 with aac, 3.6 min. Interviewer 1920x1080 h264 with aac, 3.7 min. Journal and site are cut where the action ran longer than the narration plus 4 seconds. | evidence/F10.4-ffprobe.txt |
 
+## F10.5 acceptance (before acting)
+
+Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene is re-recorded and both videos are assembled again. The review is written to evidence/F10.5-review.md. The mp4 files stay gitignored.
+
+| Tue 15 Dec 10:54 | F10.5 | pass: re-recorded control-room, sap-document, journal, site and release, then assembled again. Client 3.6 min, interviewer 3.7 min, both 1920x1080 with audio. The SAP document in Kissflow and the journal is 4900018001. The opening table has no quantity column, so 320 is not on that screen. | evidence/F10.5-review.md |
+

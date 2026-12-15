@@ -3,9 +3,10 @@
 Updated by the orchestrator after every verified task. A fresh session reads this first.
 
 ## Where we are
-- Last verified task: F10.4. At 10:40 IST on Tue 15 Dec. Client video is video/out/install-ready-client.mp4, 1920x1080, h264 and aac, 3.6 min. Interviewer video is video/out/install-ready-interviewer.mp4, 1920x1080, h264 and aac, 3.7 min. Both stay gitignored.
-- Next task: F10.5. Review both videos against video/REVIEW_CHECKLIST.md and re-record any scene that fails.
-- Assemble cut two long scenes. Journal action is 22.1s, cut at 19.7s (client) and 20.1s (interviewer). Site action is 19.0s, cut at 13.3s (client) and 13.0s (interviewer). The recording posted a new quality notification and transfer after the reset.
+- Last verified task: F10.5. At 10:54 IST on Tue 15 Dec. Both videos were reviewed and the failed scenes were re-recorded. Client video/out/install-ready-client.mp4 is 3.6 min. Interviewer video/out/install-ready-interviewer.mp4 is 3.7 min. Both are 1920x1080 with audio and stay gitignored.
+- Next task: F10.6. [HUMAN] Watch both videos end to end and approve before anything is sent.
+- Re-recorded scenes: control-room, sap-document, journal, site, release. The journal and Kissflow both show document 4900018001. The opening control room shows Ready 2 and IJ-1042 on 12/17/2026. That table has no quantity column, so 320 is not on the opening screen. The site scene ends with the three Yes answers. The release screen shows Job status Released and job value 86,000.
+- IJ-1042 Gate 1 was set to Blocked so the opening list would include the job, and the release scene then set Job status to Released. A site form was left on the Yes answers and was not submitted.
 - Reset the mock only after those posts are in the journal. A reset while a post is still in flight refills the depot and the stock check says no shortage.
 - Tue 10:00 checkpoint missed. The pre-read and the video were not sent. Tell Nisha the demo will be live only.
 - Tue 07:00 checkpoint missed. The fallback was a manual screen recording. The clips are now in video/raw/.

@@ -92,10 +92,12 @@ export const actions = {
     prepare: async (page, { env }) => { await viewAs(page, env, "Deployment Planner"); await go(page, env.KF_CONTROL_ROOM_URL, "KF_CONTROL_ROOM_URL"); },
     run: async (page) => {
       await page.getByText("Ready").first().waitFor({ timeout: 20000 });
-      await pause(page, 1.2);
+      await pause(page, 0.6);
       const row = page.locator("tr.ant-table-row", { hasText: "IJ-1042" });
-      if (await row.count()) await row.first().hover({ timeout: 3000 }).catch(() => {});
-      await pause(page, 1);
+      await row.first().waitFor({ timeout: 15000 });
+      await row.first().scrollIntoViewIfNeeded();
+      await row.first().hover({ timeout: 3000 }).catch(() => {});
+      await pause(page, 2);
     },
   },
   reportReceivingIssue: {
@@ -176,8 +178,9 @@ export const actions = {
       throw new Error("SAP document starting with 49 did not appear");
     },
     run: async (page) => {
-      await page.getByText(/49\d+/).first().hover({ timeout: 3000 }).catch(() => {});
-      await pause(page, 1);
+      const doc = page.getByText(/49\d+/).first();
+      await doc.hover({ timeout: 3000 }).catch(() => {});
+      await pause(page, 8);
       await submitItem(page);
     },
   },
@@ -186,17 +189,23 @@ export const actions = {
     run: async (page) => { await pause(page, 2); await page.getByText(/^49/).first().hover({ timeout: 3000 }).catch(() => {}); await pause(page, 2); },
   },
   confirmSite: {
-    prepare: async (page, { env }) => { await viewAs(page, env, "Deployment Planner"); await go(page, env.KF_EXCEPTION_NEW_URL, "KF_EXCEPTION_NEW_URL"); },
-    run: async (page) => {
+    prepare: async (page, { env }) => {
+      await viewAs(page, env, "Deployment Planner");
+      await go(page, env.KF_EXCEPTION_NEW_URL, "KF_EXCEPTION_NEW_URL");
       await page.locator("#" + P + "Untitled_Field").waitFor({ timeout: 20000 });
       await pick(page, P + "Untitled_Field", "IJ-1042", "1042");
       await pick(page, P + "Exception_type", "Site");
+      await page.locator("#field-Customer_confirmed").getByText("Yes", { exact: true }).first().waitFor({ timeout: 15000 });
+    },
+    run: async (page) => {
       for (const field of ["Customer_confirmed", "Permit_in_hand", "Crew_qualified"]) {
-        await page.locator("#field-" + field).getByText("Yes", { exact: true }).click();
+        const yes = page.locator("#field-" + field).getByText("Yes", { exact: true });
+        await yes.scrollIntoViewIfNeeded();
+        await yes.click();
+        await pause(page, 0.4);
       }
-      await fillWhat(page, "Customer access, the permit and the crew are confirmed.");
-      await pause(page, 0.4);
-      await submitItem(page);
+      await page.locator("#field-Crew_qualified").scrollIntoViewIfNeeded();
+      await pause(page, 1.6);
     },
   },
   approveRelease: {
@@ -213,7 +222,12 @@ export const actions = {
         await status.getByText("Released").waitFor({ timeout: 15000 });
       }
     },
-    run: async (page) => { await pause(page, 1.5); },
+    run: async (page) => {
+      const status = page.locator("#field-Job_status").filter({ has: page.locator("#Install_Job_A00-Job_status") });
+      await status.first().evaluate((el) => el.scrollIntoView({ block: "center" }));
+      await status.first().getByText("Released").waitFor({ timeout: 10000 });
+      await pause(page, 2);
+    },
   },
   openControlRoomReady: {
     prepare: async (page, { env }) => { await viewAs(page, env, "Deployment Planner"); await go(page, env.KF_CONTROL_ROOM_URL, "KF_CONTROL_ROOM_URL"); },

@@ -18,7 +18,7 @@ for (const s of scenes) {
   if (visible > len + 0.5) console.log(`  warning: ${s.id} shows ${visible.toFixed(1)}s of action but is cut at ${len.toFixed(1)}s; shorten run() or lengthen the narration`);
   const out = join(segDir, `${String(list.length).padStart(2, "0")}-${s.id}.mp4`);
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", trim.toFixed(2), "-i", clip, "-i", audio,
-    "-filter_complex", "[0:v]fps=30,scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,format=yuv420p,tpad=stop_mode=clone:stop_duration=5[v];[1:a]adelay=400|400,apad,aresample=48000[a]",
+    "-filter_complex", "[0:v]fps=30,scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,format=yuv420p,tpad=stop_mode=clone:stop_duration=5[v];[1:a]adelay=80|80,apad,aresample=48000[a]",
     "-map", "[v]", "-map", "[a]", "-t", len.toFixed(2), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-ac", "2", out]);
   list.push(out);
   console.log(`${s.id.padEnd(20)} ${len.toFixed(1)}s`);
