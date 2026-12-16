@@ -170,3 +170,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 18:03 | kissflow | Clicking IJ-1042 on Which crews can roll? opens the Install Job form. Read back Job ID IJ-1042, Prairie Fork Gas, North District, 12/17/2026, gates Open, blocker None, status Planned. Development only. | evidence/F10.6-row-opens-form.png |
 
+| Wed 16 Dec 16:00 | kissflow | Every Viewing as role sees the home board and can open IJ-1042. Read-only was drawing the stop sign. Those roles are Edit on Install Job. Quality Engineer and Field Supervisor can Initiate the exception. Warehouse Lead still has the existing item on Inspect delivery. Reset job 1042 does not save. Development only. Deploy was not clicked. | evidence/home-all-roles-warehouse.png |
+

@@ -30,3 +30,13 @@ df.openForm({_id: kf.eventParameters._id});
 ```
 
 Click IJ-1042. The dialog title is Install Job from Rahul, and Job ID reads IJ-1042.
+
+## Who can see the board
+
+Warehouse Lead and Quality Engineer saw a stop sign on every card, the chart, and the table. The page component was already Visible, and sharing the report from the form did not assign the role.
+
+The role has to be Edit on Install Job. Read-only is what hid the cards. On 16 Dec the seven Viewing as roles were set to Edit. Each one then showed Blocked 5, In progress 3, Ready 2, $198,000, and a click on IJ-1042 opened the job with Save.
+
+Quality Engineer and Field Supervisor were No access on Readiness Exception. They are Initiate now, so they can submit their step. Operations Manager and User stay No access on the process. They can still see the board and open the job.
+
+The Reset job 1042 button still posts without the csrf header, and that post is refused. The board was already at the opening numbers, so the walk does not click it. One receiving item is already at Inspect delivery. Do not click Report a problem for that story again.

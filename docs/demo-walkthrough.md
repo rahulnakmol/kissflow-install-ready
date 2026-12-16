@@ -4,13 +4,17 @@ Desktop, full screen, 1920×1080 or larger. Browser zoom 100%. Use the developme
 
 Close the left app menu so the Ready card is not behind it. The jobs table then shows Job ID, the site, the date, readiness, the blocker, the three gates, and the job value on one screen. Say a number only when you can see it.
 
-The journal is https://install-ready-sap-5124.apps.grok.bot. Reset the journal clears the documents and puts the stock back. It does not change the jobs. **Reset job 1042** on Which crews can roll? puts that job back. It does not clear the journal.
+The journal is https://install-ready-sap-5124.apps.grok.bot. Reset the journal clears the documents and puts the stock back. It does not change the jobs.
+
+Every name in **Viewing as** can see this page: the four cards, the chart, and the crew table. Click a job row and the Install Job form opens, with Save. That is how you open the record from the home page. Warehouse Lead, Quality Engineer, and Field Supervisor can also start an exception with Report a problem. Operations Manager watches the board.
+
+Do not click **Reset job 1042**. It asks you to confirm, then the page refuses the save, so the row stays as it is.
 
 ## Put the data back
 
-1. Set **Viewing as** to Deployment Planner. Open **Which crews can roll?**. Click **Reset job 1042** and confirm. Wait for the page to reload.
-2. You want Ready 2, Blocked 5, In progress 3, and Blocked value $198,000. Job 1042 should be on the list, gates open, main blocker None, install date 12/17/2026.
-3. Open the journal. Click **Reset the journal**. Confirm. The list should say no documents yet.
+1. Set **Viewing as** to Deployment Planner. Open **Which crews can roll?**.
+2. You want Ready 2, Blocked 5, In progress 3, and Blocked value $198,000. Job 1042 should be on the list, gates open, main blocker None, install date 12/17/2026. Those are the numbers already on the board.
+3. Open the journal. If it already says no documents yet, leave it. If it lists a document, click **Reset the journal** and confirm.
 
 If those four numbers are not what you see, say the numbers on the screen. Do not force the sentence.
 
@@ -20,21 +24,19 @@ Stay as Deployment Planner.
 
 Say: "This is the page I open first. Two crews can roll. Five jobs are blocked, and that's a hundred and ninety-eight thousand dollars that cannot move. Three exceptions are still open."
 
-If the 1042 row shows 12/17/2026, add: "Job 1042 is due December 17, and its gates are still open." Point at the three Open cells and 86,000 on that row. Reset job 1042 does not change the install date.
+If the 1042 row shows 12/17/2026, add: "Job 1042 is due December 17, and its gates are still open." Point at the three Open cells and 86,000 on that row.
 
 Click the IJ-1042 row. The Install Job form opens on top of this page. You should see Job ID IJ-1042, Prairie Fork Gas, North District, 12/17/2026, and the three gates Open. Close the form to come back to the board.
 
 ## Receiving
 
-Set **Viewing as** to Warehouse Lead. On Which crews can roll?, click **Report a problem**.
+Do not click **Report a problem**. One receiving item is already open. A second click starts a second item.
 
-Job IJ-1042. Exception type Receiving. Qty affected 180. What happened: "180 units arrived with old firmware." Batch GM-B7731. Click **Load Data** on the batch check. Wait until it says 140 good and 180 failed.
+Set **Viewing as** to Warehouse Lead. You should see the same four cards and the same table. Click the IJ-1042 row if you want to show the job. Close that form.
 
-Say: "SAP reads the batch as 140 good and 180 failed. There's no cost on this form. The warehouse doesn't price the job."
+Open **My items**. Click the title **Readiness Exception from Rahul**. The step is Inspect delivery. The form already has IJ-1042, qty 180, and "180 units arrived with old firmware." Submit it. Nothing to add. If My items is empty, Viewing as is the wrong role.
 
-Click **Submit**. If a dialog asks Yes, OK, or Confirm, click that button inside the dialog. Do not click an OK that sits on the page behind it.
-
-Then open **My items**. Click the title **Readiness Exception from Rahul** on Inspect delivery. Submit it. Nothing to add. If My items is empty, Viewing as is the wrong role.
+Say: "The warehouse already checked the batch. 140 good, 180 failed. There's no cost on this form. The warehouse doesn't price the job."
 
 ## Quality
 
@@ -112,4 +114,4 @@ If you saw them, name the gaps. Closing a gate does not clear the blocker. A pro
 
 ## Tell it again
 
-On Which crews can roll?, as Deployment Planner, click **Reset job 1042**. Then reset the journal. The four cards should read 2, 5, 3 and $198,000 before you start.
+The board is already at Ready 2, Blocked 5, In progress 3, and $198,000, and the journal has no documents, until you submit the story above. Reset job 1042 does not put the row back. To tell it again before you have submitted, reload Which crews can roll? as Deployment Planner and read the cards you see.

@@ -122,3 +122,4 @@ npm run verify:all       # everything above that can run without Kissflow
 - A 1366 viewport is recorded in the top-left of the 1920 frame. Crop 1366:768 before scaling, or the picture sits in a gray margin. Keep a narration line only when a frame at that time shows it. The form document and the journal transfer can differ. (2026-12-15)
 - A page button confirm from kf.client.showConfirm uses the button Ok. Crew table column widths are Rahul's report preference, and a date column will not go under 220. (2026-12-15)
 - A dataform table opens its form from On row click with kf.app.getDataform(id).openForm({_id: kf.eventParameters._id}). getItem wants {itemId}, and a string id is rejected. (2026-12-15)
+- A page report shows "You don't have access to this component" unless that role is Edit on the dataform. Component visibility and report share do not fix it. (2026-12-16)
