@@ -164,3 +164,15 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Tue 15 Dec 15:59 | walkthrough | The journal page is laid out for a 1080p desktop, with Refresh and Reset the journal. Reset clears documents and stock only. The spoken walk, including how to set IJ-1042 back to Open, Open, Open, None, Planned, is in docs/demo-walkthrough.md. Tests 10 passing. | docs/demo-walkthrough.md |
 
+| Tue 15 Dec 16:30 | kissflow | Which crews can roll? has Reset job 1042. Clicked as Deployment Planner. The board read back Ready 2, Blocked 5, In progress 3, $198,000. IJ-1042 is In progress, None, Open, Open, Open. The crew table is narrowed so Job ID through Job value USD, including the three gates, fit at 1920×1080. | evidence/F10.6-kissflow-reset.png |
+
+| Tue 15 Dec 16:45 | prod | Production shows "You are not part of an app role." The Roles table painted only the name column. Members do not come across on deploy. Production session is expired here, so the role click has to be Rahul's. | |
+
+| Tue 15 Dec 18:03 | kissflow | Clicking IJ-1042 on Which crews can roll? opens the Install Job form. Read back Job ID IJ-1042, Prairie Fork Gas, North District, 12/17/2026, gates Open, blocker None, status Planned. Development only. | evidence/F10.6-row-opens-form.png |
+
+| Wed 16 Dec 16:00 | kissflow | Every Viewing as role sees the home board and can open IJ-1042. Read-only was drawing the stop sign. Those roles are Edit on Install Job. Quality Engineer and Field Supervisor can Initiate the exception. Warehouse Lead still has the existing item on Inspect delivery. Reset job 1042 does not save. Development only. Deploy was not clicked. | evidence/home-all-roles-warehouse.png |
+
+| Wed 16 Dec 17:12 | rehearsal | Silent 4:47 video of the live walk. No audio. Form SAP document 4900018002 Posted matches the journal stock transfer. The journal also lists quality notification 2000018001. After release, IJ-1042 left the list and the board read Blocked 5, In progress 2, Ready 2, $198,000. | |
+
+| Wed 16 Dec 18:20 | reset | Journal cleared. IJ-1042 set back to Open, Open, Open, None, Planned. Board read back Blocked 5, In progress 3, Ready 2, $198,000. One receiving item is waiting on Inspect delivery for Warehouse Lead. | evidence/reset-board-ready.png |
+
