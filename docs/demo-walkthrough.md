@@ -2,6 +2,8 @@
 
 Desktop, full screen, 1920×1080 or larger. Browser zoom 100%. Use the development app, the one with the orange Development tag. Do not click Deploy.
 
+A silent recording of this walk is the rehearsal reference. It runs 4 minutes 47 seconds. On 16 Dec at about 17:10 IST that recording was made on the live development app, so the app is now at the end of the story: IJ-1042 was marked Released and left the list, Ready went to 3 and then back to 2, and the journal shows stock transfer 4900018002 and quality notification 2000018001. Rehearse from the video. The live page will not match the opening numbers.
+
 Close the left app menu so the Ready card is not behind it. The jobs table then shows Job ID, the site, the date, readiness, the blocker, the three gates, and the job value on one screen. Say a number only when you can see it.
 
 The journal is https://install-ready-sap-5124.apps.grok.bot. Reset the journal clears the documents and puts the stock back. It does not change the jobs.

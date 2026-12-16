@@ -172,3 +172,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Wed 16 Dec 16:00 | kissflow | Every Viewing as role sees the home board and can open IJ-1042. Read-only was drawing the stop sign. Those roles are Edit on Install Job. Quality Engineer and Field Supervisor can Initiate the exception. Warehouse Lead still has the existing item on Inspect delivery. Reset job 1042 does not save. Development only. Deploy was not clicked. | evidence/home-all-roles-warehouse.png |
 
+| Wed 16 Dec 17:12 | rehearsal | Silent 4:47 video of the live walk. No audio. Form SAP document 4900018002 Posted matches the journal stock transfer. The journal also lists quality notification 2000018001. After release, IJ-1042 left the list and the board read Blocked 5, In progress 2, Ready 2, $198,000. | |
+
