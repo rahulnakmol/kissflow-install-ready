@@ -174,3 +174,5 @@ Watch both finished videos against video/REVIEW_CHECKLIST.md. Any failed scene i
 
 | Wed 16 Dec 17:12 | rehearsal | Silent 4:47 video of the live walk. No audio. Form SAP document 4900018002 Posted matches the journal stock transfer. The journal also lists quality notification 2000018001. After release, IJ-1042 left the list and the board read Blocked 5, In progress 2, Ready 2, $198,000. | |
 
+| Wed 16 Dec 18:20 | reset | Journal cleared. IJ-1042 set back to Open, Open, Open, None, Planned. Board read back Blocked 5, In progress 3, Ready 2, $198,000. One receiving item is waiting on Inspect delivery for Warehouse Lead. | evidence/reset-board-ready.png |
+

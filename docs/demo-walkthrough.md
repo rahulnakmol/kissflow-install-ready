@@ -2,7 +2,7 @@
 
 Desktop, full screen, 1920×1080 or larger. Browser zoom 100%. Use the development app, the one with the orange Development tag. Do not click Deploy.
 
-A silent recording of this walk is the rehearsal reference. It runs 4 minutes 47 seconds. On 16 Dec at about 17:10 IST that recording was made on the live development app, so the app is now at the end of the story: IJ-1042 was marked Released and left the list, Ready went to 3 and then back to 2, and the journal shows stock transfer 4900018002 and quality notification 2000018001. Rehearse from the video. The live page will not match the opening numbers.
+The live development app was put back to the opening on 16 Dec at about 18:20 IST. The board reads Ready 2, Blocked 5, In progress 3, and $198,000. IJ-1042 is on the list with the three gates Open. The journal has no documents. Warehouse Lead has one item waiting on Inspect delivery.
 
 Close the left app menu so the Ready card is not behind it. The jobs table then shows Job ID, the site, the date, readiness, the blocker, the three gates, and the job value on one screen. Say a number only when you can see it.
 
